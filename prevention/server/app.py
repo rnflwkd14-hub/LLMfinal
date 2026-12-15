@@ -20,7 +20,7 @@ import re
 from contextlib import asynccontextmanager
 from functools import lru_cache
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
 
 import httpx
 from fastapi import FastAPI, HTTPException
@@ -219,21 +219,25 @@ async def chat_json(messages: list[dict], schema: type[BaseModel], temperature: 
 
 
 # ── 요청·응답 ─────────────────────────────────────────────────────────────────
+# 입력 크기 상한: 지나치게 큰 요청으로 LLM 프롬프트가 부풀거나 서버가 느려지는 것을 막는다 (정상 플레이의 수 배 여유)
+Line = Annotated[str, Field(max_length=600)]
+
+
 class Turn(BaseModel):
-    me: str
-    npc: str
+    me: Line
+    npc: Line
 
 
 class ChatIn(BaseModel):
-    story: str
-    scene: str
+    story: str = Field(pattern=r"^[a-z_]{1,40}$")  # 대본 파일 이름만 (경로 문자 막기)
+    scene: str = Field(pattern=r"^[A-Za-z0-9_]{1,40}$")
     text: str = Field(max_length=300)
-    history: list[Turn] = []  # 이 장면에서 이미 오간 차례
-    vars: dict = {}
-    flags: list[str] = []
+    history: list[Turn] = Field(default=[], max_length=20)  # 이 장면에서 이미 오간 차례
+    vars: dict[str, int | float | str | bool] = Field(default={}, max_length=200)
+    flags: list[Annotated[str, Field(max_length=80)]] = Field(default=[], max_length=300)
     memory: Memory = Memory()
-    said: list[str] = []  # 이 상대가 앞 장면들 대화에서 이미 한 말 (되풀이 막기)
-    events: list[str] = []  # 지난 호출 뒤 플레이어가 고른 선택 ('질문 → 고른 답')
+    said: list[Line] = Field(default=[], max_length=100)  # 이 상대가 앞 장면들 대화에서 이미 한 말 (되풀이 막기)
+    events: list[Line] = Field(default=[], max_length=400)  # 지난 호출 뒤 플레이어가 고른 선택 ('질문 → 고른 답')
 
 
 class ChatOut(BaseModel):
@@ -333,6 +337,10 @@ async def health() -> dict:
 
 @app.post("/api/chat", response_model=ChatOut)
 async def chat(q: ChatIn) -> ChatOut:
+    # 받은 기록 노트도 크기를 묶는다 (항목 40개 · 항목당 300자)
+    m = q.memory
+    q.memory = Memory(**{k: [x[:300] for x in getattr(m, k)[-40:]] for k in ("facts", "promises", "refusals", "open")},
+                      feeling=m.feeling[:300])
     s = story(q.story)
     sc = scenes(q.story).get(q.scene)
     if not sc or "input" not in sc:

@@ -51,7 +51,7 @@ export default defineConfig({
   plugins: [artList()],
   server: {
     port: 5180,
-    fs: { allow: [".."] },
+    fs: { allow: [".", "../story"] }, // 화면 폴더와 대본만 (위 폴더 전체를 열지 않음)
     proxy: {
       "/api": {
         target: "http://localhost:8010",

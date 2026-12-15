@@ -53,7 +53,7 @@ def main() -> None:
             with torch.no_grad():
                 kw = {}
                 if j.get("ref"):
-                    r = Image.open(j["ref"]).convert("RGBA"); bg = Image.new("RGBA", r.size, (120, 112, 124, 255))  # 투명 초상은 단색 배경에 얹는다
+                    r = Image.open(os.path.expandvars(j["ref"])).convert("RGBA"); bg = Image.new("RGBA", r.size, (120, 112, 124, 255))  # 투명 초상은 단색 배경에 얹는다
                     kw["image"] = [Image.alpha_composite(bg, r).convert("RGB").resize(tuple(j["size"]), Image.NEAREST)]
                 lat = pipe(prompt_embeds=embeds[j["id"]].to("cuda"), width=j["size"][0], height=j["size"][1], num_inference_steps=4,
                            generator=torch.Generator("cuda").manual_seed(seed), output_type="latent", **kw).images

@@ -7,8 +7,8 @@
 # 끝 표시: PV_ART_DONE (기록 <B>/pv_art.log)
 set -u
 REPO=${1:?체크아웃 경로}; WHAT=${2:-all}
-B=/data/20221293/projects/LLM
-export GYODAN_BASE=$B HF_HOME=/data/20221293/.cache/huggingface GYODAN_VRAM_CAP_GB=${GYODAN_VRAM_CAP_GB:-999}  # 12/15 사용자 지시로 상한 없음(빈 VRAM 전부 사용)
+B=${GYODAN_BASE:-/data/$USER/projects/LLM}  # 서버 작업 폴더
+export GYODAN_BASE=$B HF_HOME=${HF_HOME:-/data/$USER/.cache/huggingface} GYODAN_VRAM_CAP_GB=${GYODAN_VRAM_CAP_GB:-999}  # 12/15 사용자 지시로 상한 없음(빈 VRAM 전부 사용)
 PY=${PY:-$B/gyodan-img/.venv/bin/python}
 LOG=$B/pv_art.log
 A=$REPO/prevention/art

@@ -2,7 +2,7 @@
 
 서버 실행 (저장소 뿌리, nvidia-smi로 VRAM 확인 뒤):
     OLLAMA=http://127.0.0.1:11500 python scripts/feedback_lab/extract_tactics.py \
-        --raw /data/20221293/projects/LLM/feedback_lab/raw --out /data/20221293/projects/LLM/feedback_lab/extract [--limit 3]
+        --raw <작업폴더>/feedback_lab/raw --out <작업폴더>/feedback_lab/extract [--limit 3]
 요약·통계 (저장소에 올리는 것은 이것뿐):
     python scripts/feedback_lab/extract_tactics.py --summary --out <같은 out>
 
