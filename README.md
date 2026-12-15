@@ -15,6 +15,33 @@
 
 ![화면](prevention/web/docs/screens/integrate/pc_2_portrait_survey.jpg)
 
+## 한 번에 실행
+
+모든 계산(게임 화면, LLM 판정·대사·기록 노트)은 **실행하는 컴퓨터나 서버 안에서** 돌아갑니다. 외부 API는 쓰지 않습니다.
+
+**준비물**
+- [Node.js](https://nodejs.org) 20 이상: 필수
+- [uv](https://docs.astral.sh/uv/getting-started/installation/)와 [Ollama](https://ollama.com/download): LLM 대화를 쓸 때. 없으면 자유 입력 자리가 선택지로 바뀌어 게임은 끝까지 진행됩니다.
+
+**실행**
+
+| 환경 | 명령 |
+|---|---|
+| Windows | `run.cmd` 더블클릭 (또는 `powershell -ExecutionPolicy Bypass -File run.ps1`) |
+| macOS · Linux | `./run.sh` |
+| 화면 없는 서버 | `./run.sh --lan` → 출력된 주소로 다른 기기에서 접속 (또는 `ssh -L 5180:localhost:5180 <서버>` 후 http://localhost:5180) |
+
+스크립트가 하는 일:
+1. 준비물을 확인합니다. 빠진 것은 설치 방법을 알려 줍니다.
+2. 처음 실행이면 화면을 설치하고(`npm ci`), 모델을 받습니다(`ollama pull qwen3.5:4b`, 약 3GB).
+3. LLM 대화 서버(8010)와 게임 화면(5180)을 켭니다.
+4. 브라우저에서 http://localhost:5180 을 엽니다.
+5. 모델 예열이 끝나면 "LLM 준비 완료"를 알려 줍니다.
+
+끄려면 실행한 창에서 Ctrl+C를 누릅니다. 스크립트가 켠 것만 끕니다. LLM 없이 화면만 켜려면 `--no-llm`(Windows는 `-NoLLM`)을 붙입니다. 실행 기록은 `.run/` 폴더에 남습니다.
+
+아래 "실행"은 같은 일을 명령으로 하나씩 하는 방법입니다.
+
 ## LLM이 맡는 곳
 
 | 단계 | LLM | 하는 일 |
@@ -42,7 +69,7 @@
 | [scripts/](scripts/) | 그림 생성(`server/gen_lowvram.py`) · 도트화(`art/pixelize.py`) — `prevention/art/`가 부름 |
 | [docs/report/](docs/report/) | 보고서 PDF와 원본 HTML, 그림 생성 스크립트 |
 
-## 실행
+## 실행 (명령으로 하나씩)
 
 사전 준비: Node 20+, [uv](https://docs.astral.sh/uv/), (자유 입력 대화를 쓰려면) [Ollama](https://ollama.com)
 

@@ -88,7 +88,8 @@ cleanup() {
   wait 2>/dev/null
   say '모두 껐습니다.'
 }
-trap cleanup INT TERM EXIT
+trap 'cleanup; exit 130' INT TERM
+trap cleanup EXIT
 
 if [ $USE_LLM = 1 ]; then
   say "LLM 대화 서버를 켭니다 (포트 $API_PORT, 모델 $MODEL)..."
