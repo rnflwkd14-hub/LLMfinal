@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.env
+
+# Node
+node_modules/
+frontend/dist/
+
+# 데이터 · 모델 (용량 / 라이선스)
+data/raw/
+data/processed/
+*.gguf
+*.safetensors
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+
+# 게임 실행 중 생기는 파일
+data/saves/
+data/cache/
+
+# 게임 VM 주소 (deploy/oracle/deploy.ps1)
+deploy/oracle/server.txt
+
+# 피드백 실험 원문 자막 (분석용, 재배포 금지)
+data/feedback_lab/raw/
+data/feedback_lab/extract/
+data/feedback_lab/claude_extract/
+data/feedback_lab/claude_extract_haiku/
+prevention/web/node_modules/
+prevention/web/dist/
+data/feedback_lab/web_extract/
+prevention/loop/*/paths/
+prevention/loop/*/paths*/
+
+# 포교 방지 게임 그림 참조 원본 (git 제외, prevention/art/STYLE.md 6절)
+prevention/art/ref/

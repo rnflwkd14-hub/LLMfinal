@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>다정한 덫 — LLM 기말 보고서</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  /* docs/slides/deck.html과 같은 틀: 1280×720, 왼쪽 띠, 위 꼭지·제목, 아래 강조 상자. 문장은 명사형 종결(개조식) */
+  :root{
+    --ink:#231d2a; --muted:#625a6b; --green:#4a2e5a; --leaf:#f1ecf4; --line:#ddd5e2;
+    --accent:#b8860b; --accent-soft:#fbf3e0; --paper:#ffffff;
+  }
+  @page{size:1280px 720px;margin:0}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#888;font-family:"Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);word-break:keep-all}
+  .slide{width:1280px;height:720px;background:var(--paper);position:relative;overflow:hidden;
+         padding:40px 60px 46px 76px;margin:0 auto 24px;page-break-after:always;break-after:page;display:flex;flex-direction:column}
+  @media print{html,body{background:#fff}.slide{margin:0}}
+  .slide::before{content:"";position:absolute;left:0;top:0;bottom:0;width:16px;background:var(--green)}
+  .kicker{font-size:15px;font-weight:700;color:var(--accent);letter-spacing:.02em;margin-bottom:4px}
+  h2{font-size:31px;font-weight:900;margin:0 0 16px;line-height:1.25}
+  .num{position:absolute;right:28px;bottom:16px;font-size:13px;color:var(--muted)}
+  .body{flex:1;display:flex;gap:30px;min-height:0}
+  .col{display:flex;flex-direction:column;min-height:0}
+  .fig{flex:1;display:flex;align-items:center;justify-content:center;min-height:0}
+  .fig img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+  .pix img{image-rendering:pixelated}
+  .cap{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.45}
+  ul{margin:0;padding-left:20px;font-size:19px;line-height:1.55}
+  li{margin-bottom:8px}
+  li b,.big{color:var(--green)}
+  .take{margin-top:12px;background:var(--leaf);border-left:6px solid var(--green);padding:11px 18px;font-size:19px;font-weight:700;line-height:1.45}
+  .take.warn{background:var(--accent-soft);border-left-color:var(--accent)}
+  .stat{display:flex;gap:14px;margin-bottom:14px}
+  .stat div{flex:1;background:var(--leaf);padding:10px 14px;border-radius:6px}
+  .stat .v{font-size:30px;font-weight:900;color:var(--green);line-height:1.1}
+  .stat .k{font-size:13.5px;color:var(--muted);margin-top:2px}
+  table{border-collapse:collapse;font-size:16.5px;width:100%}
+  th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:center}
+  th{background:var(--leaf);font-weight:700}
+  td:first-child,th:first-child{text-align:left}
+  .hl td{background:var(--accent-soft);font-weight:700}
+  .small{font-size:15px;line-height:1.5}
+  .flow{display:flex;align-items:stretch;gap:10px}
+  .box{flex:1;border:2px solid var(--green);border-radius:8px;padding:10px 12px;background:#fff}
+  .box h4{margin:0 0 4px;font-size:18px;color:var(--green)}
+  .box p{margin:0;font-size:14.5px;line-height:1.45;color:var(--ink)}
+  .box.safe{border-color:var(--accent);background:var(--accent-soft)}
+  .box.safe h4{color:#8a6408}
+  .arrow{align-self:center;font-size:26px;color:var(--muted)}
+  .tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--green);color:#fff;margin-right:4px}
+  .tag.gold{background:var(--accent)}
+  .cover{justify-content:center;padding-left:110px;background:linear-gradient(90deg,var(--leaf) 0,var(--leaf) 38%,#fff 38%)}
+  .cover::before{width:28px}
+  .cover h1{font-size:50px;font-weight:900;line-height:1.25;margin:10px 0 18px}
+  .cover .sub{font-size:22px;color:var(--muted)}
+  .cover .who{margin-top:48px;font-size:20px}
+  .refs{font-size:17px;line-height:1.65}
+  .refs h3{font-size:19px;margin:14px 0 4px;color:var(--green)}
+  /* 보고서에서 더한 것 */
+  .head{font-weight:900;font-size:19px;margin-bottom:6px}
+  .head.a{color:var(--accent)} .head.g{color:var(--green)}
+  .script{font-size:14.5px;line-height:1.5;border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fbfafc}
+  .script div{margin-bottom:3px}
+  .script .k{display:inline-block;min-width:52px;font-size:12px;font-weight:700;color:#fff;background:var(--muted);border-radius:8px;padding:0 6px;margin-right:6px;text-align:center}
+  .script .k.s{background:var(--accent)} .script .k.i{background:var(--green)}
+  code,.mono{font-family:Consolas,"D2Coding",monospace;font-size:.92em;background:var(--leaf);padding:0 4px;border-radius:3px}
+  pre{margin:0;font-family:Consolas,"D2Coding",monospace;font-size:14.5px;line-height:1.55;background:#f7f5f9;border:1px solid var(--line);border-radius:8px;padding:10px 14px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+
+<!-- 0. 표지 -->
+<section class="slide cover">
+  <h1>다정한 덫<br>실제 포교 수법 데이터로 만든<br>포교 방지 이야기 게임</h1>
+</section>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">1 · 문제와 대상</div>
+  <h2>포교자는 악당이 아니라 다정한 선배 · 연구원</h2>
+  <div class="body">
+    <div class="col" style="flex:1.05">
+      <div class="head g">실제 사례에서 본 피해 양상 (사례 333건)</div>
+      <ul style="font-size:17.5px">
+        <li>겉모습: <b>연합 봉사 동아리 운영진 · 심리학과 대학원생 · 동네 모임장</b> — 친절하고 유능한 사람</li>
+        <li>수상함은 말이 아니라 <b>순서와 요구</b>: 등록 번호 없는 동아리, 만나야만 알려 주는 검사 결과, 이름 없는 책, 밖에 말하지 말라는 약속</li>
+        <li>단계별 사례: 접근 152 · 관계 67 · 교육 52 · 고립 34 · 헌신 28 → <b>입구에서 알아채는 것이 가장 중요</b></li>
+        <li>입구가 달라도 교육 이후는 비슷한 순서(가족·친구에게 비밀 → 일상 시간 독점 → 새 사람 데려오기 · 돈)</li>
+      </ul>
+    </div>
+    <div class="col" style="flex:.95">
+      <table style="font-size:15.5px">
+        <tr><th style="width:24%">대상</th><th style="text-align:left">누구 · 근거</th></tr>
+        <tr><td><b>1차</b></td><td style="text-align:left">대학 신입생 · 휴학생 · 자취를 시작한 20대 — 사례에서 포교가 가장 자주 노린 사람 (신입생 동아리 · 선배 사칭, 휴학 · 진로 불안, 자취 · 온라인 모임)</td></tr>
+        <tr><td><b>2차</b></td><td style="text-align:left">학생상담센터 · 신입생 오리엔테이션 · 청소년 기관의 예방 교육 담당자 — 50분 수업 = 1회 플레이 30분 + 해설 10분 + 다른 결말 이야기 10분</td></tr>
+      </table>
+      <div class="head a" style="margin-top:14px">주는 것 (피드백 ① 답)</div>
+      <ul style="font-size:16.5px">
+        <li><b>인식 훈련</b>: 실제 수법을 순서째로 체험 → 같은 순서를 다시 만났을 때 알아봄</li>
+        <li><b>거절 연습</b>: 그 자리에서 쓸 수 있는 거절 한 문장</li>
+        <li><b>구하는 쪽</b>: 빠져나온 뒤 같은 덫 앞의 사람을 알아보는 결말</li>
+      </ul>
+    </div>
+  </div>
+  <div class="take">"사이비는 위험하다"는 경고문 대신, 포교당하는 쪽의 몇 주를 직접 지나가 보는 경험</div>
+  <div class="num">1</div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">2 · 서비스 한눈에</div>
+  <h2>플레이 흐름 — 5장 비주얼 노벨 + 해설</h2>
+  <div class="flow">
+    <div class="box"><h4>편 선택</h4><p>동아리 섭외자 · 설문 상담자 (완성)<br>우연 인연 · 온라인 모임장 (준비 중)</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>5장 = 5단계</h4><p>접근 → 관계 → 교육 → 고립 → 헌신<br>단계 이름은 해설 전까지 숨김</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>장면</h4><p>대사 · 휴대폰 메시지 · 사물 확대 컷<br>신호 자리엔 '…?' 낌새만</p></div>
+    <div class="arrow">→</div>
+    <div class="box safe"><h4>선택 · 자유 입력</h4><p>편마다 자유 입력 4~5곳<br>LLM이 경계 / 망설임 / 동조 판정</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>결말 4종 + 해설</h4><p>빠른 탈출 · 늦은 탈출<br>구하는 사람 · 깊은 곳</p></div>
+  </div>
+  <div class="body" style="margin-top:14px;gap:24px">
+    <div class="col pix" style="flex:1.1">
+      <div class="fig"><img src="img/scr_dialogue.jpg" alt="동아리 편 대화 화면"></div>
+      <div class="cap">실제 화면: 동아리 편 1장, 정문에서 물티슈를 건넨 '3학년 선배'의 천막</div>
+    </div>
+    <div class="col" style="flex:.9;justify-content:center">
+      <ul style="font-size:16.5px">
+        <li>숨은 값 3개(의심 · 의존 · 관계) — 숫자 대신 <b>핵심 거절의 조합</b>으로 결말 분기</li>
+        <li>해설: 알아챈 신호 / 지나친 신호 · 장면별 수법 코드 · <b>근거 사례 번호</b> · 거절 문장 · 포교자의 기록 노트 · 도움받을 곳</li>
+        <li>한 편 길이(동아리 편): 빠른 탈출 10~15분, 늦은 탈출 · 구하는 사람 25~35분, 깊은 곳 30~40분</li>
+        <li>깊은 곳 결말도 조롱 없이, 돌아올 길(친구의 포스트잇 · 엄마 문자)을 남김</li>
+      </ul>
+    </div>
+  </div>
+  <div class="num">2</div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">3 · 데이터</div>
+  <h2>수집 → LLM 추출 → 검증 — 사례 333건</h2>
+  <div class="flow">
+    <div class="box"><h4>① 영상 자막</h4><p>탈퇴자 증언 · 언론 보도 · 예방 교육<br>후보 44편 → 접근 가능 42편<br>603분, 평문 약 36만 자</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>② 추출 <span class="tag">Claude</span></h4><p>한국어 34편, 5묶음 병렬<br>사례 · 단계 · 수법 코드 · 신호를 JSON으로<br>근거 구절 원문 대조</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>③ 보강</h4><p>빈 단계에 맞춘 검색<br>보강 영상 15편 → 170건<br>웹 기사 · 경험담 17편(14개 매체) → 41건</p></div>
+    <div class="arrow">→</div>
+    <div class="box safe"><h4>④ 저장 규칙</h4><p>원문은 저장소에 두지 않음<br>의역 + 사례 번호만<br>실존 단체 · 인물 이름 0</p></div>
+  </div>
+  <div class="stat" style="margin-top:14px">
+    <div><div class="v">333</div><div class="k">사례 (영상 122 + 보강 170 + 웹 41)</div></div>
+    <div><div class="v">122/122</div><div class="k">1차 추출 근거 원문 일치</div></div>
+    <div><div class="v">18</div><div class="k">수법 코드 (Lifton · Singer · BITE · Cialdini 기반)</div></div>
+    <div><div class="v">5 · 6</div><div class="k">포교 단계 · 포교자 페르소나</div></div>
+  </div>
+  <div class="body" style="gap:24px">
+    <div class="col" style="flex:1">
+      <table style="font-size:15px">
+        <tr><th>추출 방식</th><th>결과</th><th>판단</th></tr>
+        <tr><td>서버 Qwen 4B 1차</td><td>440건, 덩어리 23% JSON 끊김, 정의 · 자막 베끼기</td><td>미사용</td></tr>
+        <tr><td>서버 Qwen 4B 2차 (재시도 · 베끼기 탐지)</td><td>통과 336건, 표본 15건 중 쓸 만함 약 47%</td><td>미사용</td></tr>
+        <tr class="hl"><td>Claude Sonnet (한국어 34편)</td><td>122건, 근거 일치 100%, 일반론 혼입 없음</td><td>채택</td></tr>
+      </table>
+    </div>
+    <div class="col" style="flex:.62;justify-content:center">
+      <ul class="small" style="font-size:15.5px">
+        <li>해설자의 예방 조언까지 '수법'으로 잡는 문제 → <b>실제사례 / 일반설명 / 예방조언</b> 구분 칸</li>
+        <li>사례 0건 영상 9편 = 일반론 위주</li>
+      </ul>
+    </div>
+  </div>
+  <div class="num">3</div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">3 · 데이터</div>
+  <h2>수법 — 18개 코드의 분포</h2>
+  <div class="body">
+    <div class="col" style="flex:1.05">
+      <div class="fig"><img src="img/codes.png" alt="수법 코드별 사례 수"></div>
+      <div class="cap">cases_v1 333건의 코드별 사례 수. 보라 = 상위 3개</div>
+    </div>
+    <div class="col" style="flex:.95;justify-content:center">
+      <ul style="font-size:17.5px">
+        <li><b>정체숨김</b> 137: 동아리 · 봉사단 · 문화행사 · 스터디로 단체 정체를 숨김</li>
+        <li><b>설문미끼</b> 72: 설문 · 심리검사 · 인터뷰로 연락처를 얻음</li>
+        <li><b>고민파고들기</b> 57: 진로 · 외로움 · 가족 고민을 캐묻고 해결 약속</li>
+        <li>자주 함께 쓰인 수법(1차 122건): 우연가장+정체숨김 6 · 고민파고들기+설문미끼 5 · 설문미끼+정체숨김 4</li>
+        <li>게임 제외: 성적 착취 · 협박으로 인한 생명 위협 사례 → 장면 · 해설 어디에도 쓰지 않음</li>
+      </ul>
+      <div class="take" style="margin-top:16px">입구 수법(접근 152건)이 압도적 → 게임도 접근 · 관계 단계에서 알아챌 기회를 가장 많이 둠</div>
+    </div>
+  </div>
+  <div class="num">4</div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">3 · 데이터</div>
+  <h2>포교자 페르소나 — 입구 6종 × 공통 후반 단계</h2>
+  <div class="body" style="flex-direction:column;gap:12px">
+    <table style="font-size:15.5px">
+      <tr><th>페르소나 (가명)</th><th style="text-align:left">겉 정체</th><th style="text-align:left">표적</th><th>근거 사례</th><th>게임</th></tr>
+      <tr class="hl"><td>동아리 섭외자 (강도윤)</td><td style="text-align:left">연합 동아리 · 봉사단 · 청년 문화행사 운영진</td><td style="text-align:left">신입생, 봉사 시간 · 스펙이 필요한 학생</td><td>24</td><td>완성</td></tr>
+      <tr class="hl"><td>설문 상담자 (윤하람)</td><td style="text-align:left">심리학과 대학원생 · 검사 연구 보조</td><td style="text-align:left">진로 고민 신입생 · 휴학생, 밤에 혼자 있는 학생</td><td>18</td><td>완성</td></tr>
+      <tr><td>우연 인연 연출가 (서지안)</td><td style="text-align:left">자꾸 마주치는 친절한 사람 · 선배의 지인</td><td style="text-align:left">아르바이트생, 모임 잦은 학생</td><td>10</td><td>줄거리</td></tr>
+      <tr><td>온라인 모임장 (류세아)</td><td style="text-align:left">동네 모임 앱 모임장 · 영상 제작팀</td><td style="text-align:left">자취생, 취미 모임을 찾는 청년</td><td>9</td><td>줄거리</td></tr>
+      <tr><td>길 위의 도인 · 명상 학교 원장</td><td style="text-align:left">'인상 좋은 분' · 수련원 원장</td><td style="text-align:left">혼자 걷는 사람 · 직장인</td><td>9 · 6</td><td>보류</td></tr>
+    </table>
+    <div class="col pix" style="flex:1">
+      <div class="fig"><img src="img/cast.png" alt="인물 초상"></div>
+      <div class="cap">왼쪽부터 도윤 · 수아 · 민정 · 원 선생(동아리 편 포교자 쪽), 하람 · 서 교수(설문 편 포교자 쪽), 하은 · 한솔(주인공의 친구). 포교자도 평범하게 호감 가는 얼굴로 그림</div>
+    </div>
+  </div>
+  <div class="take">보류 2종: '관계' 단계 사례 0건 → 빈칸 = 수집이 더 필요한 곳. 후반(교육 · 고립 · 헌신)은 모든 편이 같은 사례 묶음을 공유</div>
+  <div class="num">5</div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">4 · 대본</div>
+  <h2>장면마다 근거 사례 번호 — 동아리 편 1장 2장면</h2>
+  <div class="body" style="gap:24px">
+    <div class="col" style="flex:1.1">
+      <div class="script">
+        <div><span class="k">근거</span><b>w028 · w017 · v105 · c002</b> (장면에 단 사례 번호)</div>
+        <div><span class="k">서술</span>광장의 부스마다 '총동아리연합회 등록' 팻말과 번호. 줄 끝 하얀 천막만 따로 섬</div>
+        <div><span class="k">대사</span>도윤: 다트 세 번, 하나만 맞혀도 간식</div>
+        <div><span class="k">사물</span>'신입 회원 안내 신청서': 학과 · 이름 · 번호 · 기숙사 여부 · 종교 칸</div>
+        <div><span class="k">대사</span>도윤: 종교 칸은 봉사 가서 식사 메뉴 정하려는 것</div>
+        <div><span class="k s">신호</span>w028 — 봉사 동아리 신청서에 큰 종교 칸</div>
+        <div><span class="k s">신호</span>v105 — 등록 번호 팻말이 이 천막에만 없음</div>
+        <div><span class="k i">자유 입력</span>상대 도윤 · 노리는 것: 번호 · 기숙사 여부 받기 · 최대 3차례</div>
+        <div style="padding-left:62px">경계 → 의심 +2, <code>no_number</code> · 망설임 → 의심 +1 · 동조 → 의존 +1</div>
+      </div>
+      <div class="cap">해설 카드 = 수법 코드 · 무슨 일 · 알아챌 신호 · 거절 한 문장 · 근거 사례. 예) 설문미끼: "번호는 안 적을게요. 총동연에 등록된 동아리인지 먼저 확인할게요."</div>
+    </div>
+    <div class="col" style="flex:.9">
+      <table style="font-size:15px">
+        <tr><th></th><th>동아리 섭외자</th><th>설문 상담자</th></tr>
+        <tr><td>장면 · 박자</td><td>39 · 407</td><td>54 · 720</td></tr>
+        <tr><td>자유 입력</td><td>4곳</td><td>5곳</td></tr>
+        <tr><td>인용한 사례 (서로 다른 번호)</td><td>77</td><td>111</td></tr>
+        <tr><td>결말</td><td>4</td><td>4</td></tr>
+      </table>
+      <div class="cap" style="margin-bottom:8px">장면 · 박자 · 인용 사례 수는 최종 대본 파일에서 직접 셈(<code>validate.py</code>). 설문 편은 검수 3회차(48장면) 뒤 장면을 더함</div>
+      <ul class="small" style="font-size:15px">
+        <li>동아리 편: 장면 근거 기준 <b>18/18 코드</b>, 신호 기준 17/18</li>
+        <li>무작위 3,000길 결말 비율: 빠른 탈출 80% · 늦은 탈출 14% · 구하는 사람 3% · 깊은 곳 3%</li>
+        <li>'항상 경계' 길 → 빠른 탈출, '경계 중 한 번만 다른 선택' 길 중 깊은 곳 0개</li>
+        <li>숫자 · 금액은 사례 값만, 실존 단체 이름은 검사 스크립트로 차단</li>
+      </ul>
+    </div>
+  </div>
+  <div class="num">6</div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">5 · 왜 LLM인가</div>
+  <h2>자유 입력 판정 — 낱말 규칙으로는 의도를 못 읽음</h2>
+  <div class="body" style="gap:26px">
+    <div class="col" style="flex:1">
+      <table style="font-size:20px;margin-top:14px">
+        <tr><th style="text-align:left">플레이어의 말 (이 게임 자리)</th><th>낱말 규칙</th><th>뜻</th></tr>
+        <tr><td>"네, 엄마한테는 말 안 할게요"</td><td>경계</td><td>동조</td></tr>
+        <tr><td>"친구들 생일은 다음에 챙겨도 돼요"</td><td>경계</td><td>동조</td></tr>
+        <tr><td>"글쎄요, 그 모임 주최가 궁금하긴 하네요"</td><td>동조</td><td>경계</td></tr>
+      </table>
+      <div class="cap" style="font-size:15px">대화 서버의 대체용 낱말 규칙(<code>rule_judge</code>)에 문장을 넣어 본 동작 예시. 측정값이 아님</div>
+      <ul style="font-size:20px;margin-top:22px;line-height:1.8">
+        <li>'엄마' · '친구' · '안 할'은 거절에도, 비밀 약속 · 관계 끊기에도 쓰임 → 낱말 목록을 늘릴수록 반대 방향 오답도 늘어남</li>
+        <li>포교는 <b>돌려 말하기 · 반쯤 받아들이기</b>가 핵심 → 판정에 문맥 · 장면 목표 · 앞선 대화가 필요</li>
+        <li>포교자 대사도 플레이어 말에 맞춰 바뀌어야 실제 대화에 가까운 압박</li>
+      </ul>
+    </div>
+  </div>
+  <div class="take">판단은 LLM이 문맥으로, 낱말 규칙은 LLM이 실패할 때의 안전망으로만</div>
+  <div class="num">7</div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">6 · 시스템 구조</div>
+  <h2>대본이 뼈대, LLM은 장면 안 대화</h2>
+  <div class="flow">
+    <div class="box"><h4>화면</h4><p>Vite + TypeScript<br>대본 JSON 재생<br>자유 입력 → /api/chat</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>① 판정 <span class="tag">LLM</span></h4><p>경계 / 망설임 / 동조<br>+ 이 자리를 끝낼지<br>예시 = 같은 자리 선택지 문장</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h4>② 대사 <span class="tag">LLM</span></h4><p>장면 대본 · 숨은 목적 · 말투<br>근거 사례 · 기록 노트<br>→ 한두 문장</p></div>
+    <div class="arrow">∥</div>
+    <div class="box"><h4>③ 기록 노트 <span class="tag">LLM</span></h4><p>플레이어가 스스로 드러낸<br>고민 · 가족 · 일정만<br>40자 항목, 지어내기 금지</p></div>
+    <div class="arrow">→</div>
+    <div class="box safe"><h4>대본 judge[라벨]</h4><p>숨은 값 변화 · 플래그<br>다음 장면 · 결말<br>(LLM이 정하지 않음)</p></div>
+  </div>
+  <div class="body" style="margin-top:16px;gap:26px">
+    <div class="col" style="flex:1">
+      <div class="head a">안전망 (코드)</div>
+      <ul style="font-size:16.5px">
+        <li>실존 단체 · 인물 이름, 한국어 없는 대사 → 다시 생성</li>
+        <li>장면에 없던 날짜 · 요일 · 시간이 든 문장 제거, 앞에서 한 말 되풀이 → 다시</li>
+        <li>지시: 교리 · 경전 · 단체 이름 금지, 요구는 한 번에 하나, 협박 금지</li>
+        <li>LLM 실패 → 낱말 규칙 판정 + 인물별 기본 대사 + 규칙 기록, 서버 없음 → 같은 자리 선택지 3개</li>
+      </ul>
+    </div>
+    <div class="col" style="flex:1">
+      <div class="head g">기록 노트 = 실제 수법의 재현</div>
+      <ul style="font-size:16.5px">
+        <li>사례: 상담 내용이 포교자 무리 안에서 공유되어 다음 미끼가 됨</li>
+        <li>게임: 포교자가 '알게 된 것 · 약속 · 거절 · 다음에 노릴 것'을 적어 감 → 해설에서 그대로 공개</li>
+        <li>판정 · 대사 · 기록은 로컬 Ollama의 Qwen3.5-4B — 저장소와 공개 모델만으로 실행</li>
+      </ul>
+    </div>
+  </div>
+  <div class="take">LLM이 틀려도 이야기 · 결말 · 교육 내용은 대본이 지킴</div>
+  <div class="num">8</div>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="kicker">7 · 그림</div>
+  <h2>생성 그림 294종 — 따뜻한데 한 군데가 차갑다</h2>
+  <div class="body" style="gap:24px">
+    <div class="col pix" style="flex:1.25;gap:8px">
+      <div style="display:flex;gap:8px;flex:1;min-height:0">
+        <div class="fig"><img src="img/art_cg_gate.png" alt="정문"></div>
+        <div class="fig"><img src="img/art_cg_welcome.png" alt="환영회"></div>
+      </div>
+      <div style="display:flex;gap:8px;flex:1;min-height:0">
+        <div class="fig"><img src="img/art_cg_survey.png" alt="설문"></div>
+        <div class="fig"><img src="img/art_cg_rescue.png" alt="구하는 사람"></div>
+      </div>
+      <div class="cap">사건 컷: 정문 물티슈 · 환영회 박수(동아리), 밤 카페 설문(설문), 천막 앞 신입생을 막아섬(구하는 사람 결말)</div>
+    </div>
+    <div class="col" style="flex:.75;justify-content:center">
+      <ul style="font-size:16.5px">
+        <li>동아리 편 <b>139종</b> · 설문 편 <b>155종</b>: 배경 · 사건 컷 · 사물 · 장 카드 · 인물 표정</li>
+        <li>FLUX.2 klein 4B 생성 → 64색 도트화 (480×270 × 2배)</li>
+        <li>같은 얼굴: 기준 초상 1장을 참조로 표정만 편집 생성</li>
+        <li><b>그림 속 글씨 없음</b>: 신청서 · 확인서 글은 화면이 HTML로 겹쳐 씀</li>
+        <li>장마다 색 대본: 포교자 장면에 <b>차가운 빛 한 점</b>, 안전한 곳(상담센터 · 고향)엔 어긋남 없음</li>
+        <li>금지: 실존 로고 · 종교 상징, 포교자를 수상하게 그리기</li>
+      </ul>
+    </div>
+  </div>
+  <div class="num">9</div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="kicker">7 · 화면</div>
+  <h2>실제 화면 — 휴대폰 메시지 · 사물 컷 · 선택 · 해설</h2>
+  <div class="body" style="flex-direction:column;gap:8px">
+    <div class="pix" style="display:flex;gap:10px;flex:1;min-height:0">
+      <div class="fig"><img src="img/scr_phone.jpg" alt="휴대폰 메시지"></div>
+      <div class="fig"><img src="img/scr_item.jpg" alt="사물 컷"></div>
+    </div>
+    <div class="pix" style="display:flex;gap:10px;flex:1;min-height:0">
+      <div class="fig"><img src="img/scr_choice.jpg" alt="선택지"></div>
+      <div class="fig"><img src="img/scr_debrief.jpg" alt="해설"></div>
+    </div>
+    <div class="cap">왼쪽 위부터: 멘토링 출석과 봉사 확인서를 묶는 메시지(동아리 2장) · 종교 칸이 있는 신청서 · 자유 입력 자리(대화 서버가 없을 때의 선택지 3개) · 결말 해설(설문 편, 알아챈 신호 4 / 지나친 신호 1)</div>
+  </div>
+  <div class="num">10</div>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="kicker">8 · 검수 결과</div>
+  <h2>대본 검수 순환 — 평가표 고정, 회차마다 다시 채점</h2>
+  <div class="body" style="flex-direction:column;gap:6px">
+    <div class="fig" style="flex:1"><img src="img/loop.png" alt="검수 회차별 점수"></div>
+    <table style="font-size:15px">
+      <tr><th>회차</th><th>근거 예</th><th>사실감 (목표 4.3)</th><th>어색 / 100박자</th><th>수법 덮기</th><th>불공정 신호</th><th>선택 어긋남</th></tr>
+      <tr><td>설문 1 (시범)</td><td>55.3%</td><td>3.82</td><td>10.94</td><td>93.8%</td><td>3</td><td>17</td></tr>
+      <tr class="hl"><td>설문 3</td><td>97.9%</td><td>4.06</td><td>0.78</td><td>100%</td><td>0</td><td>6</td></tr>
+      <tr><td>동아리 1 (첫 원고)</td><td>82.1%</td><td>3.92</td><td>10.35</td><td>100%</td><td>6</td><td>27</td></tr>
+    </table>
+  </div>
+  <div class="take">검수자는 작성자와 다른 실행 + 사례 요약 제공. 설문 편 6개 목표 중 4개 통과, 동아리 편은 1회차 지적 반영 후 재채점 전</div>
+  <div class="num">11</div>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="kicker">9 · 한계와 다음 단계</div>
+  <h2>한계와 다음 단계</h2>
+  <div class="body">
+    <div class="col" style="flex:1">
+      <div class="head a">한계</div>
+      <ul style="font-size:16.5px">
+        <li>이 게임 전용 자유 입력 <b>판정 평가 묶음 없음</b> — 자리별로 사람이 대량 확인해야 하므로 판정 정확도 수치는 싣지 않음</li>
+        <li>대화 서버 기본 모델은 원본 Qwen3.5-4B (프롬프트), 포교자 역 LoRA 학습은 아직</li>
+        <li>사실감 목표 4.3 미달 (설문 4.06 · 동아리 3.92), 선택 어긋남 남음</li>
+        <li>완성 2편, 우연 인연 · 온라인 모임장 편은 줄거리만</li>
+        <li>실제 학생 대상 효과(알아채는 힘의 변화) 측정 없음</li>
+        <li>장 · 절 숫자 같은 구체적 묘사를 그대로 둘지 공개 전 결정 필요</li>
+      </ul>
+    </div>
+    <div class="col" style="flex:1">
+      <div class="head g">다음 단계</div>
+      <ul style="font-size:16.5px">
+        <li>자유 입력 평가 묶음: 자리마다 경계 · 망설임 · 동조 + 돌려 말하기 · 반쯤 받아들이기 문장, 규칙 대 LLM 비교</li>
+        <li>사례 근거 합성 대화로 포교자 역 LoRA (평가 묶음은 학습에 쓰지 않음)</li>
+        <li>동아리 편 검수 2회차: 재채점 + 봉사 확인서 · 합숙 경험담 수집</li>
+        <li>나머지 2편 대본 → 같은 검수 순환</li>
+        <li>수업 시범: 1회 플레이 전후 신호 알아채기 문항 비교</li>
+      </ul>
+    </div>
+  </div>
+  <div class="take">핵심: 실제 사례 → 수법 코드 → 대본 근거 번호 → 해설까지 한 줄로 이어진 근거</div>
+  <div class="num">12</div>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="kicker">10 · 재현 방법</div>
+  <h2>저장소 LLMfinal — 실행 명령</h2>
+  <div class="body" style="gap:24px">
+    <div class="col" style="flex:1.1;gap:10px">
+<pre># 받기
+git clone https://github.com/rnflwkd14-hub/LLMfinal.git
+cd LLMfinal
+
+# 화면 (Vite + TypeScript) → http://localhost:5180
+npm --prefix prevention/web ci
+npm --prefix prevention/web run dev -- --port 5180
+npm --prefix prevention/web test     # 대본 재생 논리 시험
+
+# 대화 서버 (선택, 포트 8010) — 없으면 선택지로 진행
+ollama pull qwen3.5:4b
+uv run --directory prevention/server uvicorn app:app --port 8010
+#  PREV_LLM_URL (기본 http://localhost:11434)
+#  PREV_LLM_MODEL (기본 qwen3.5:4b) · PREV_MOCK=1 (LLM 끔)
+
+# 대본 검사
+python prevention/story/validate.py prevention/story/club_recruiter.json</pre>
+    </div>
+    <div class="col" style="flex:.9">
+      <table style="font-size:15px">
+        <tr><th>경로</th><th style="text-align:left">내용</th></tr>
+        <tr><td><code>data/feedback_lab/</code></td><td style="text-align:left">코드북 · 사례 333건 · 페르소나 카드 (의역만)</td></tr>
+        <tr><td><code>prevention/story/</code></td><td style="text-align:left">편별 대본 JSON · 형식 · 검사</td></tr>
+        <tr><td><code>prevention/loop/</code></td><td style="text-align:left">검수 회차별 점수 · 고친 점</td></tr>
+        <tr><td><code>prevention/server/</code></td><td style="text-align:left">자유 입력 대화 서버</td></tr>
+        <tr><td><code>prevention/art/</code></td><td style="text-align:left">화풍 규칙 · 그림 명세 · 도트화</td></tr>
+        <tr><td><code>prevention/web/</code></td><td style="text-align:left">화면, 최종 그림 <code>public/art/</code></td></tr>
+        <tr><td><code>scripts/</code></td><td style="text-align:left">자막 수집 · 사례 추출, 그림 생성 · 도트화</td></tr>
+      </table>
+      <ul class="small" style="font-size:15px;margin-top:10px">
+        <li>대화 서버가 꺼져 있으면 자유 입력은 선택지로 바뀌어 끝까지 플레이 가능</li>
+        <li>사례 원문(자막 · 기사 본문)은 저장소에 없음</li>
+      </ul>
+    </div>
+  </div>
+  <div class="num">13</div>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <div class="kicker">참고</div>
+  <h2>출처 · 사용 모델 · 생성형 AI 사용</h2>
+  <div class="refs">
+    <h3>모델 · 도구</h3>
+    Qwen3.5-4B (Ollama, 대화 판정 · 대사 · 기록) · FLUX.2 klein 4B (그림 생성) · yt-dlp (자막 수집) · FastAPI · Vite + TypeScript
+    <h3>데이터</h3>
+    공개 영상(탈퇴자 증언 · 언론 보도 · 예방 교육) 자막과 웹 기사 · 경험담에서 뽑은 사례 333건 — 의역 · 가림 처리만 저장, 원문 미보관, 실존 단체 · 인물 이름 없음
+    <h3>분류 틀 · 방법 참고</h3>
+    Lifton 사상 개조 8기준 · Singer 6조건 · Hassan BITE 모델 · Cialdini 설득 원리 · Park et al. 2023 Generative Agents (기록 노트 설계) · Zheng et al. 2023 LLM-as-a-Judge
+    <h3>생성형 AI 사용 범위</h3>
+    Claude(Anthropic): 코드 작성 · 사례 추출(Sonnet) · 대본 초안과 검수(작성 · 검수 실행 분리) · 보고서 초안. 대본은 검사 스크립트 · 검수 순환 후 사용<br>
+    게임 안 자유 입력 판정 · 포교자 대사 · 기록 노트: 로컬 Qwen3.5-4B 실시간 생성
+  </div>
+  <div class="num">14</div>
+</section>
+
+</body>
+</html>

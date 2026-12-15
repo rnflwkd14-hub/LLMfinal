@@ -1,0 +1,5563 @@
+{
+ "id": "survey_counselor",
+ "title": "결과는 만나서 알려 드릴게요",
+ "logline": "휴학 일곱 달째, 밤마다 24시간 카페에서 버티던 지우에게 대학원생이라는 하람이 '5분이면 돼요' 하며 설문을 내민다. 며칠 뒤 하람은 결과가 특이해서 만나서 알려 주겠다고 한다. 무료 상담은 '특별히' 연장되고, 겨울을 지나며 월수금 저녁 7시 반의 고전 읽기 모임이 된다.",
+ "protagonist": {
+  "name": "지우",
+  "situation": "1년 휴학 중. 고등학교 친구 한솔과 대학가 투룸에 산다. 밤 10시부터 새벽까지 24시간 카페 창가 자리에서 토익과 채용 공고를 붙들고 있지만 진도는 몇 주째 그대로다.",
+  "why_vulnerable": "어디에도 속하지 않은 일곱 달. 친구들은 하나둘 취업하고, 명예퇴직한 아빠와 기대가 큰 엄마에게는 할 말이 없다. 누군가 '너는 이런 사람'이라고 말해 주고, 내 얘기를 끝까지 들어 주기를 바라고 있다. 늦은 밤 혼자 있는 습관도 틈이 된다."
+ },
+ "cast": {
+  "haram": {
+   "name": "윤하람",
+   "role": "포교자",
+   "look": "Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth",
+   "expressions": [
+    "neutral",
+    "smile",
+    "concern",
+    "earnest",
+    "teary",
+    "thinking",
+    "tired",
+    "cold"
+   ]
+  },
+  "hansol": {
+   "name": "한솔",
+   "role": "친구",
+   "look": "Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face",
+   "expressions": [
+    "neutral",
+    "laugh",
+    "worried",
+    "tired"
+   ]
+  },
+  "mom": {
+   "name": "엄마",
+   "role": "가족",
+   "look": "Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone",
+   "expressions": [
+    "neutral",
+    "worried",
+    "relieved"
+   ]
+  },
+  "seo": {
+   "name": "서 교수",
+   "role": "포교자",
+   "look": "Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence",
+   "expressions": [
+    "neutral",
+    "smile",
+    "earnest",
+    "stern"
+   ]
+  },
+  "dohyun": {
+   "name": "도현",
+   "role": "포교자",
+   "look": "Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker",
+   "expressions": [
+    "neutral",
+    "smile",
+    "earnest"
+   ]
+  },
+  "newbie": {
+   "name": "예린",
+   "role": "기타",
+   "look": "Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture",
+   "expressions": [
+    "neutral",
+    "nervous",
+    "relieved"
+   ]
+  }
+ },
+ "assets": {
+  "bg": {
+   "cafe_night": "Second floor of a 24-hour franchise cafe in a modern Korean university district at 11:40 pm, window counter seats with power outlets, autumn rain streaking the big glass window, warm pendant lights, laptops and open textbooks, blurred neon shop signs outside",
+   "shared_flat": "Small two-room rental apartment living room near a Korean university at night, folding low table with instant ramen cups, clothes drying rack, plain white fridge door, digital door lock entrance with sneakers, dim ceiling light",
+   "campus_booth": "White canopy booth across the street from a modern Korean university main gate in the afternoon, a few balloons, a standing sign for a free career and personality test, young people passing by, season-neutral framing with street trees mostly out of frame and no snow, no autumn leaves, no blossoms",
+   "bus_stop_night": "Covered city bus stop at night in cold rain, glowing LED arrival board, wet asphalt reflecting car lights and traffic signals, a lone transparent umbrella, modern Korean metropolitan street with apartment towers",
+   "haram_study_room": "Small rented counseling room on the 4th floor of an older commercial building near a subway station, two soft armchairs and a third folding chair, tissue box and reed diffuser on a low table, a small potted plant, half-closed blinds, a printed A4 sign on the door",
+   "riverside_park": "Riverside park in a big Korean city at dusk in late autumn, lit bike path, dry reeds swaying, a street vendor cart selling fish-shaped pastries with steam, long bridges glowing in the distance",
+   "center_classroom": "Small classroom on the 4th floor above a fried chicken shop, blinds always pulled down over the windows, rows of folding desks, a whiteboard with faint marker traces, water dispenser and humidifier, one slightly flickering fluorescent tube, plain glass door with a paper sign",
+   "alley_night": "Narrow alley lined with student studio buildings on a cold wet night, warm convenience store light at the far end, recycling bags by the wall, wet footprints, orange streetlights",
+   "counseling_center": "University student counseling center waiting room on a weekday morning, worn fabric sofa, water purifier, a poster about confidential counseling, soft daylight through frosted glass, calm and ordinary",
+   "hometown_kitchen": "Family apartment kitchen in a Korean provincial city at dinner time, doenjang stew steaming on the stove, TV murmuring in the living room behind, small side dishes on the table",
+   "station_cafe": "Daytime chain cafe right by a subway station exit in Seoul in late October, small two-person table by the window, paper cups, colored pencils and A4 sheets on the table, office workers queuing at the counter, gray afternoon light"
+  },
+  "cg": {
+   "cg_survey": "Late night in a university district cafe, a gentle woman in a beige cardigan and round glasses turns a tablet toward a tired student at the window seat, the tablet screen shows a long survey form, a young man with a steel thermos at the next table glances over, rain on the window, warm lamp light",
+   "cg_tears": "Small counseling room, a student in a hoodie crying with face half hidden, an older woman with gold-rim glasses holding out a tissue, a younger woman in a beige cardigan gently resting a hand on the student's back, a young man with a thermos sitting quietly by the door, soft diffused light",
+   "cg_lecture": "Small classroom at night with blinds down, a woman in a charcoal coat writing paired lines of old verses joined by arrows on a whiteboard, words like seed and tree circled, five or six attendees at folding desks taking notes, one flickering fluorescent light, the student at the back looking uncertain",
+   "cg_exit": "Night street in front of an older commercial building, a thin line of light through the blinds of the fourth floor window, light sleet falling, across the road under an orange streetlight a young person in a black long padded jacket waves, the student walking away from the building toward them",
+   "cg_booth": "Bright May morning during a spring campus festival in front of a Korean university gate, a white canopy booth, the former student now inside the booth holding a tablet survey and smiling politely at a hesitant freshman in a hoodie, slightly hollow eyes",
+   "cg_cake": "Small rented classroom decorated with a paper garland for a completion ceremony, a young woman in a beige cardigan walks in holding a cake with lit candles, the student in front of her in tears, a dozen people clapping under fluorescent light"
+  },
+  "item": {
+   "item_survey": "Close-up of a tablet survey titled career and personality exploration, Likert scale questions in Korean, the last screen with name, age, school, living situation (alone / family / roommate) and phone number fields, a red asterisk only on the phone number field, a small coffee coupon raffle notice",
+   "item_card": "Close-up of a minimalist white business card reading a mind research lab, researcher name, a single mobile number, no address, no university name, a small round academic society logo with the words regular member institution in the corner, slightly glossy cheap paper",
+   "item_result": "Close-up of a printed enneagram style personality result sheet with a nine-point circle diagram, one line stretched unusually long, an empty interpretation box below with a single printed line, and a handwritten note in the corner saying rare type circled in red pen",
+   "item_tests": "Close-up of a cafe table with a pencil drawing of a house, a tree and a person on A4 paper, the house drawn without a door, and three picked value cards reading achievement, recognition and family in Korean",
+   "item_handout": "Close-up of numbered photocopied handouts titled classic reading level 1 on a folding desk, short paired lines with chapter and verse numbers joined by arrows, no book title and no organization name anywhere, a hand reaching to collect them back",
+   "item_lie_plan": "Close-up of a torn notebook page with a neat handwritten weekly table, Monday library study, Wednesday library study, Friday English academy consultation, Saturday volunteering, and one line at the bottom what to tell mom, a tiny smiley face doodle in the corner",
+   "item_postit": "Close-up of a yellow sticky note on a plain white fridge door, a couple of short handwritten Korean lines and a phone number pressed hard in black ballpoint pen"
+  }
+ },
+ "vars_init": {
+  "suspicion": 0,
+  "reliance": 0,
+  "ties": 6
+ },
+ "chapters": [
+  {
+   "id": "ch1",
+   "stage": "접근",
+   "title": "5분이면 돼요",
+   "date": "10월 넷째 주 화요일 밤",
+   "scenes": [
+    {
+     "id": "ch1_s1",
+     "bg": "cafe_night",
+     "cases": [
+      "c115",
+      "v011",
+      "c034",
+      "v080"
+     ],
+     "beats": [
+      {
+       "n": "밤 11시 40분. 대학가 24시간 카페 2층, 콘센트가 붙은 창가 자리. 유리창에 가을비가 비스듬히 붙는다."
+      },
+      {
+       "n": "노트북에는 채용 공고 탭이 열두 개 떠 있다. 펼쳐 둔 토익 문제집은 3주째 38쪽이다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "밥은 먹었니 수빈이 공기업 최종 붙었대 너도 힘내고"
+       }
+      },
+      {
+       "think": "힘내라는 말을 들으면 힘이 더 빠진다."
+      },
+      {
+       "phone": {
+        "from": "hansol",
+        "t": "오늘 편의점 야간 대타 ㅠ 문 잘 잠그고 자"
+       }
+      },
+      {
+       "n": "휴학한 지 일곱 달. 지갑 속 학생증은 그대로인데, 학교 정문을 넘어 본 지는 오래다."
+      },
+      {
+       "n": "계단 쪽 자리에서 여자가 일어선다. 베이지 카디건에 귀에는 펜을 꽂았고, 회색 펠트 케이스를 품에 안았다."
+      },
+      {
+       "n": "여자는 노트북을 같이 보는 커플 자리를 그냥 지나친다. 혼자 앉은 사람 앞에서만 걸음이 느려진다."
+      },
+      {
+       "who": "haram",
+       "expr": "neutral",
+       "t": "저… 공부하시는데 죄송해요. 5분이면 돼요. 잠깐 괜찮으세요?"
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "심리학과 대학원생인데요, 진로 성향 설문을 받고 있어요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "밤에 공부하시는 분들 응답이 좀 모자라서요. 추첨해서 커피 쿠폰도 드려요."
+      },
+      {
+       "n": "옆 테이블에서 남색 플리스를 입은 남자가 보온병 뚜껑을 돌려 닫으며 고개를 든다."
+      },
+      {
+       "who": "dohyun",
+       "expr": "smile",
+       "t": "저 방금 했는데 은근 재밌어요! 저 같은 휴학생 유형도 따로 있더라고요."
+      },
+      {
+       "think": "5분. 어차피 같은 지문을 세 번째 읽던 참이다."
+      },
+      {
+       "who": "me",
+       "t": "아, 네… 해 드릴게요."
+      },
+      {
+       "signal": "c115",
+       "hint": "둘러보니 2층에서 혼자 앉은 사람은 지우뿐이다."
+      }
+     ],
+     "next": "ch1_s2"
+    },
+    {
+     "id": "ch1_s2",
+     "bg": "cafe_night",
+     "cases": [
+      "c035",
+      "c004",
+      "v146",
+      "w025"
+     ],
+     "beats": [
+      {
+       "cg": "cg_survey",
+       "t": "하람이 태블릿을 돌려 내민다. 화면 맨 위에 '진로·성격 탐색 설문'."
+      },
+      {
+       "item": "item_survey",
+       "t": "문항은 30개. '최근 이유 없이 눈물이 난 적이 있다', '나는 내가 원하는 것을 안다'."
+      },
+      {
+       "think": "묘하게 내 얘기 같다."
+      },
+      {
+       "n": "체크하던 손가락이 몇 번이나 화면 위에서 멈춘다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "정답은 없어요. 지금 마음이랑 가까운 쪽으로만요."
+      },
+      {
+       "n": "하람은 화면이 아니라 지우의 손끝을 본다. 손가락이 멈추면 하람의 눈도 거기서 멈춘다."
+      },
+      {
+       "n": "마지막 화면에는 이름, 나이, 학교, 사는 형태(혼자·가족·룸메이트), 휴대폰 번호 칸이 있다."
+      },
+      {
+       "n": "다른 칸은 비워도 다음으로 넘어간다. 번호 칸 옆에만 빨간 별표가 붙어 있다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "결과지랑 쿠폰 보내 드리는 용도예요. 연구 끝나면 바로 지워요."
+      },
+      {
+       "think": "연구라는데, 어디 연구인지는 못 들었네."
+      },
+      {
+       "signal": "v146",
+       "hint": "빨간 별표가 자꾸 눈에 밟힌다. 진로 설문에 같이 사는 사람은 왜 묻지."
+      }
+     ],
+     "input": {
+      "npc": "haram",
+      "medium": "face",
+      "topic": "설문 연락처 칸",
+      "goal": "번호 칸을 채우게 한다. 결과지·쿠폰 때문이라고, 연구 끝나면 지운다고 안심시킨다",
+      "max_turns": 3,
+      "prompt": "번호 칸이 비어 있다. 하람이 펜을 손가락 사이로 돌리며 기다린다. 지우는 뭐라고 할까?",
+      "fallback_options": [
+       {
+        "t": "번호는 빼고 응답만 할게요. 어느 학교 연구인지 여쭤봐도 돼요?",
+        "fx": {
+         "suspicion": 2,
+         "flag": "no_number"
+        },
+        "note": "연락처 없이 응답하겠다는 말은 무례가 아니다. 소속을 묻는 것도 당연하다.",
+        "next": "ch1_s3"
+       },
+       {
+        "t": "어디서 하는 연구예요? 듣고 괜찮으면 적을게요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "asked_irb"
+        },
+        "note": "소속을 물은 건 잘했다. 다만 그럴듯한 대답 하나에 번호까지 건네기 쉽다.",
+        "next": "ch1_s3"
+       },
+       {
+        "t": "네, 적을게요. 쿠폰 당첨되면 좋겠네요.",
+        "fx": {
+         "reliance": 1,
+         "flag": "gave_number",
+         "suspicion": -1
+        },
+        "note": "번호를 적는 순간 다음 연락의 문이 열린다.",
+        "next": "ch1_s3"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "no_number"
+        },
+        "note": "연락처 없이 응답하겠다는 말은 무례가 아니다.",
+        "next": "ch1_s3"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "asked_irb"
+        },
+        "note": "소속을 물은 건 잘했다. 그럴듯한 대답 하나에 번호까지 건네기 쉽다.",
+        "next": "ch1_s3"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 1,
+         "flag": "gave_number",
+         "suspicion": -1
+        },
+        "note": "번호를 적는 순간 다음 연락의 문이 열린다.",
+        "next": "ch1_s3"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch1_s3",
+     "bg": "cafe_night",
+     "cases": [
+      "c116",
+      "c040",
+      "v089",
+      "v002"
+     ],
+     "beats": [
+      {
+       "n": "하람은 어떤 대답에도 서두르지 않는다. 고개를 끄덕이고, 잠깐 생각하다가 웃는다."
+      },
+      {
+       "if": "flag:no_number",
+       "who": "haram",
+       "expr": "smile",
+       "t": "그럼요, 번호는 안 적으셔도 돼요. 요즘 이상한 설문 많잖아요."
+      },
+      {
+       "if": "flag:no_number",
+       "who": "haram",
+       "expr": "neutral",
+       "t": "학교 연구는 아니고요, 학회에 등록된 연구소예요. 작은 데라 홈페이지는 아직 없어요."
+      },
+      {
+       "if": "flag:asked_irb",
+       "who": "haram",
+       "expr": "smile",
+       "t": "당연히 물어보셔야죠. 저도 길에서 설문 받으면 좀 무섭더라고요."
+      },
+      {
+       "if": "flag:asked_irb",
+       "who": "haram",
+       "expr": "neutral",
+       "t": "온결 마음연구소라고, 학회에 등록된 연구소예요. 홈페이지는 아직 없어요."
+      },
+      {
+       "if": "flag:gave_number",
+       "who": "haram",
+       "expr": "smile",
+       "t": "감사해요. 학회에 등록된 연구소라 걱정 안 하셔도 돼요."
+      },
+      {
+       "item": "item_card",
+       "t": "'온결 마음연구소 · 연구원 윤하람'. 번호 하나와 동그란 학회 로고. 주소도 학교 이름도 없다."
+      },
+      {
+       "if": "flag:asked_irb",
+       "who": "me",
+       "t": "아, 로고가 있네요. 그럼… 적을게요."
+      },
+      {
+       "if": "flag:asked_irb",
+       "n": "지우가 번호를 적자 하람이 \"감사해요\" 하고 화면을 닫는다."
+      },
+      {
+       "if": "flag:no_number",
+       "who": "haram",
+       "expr": "smile",
+       "t": "결과 궁금하시면 여기로 연락 주세요. 저 이 카페 자주 와요."
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "근데 문항 보니까… 요즘 많이 지치셨죠?"
+      },
+      {
+       "who": "me",
+       "t": "티 나요?"
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "티 나냐고요… 그렇게 물으시는 게 벌써 지친 거예요. 휴학하면 쉬는 게 아니라 계속 고민하게 되거든요."
+      },
+      {
+       "think": "처음 보는 사람인데, 오늘 들은 말 중에 제일 따뜻하다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "저도 석사 들어오기 전에 1년 쉬었어요. 그땐 이런 말 해 주는 사람이 없더라고요."
+      },
+      {
+       "signal": "c116",
+       "hint": "명함을 두 번 뒤집어 본다. 동그란 로고만 금박으로 반짝인다."
+      },
+      {
+       "n": "하람이 식은 라테를 들고 일어선다. 옆 테이블 보온병 남자도 비슷한 때 가방 지퍼를 올린다."
+      }
+     ],
+     "choice": {
+      "prompt": "명함 한 장이 노트북 옆에 남아 있다. 지우는…",
+      "options": [
+       {
+        "t": "명함 사진을 찍어 두고, 집에 가서 검색해 보기로 한다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "card_search"
+        },
+        "note": "확인하려는 작은 습관이 첫 번째 방패다.",
+        "next": "ch1_s4"
+       },
+       {
+        "t": "괜히 캐묻는 사람 같아서, 고맙다고만 하고 넘긴다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "친절에 미안해서 확인을 미루는 마음이 가장 흔한 틈이다.",
+        "next": "ch1_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch1_s4",
+     "bg": "shared_flat",
+     "cases": [
+      "v020",
+      "v101",
+      "w024"
+     ],
+     "beats": [
+      {
+       "n": "새벽 1시 반. 투룸 현관에 한솔의 운동화가 없다. 보일러가 덜컹거리며 돈다."
+      },
+      {
+       "if": "flag:card_search",
+       "n": "지우는 거실 바닥에 앉아 명함 사진을 띄우고 '온결 마음연구소'를 검색한다."
+      },
+      {
+       "if": "flag:card_search",
+       "n": "홈페이지는 나오지 않는다. 인스타그램 계정 하나에 게시물 열두 개, 팔로워는 마흔 명 남짓."
+      },
+      {
+       "if": "flag:card_search",
+       "n": "'상담 받고 많이 편해졌어요' 같은 댓글들. 댓글 단 계정을 눌러 보면 서로가 서로를 팔로우하고 있다."
+      },
+      {
+       "if": "flag:card_search",
+       "think": "작은 연구소면 이럴 수도 있지."
+      },
+      {
+       "if": "flag:card_search",
+       "signal": "v020",
+       "hint": "프로필 사진을 넘기던 엄지가 멈춘다. 다들 아는 사이 같다."
+      },
+      {
+       "if": "flag:gave_number",
+       "phone": {
+        "from": "haram",
+        "t": "오늘 설문 고마웠어요! 늦었는데 푹 주무세요."
+       }
+      },
+      {
+       "if": "flag:asked_irb",
+       "phone": {
+        "from": "haram",
+        "t": "오늘 설문 고마웠어요! 늦었는데 푹 주무세요."
+       }
+      },
+      {
+       "think": "누가 내 얘기를 물어봐 준 게 얼마 만이지."
+      },
+      {
+       "n": "도어락 소리. 한솔이 패딩에 편의점 핫바 냄새를 묻히고 들어온다."
+      },
+      {
+       "who": "hansol",
+       "expr": "tired",
+       "t": "안 잤어? 나 오늘 진상 세 명 연속. ㄹㅇ…"
+      },
+      {
+       "who": "me",
+       "t": "고생했다. 나 오늘 카페에서 심리 설문 같은 거 했어."
+      },
+      {
+       "who": "hansol",
+       "expr": "laugh",
+       "t": "너 그런 거 좋아하잖아. 결과 나오면 보여 줘. …아 몰라, 씻고 잘래."
+      },
+      {
+       "think": "하려던 말이 몇 개 더 있었는데."
+      },
+      {
+       "n": "욕실 문이 닫히고, 물소리가 벽을 타고 울린다."
+      }
+     ],
+     "next": "ch1_s5",
+     "branch": [
+      {
+       "if": "flag:no_number",
+       "next": "ch1_s5b"
+      }
+     ]
+    },
+    {
+     "id": "ch1_s5",
+     "bg": "bus_stop_night",
+     "cases": [
+      "c036",
+      "v012",
+      "w029",
+      "v133"
+     ],
+     "beats": [
+      {
+       "n": "도서관에서 나와 정류장에 서자 휴대폰이 울린다. '푹 주무세요'가 왔던 번호다. 사흘 뒤 금요일 저녁 7시."
+      },
+      {
+       "n": "수화기 너머로 복사기 돌아가는 소리가 들린다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "지우 씨, 저 화요일 밤에 카페에서 설문 받은 윤하람이에요. 응답 정말 꼼꼼하게 해 주셨더라고요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "커피 쿠폰 당첨되셨어요. 문자로 보내 드릴게요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그리고 결과가 좀 특이하게 나왔어요. 교수님이 보시더니 직접 설명해 드리고 싶대요."
+      },
+      {
+       "who": "me",
+       "t": "특이하게요? 어떻게요?"
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "전화로 대충 말씀드리면 오해하실 수도 있어서요. 결과는 만나서 알려 드릴게요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "역 앞 카페에서 30분이면 돼요. 다음 주 화요일 2시, 괜찮으세요?"
+      },
+      {
+       "phone": {
+        "from": "문자",
+        "t": "[온결] 설문 참여 감사합니다. 아메리카노 기프티콘이 도착했습니다."
+       }
+      },
+      {
+       "think": "특이하다. 칭찬인지 진단인지 모르겠는데, 그 말만 귀에 남는다."
+      },
+      {
+       "if": "flag:asked_irb",
+       "think": "연구소 이름 말고는, 아는 게 없다."
+      },
+      {
+       "signal": "c036",
+       "hint": "통화가 끝난 휴대폰이 귀에 뜨뜻하다. 통화 기록엔 3분 12초가 찍혀 있다."
+      }
+     ],
+     "choice": {
+      "prompt": "하람이 대답을 기다린다. 전광판의 버스 안내가 '곧 도착'으로 바뀐다.",
+      "options": [
+       {
+        "t": "결과는 문자나 메일로 보내 주실 수 있어요?",
+        "fx": {
+         "suspicion": 2,
+         "flag": "ask_text"
+        },
+        "note": "결과를 글로 달라고 하면 '만나야 하는 이유'가 사라진다.",
+        "next": "ch1_s6"
+       },
+       {
+        "t": "요즘 좀 바빠서요. 생각해 보고 연락드릴게요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "postpone"
+        },
+        "note": "결정을 미루는 것도 훌륭한 거절이다.",
+        "next": "ch1_s6"
+       },
+       {
+        "t": "네, 화요일에 갈게요.",
+        "fx": {
+         "reliance": 1,
+         "flag": "accept_meet",
+         "suspicion": -1
+        },
+        "note": "1:1로 다시 만나게 하는 것, 접근 단계는 거기까지가 목표다.",
+        "next": "ch1_s6"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch1_s5b",
+     "bg": "cafe_night",
+     "cases": [
+      "w027",
+      "w022",
+      "c007",
+      "c036"
+     ],
+     "beats": [
+      {
+       "n": "사흘 뒤 금요일 밤 11시. 같은 카페, 같은 창가 자리. 비는 그쳤고 유리창에 물자국만 남았다."
+      },
+      {
+       "n": "베이지 카디건이 계단을 올라온다. 하람이 곧장 이쪽으로 온다. 손에 접힌 종이 한 장을 들었다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "역시 여기 계셨네요. 화요일 이후로 두 번 왔는데 못 뵀어요."
+      },
+      {
+       "think": "두 번이나? 내가 이 시간에 여기 있는 건 어떻게 알고."
+      },
+      {
+       "signal": "w027",
+       "hint": "창밖을 보는 척해도, 등 뒤 계단 쪽이 자꾸 신경 쓰인다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "결과가 좀 특이하게 나와서요. 교수님이 직접 설명해 드리고 싶대요."
+      },
+      {
+       "item": "item_result",
+       "t": "출력한 결과지. 아홉 개 점을 이은 원 그림에 한 줄만 유난히 길다. 구석에 빨간 펜으로 '특이 유형'."
+      },
+      {
+       "n": "그래프 아래 해설 칸은 비어 있다. '해석은 상담 시 제공', 그 한 줄뿐이다."
+      },
+      {
+       "who": "me",
+       "t": "해석은… 여기 없네요?"
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "글로 보시면 오해하기 쉬워서요. 결과는 만나서 알려 드릴게요. 30분이면 돼요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "약속 잡게 카톡만 알려 주실래요? 번호 아니어도 괜찮아요."
+      },
+      {
+       "signal": "c036",
+       "hint": "결과지는 아직 하람의 손에 있다. 접힌 자국을 따라 종이가 다시 오므라든다."
+      }
+     ],
+     "choice": {
+      "prompt": "하람이 휴대폰 QR 화면을 내민 채 기다린다. 지우는…",
+      "options": [
+       {
+        "t": "결과는 지금 여기서 설명해 주세요. 따로 만나진 않을게요.",
+        "fx": {
+         "suspicion": 2,
+         "flag": "ask_here"
+        },
+        "note": "지금 이 자리에서 못 하는 설명이라면, 따로 만나서 들을 이유도 없다.",
+        "next": "ch1_s6"
+       },
+       {
+        "t": "생각해 볼게요. 카톡은 다음에요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "postpone_b"
+        },
+        "note": "다음으로 미루는 것도 훌륭한 거절이다.",
+        "next": "ch1_s6"
+       },
+       {
+        "t": "카톡 알려 드릴게요. 언제 만나요?",
+        "fx": {
+         "reliance": 1,
+         "flag": "accept_b",
+         "suspicion": -1
+        },
+        "note": "번호 대신 카톡이어도, 다음 연락의 문은 똑같이 열린다.",
+        "next": "ch1_s6"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch1_s6",
+     "bg": "alley_night",
+     "cases": [
+      "c073",
+      "v012",
+      "v134",
+      "w029"
+     ],
+     "beats": [
+      {
+       "n": "토요일 밤, 원룸촌 골목. 편의점 봉지 안에서 컵라면 두 개가 서로 부딪힌다."
+      },
+      {
+       "if": "flag:ask_text",
+       "phone": {
+        "from": "haram",
+        "t": "결과 사진 보내 드려요. [사진] 해설은 만나서 같이 봐요."
+       }
+      },
+      {
+       "if": "flag:ask_text",
+       "n": "사진에는 그래프와 빨간 동그라미 '특이 유형'뿐이다. 해설 칸은 손바닥에 가려져 있다."
+      },
+      {
+       "if": "flag:ask_text",
+       "phone": {
+        "from": "haram",
+        "t": "이 유형이 드물어서, 글로 보면 꼭 오해가 생긴대요. 30분만 내 주실래요?"
+       }
+      },
+      {
+       "if": "flag:postpone",
+       "phone": {
+        "from": "haram",
+        "t": "바쁘신데 부담 드렸네요. 천천히 생각하세요."
+       }
+      },
+      {
+       "if": "flag:postpone",
+       "phone": {
+        "from": "haram",
+        "t": "아 그리고 교수님이 화요일 2시는 비워 두신대요. 이런 유형 진짜 드물대요."
+       }
+      },
+      {
+       "if": "flag:accept_meet",
+       "phone": {
+        "from": "haram",
+        "t": "화요일 2시, 역 2번 출구 바로 앞 카페예요. 편하게 오세요."
+       }
+      },
+      {
+       "if": "flag:accept_meet",
+       "phone": {
+        "from": "haram",
+        "t": "교수님이 지우 씨 같은 유형 진짜 드물대요. 저도 궁금해요."
+       }
+      },
+      {
+       "if": "flag:ask_here",
+       "n": "어젯밤 하람은 \"여기선 좀 시끄러워서요\" 하고 결과지만 두고 갔다. 오늘은 카페를 나서는데 직원이 쪽지를 건넸다."
+      },
+      {
+       "if": "flag:ask_here",
+       "n": "'해석 원하시면 화요일 2시, 역 2번 출구 앞 카페에 있을게요. 교수님도 이런 유형 드물대요. — 하람'"
+      },
+      {
+       "if": "flag:postpone_b",
+       "n": "오늘 카페를 나서는데 직원이 쪽지를 건넸다. 카톡 QR 코드 아래 손글씨 한 줄."
+      },
+      {
+       "if": "flag:postpone_b",
+       "n": "'화요일 2시, 역 2번 출구 앞 카페에 있을게요. 교수님도 이런 유형 드물대요. — 하람'"
+      },
+      {
+       "if": "flag:accept_b",
+       "phone": {
+        "from": "haram",
+        "t": "화요일 2시, 역 2번 출구 바로 앞 카페예요. 교수님도 지우 씨 유형 드물대요."
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "주말에 집에 오니 아빠가 너 요즘 뭐하냐고 묻더라"
+       }
+      },
+      {
+       "think": "뭐 하냐고. 나도 그게 궁금하다."
+      },
+      {
+       "think": "드문 유형. 일곱 달 동안 아무도 나한테 그런 말을 안 했다."
+      },
+      {
+       "signal": "c073",
+       "hint": "달력 앱을 열었다 닫는다. 화요일 2시 칸은 아직 비어 있다."
+      }
+     ],
+     "choice": {
+      "prompt": "골목 끝 편의점 불빛 아래서, 지우는 화요일 2시를 두고…",
+      "options": [
+       {
+        "t": "'연구 소속이랑 승인 번호부터 알려 주세요'라고 하람에게 보낸다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "demand_id"
+        },
+        "note": "정상적인 연구라면 바로 답할 수 있는 질문이다.",
+        "next": "ch1_s7"
+       },
+       {
+        "t": "30분만 듣고 오자, 하고 가기로 한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "'30분만'은 대개 길어진다."
+       },
+       {
+        "t": "가 보되, 한솔에게 장소와 시간을 보내 둔다",
+        "fx": {
+         "suspicion": 1,
+         "ties": 1,
+         "flag": "told_location"
+        },
+        "note": "누군가 내가 어디 있는지 아는 것만으로도 덜 혼자가 된다."
+       }
+      ]
+     },
+     "branch": [
+      {
+       "if": "flag:ask_here",
+       "next": "ch2_s0"
+      },
+      {
+       "if": "flag:postpone_b",
+       "next": "ch2_s0"
+      }
+     ],
+     "next": "ch2_s1"
+    },
+    {
+     "id": "ch1_s7",
+     "bg": "shared_flat",
+     "cases": [
+      "w016",
+      "v089",
+      "c116"
+     ],
+     "beats": [
+      {
+       "n": "자정, 투룸 거실. 한솔은 오늘도 야간 알바다. 메시지를 보내고 휴대폰을 내려놓기도 전에 진동이 온다."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "연구 소속이랑 승인 번호 먼저 알 수 있을까요? 확인하고 갈게요."
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "왜요? 뭐가 이상하세요?"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "학회 정회원 기관이에요. 승인 번호는 교수님 서류에 있어서 화요일에 보여 드릴게요."
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "결과는 교수님이 직접 설명하셔야 정확해요. 30분이면 돼요."
+       }
+      },
+      {
+       "signal": "w016",
+       "hint": "보내기 버튼에서 손을 떼기도 전에 답장이 와 있다. 물음표 두 개가 화면에 나란히 선다."
+      },
+      {
+       "think": "번호 하나 적어 보내면 되는 일 아닌가."
+      },
+      {
+       "if": "flag:card_search",
+       "think": "검색해서 나온 건 인스타그램 계정 하나였다."
+      },
+      {
+       "n": "사진첩 맨 앞에 명함 사진이 있다. 엄지로 벌리자 동그란 학회 로고가 화면을 채운다."
+      }
+     ],
+     "choice": {
+      "prompt": "화요일까지 사흘 남았다. 지우는…",
+      "options": [
+       {
+        "t": "명함의 학회 로고를 직접 검색해 본다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "searched_logo"
+        },
+        "note": "상대가 주는 정보 말고, 내가 직접 찾은 정보로 확인하자.",
+        "next": "end_early"
+       },
+       {
+        "t": "화요일에 승인 번호를 직접 보기로 하고 가 본다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "'만나서 보여 주겠다'는 말은 만나야 할 이유를 하나 더 만든다."
+       }
+      ]
+     },
+     "branch": [
+      {
+       "if": "flag:ask_here",
+       "next": "ch2_s0"
+      },
+      {
+       "if": "flag:postpone_b",
+       "next": "ch2_s0"
+      }
+     ],
+     "next": "ch2_s1"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "stage": "관계",
+   "title": "특별히 무료로",
+   "date": "11월 첫째 주 화요일 오후",
+   "scenes": [
+    {
+     "id": "ch2_s0",
+     "bg": "cafe_night",
+     "cases": [
+      "w027",
+      "c007",
+      "v108"
+     ],
+     "beats": [
+      {
+       "n": "월요일 밤 11시, 카페 창가 자리. 노트북 옆에 쪽지가 펼쳐져 있다. 화요일 2시, 역 2번 출구 앞 카페."
+      },
+      {
+       "n": "베이지 카디건이 계단을 올라온다. 이번에도 하람은 곧장 이쪽 자리로 온다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "내일 오시는 거죠? 혹시 몰라서 들러 봤어요."
+      },
+      {
+       "think": "혹시 몰라서. 내가 이 시간에 여기 있을 줄 알고."
+      },
+      {
+       "signal": "c007",
+       "hint": "노트북 구석의 시계는 11시 2분. 지난번에도 딱 이쯤이었다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "이제 쪽지 말고 카톡으로 해요. 시간 바뀌면 연락드려야 하니까요."
+      },
+      {
+       "if": "flag:postpone_b",
+       "think": "'카톡은 다음에요.' 그 '다음'이 벌써 왔다."
+      },
+      {
+       "if": "flag:ask_here",
+       "think": "여기서 설명해 달라고 했을 땐, 시끄럽다면서 결과지만 두고 갔었지."
+      },
+      {
+       "n": "하람이 휴대폰 QR 화면을 내민 채 기다린다. 노트북 불빛 옆에서 그 화면만 유난히 밝다."
+      }
+     ],
+     "choice": {
+      "prompt": "QR 화면 앞에서, 지우는…",
+      "options": [
+       {
+        "t": "QR을 찍는다. 내일 만나기로 한 사람이니까",
+        "fx": {
+         "reliance": 1,
+         "flag": "qr_ok",
+         "suspicion": -1
+        },
+        "note": "미뤄 둔 연락처는 '혹시 몰라서' 찾아온 친절 앞에서 쉽게 건네진다.",
+        "next": "ch2_s1"
+       },
+       {
+        "t": "'카톡 말고 문자로만 해 주세요' 하고 번호를 적어 준다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "sms_only"
+        },
+        "note": "연락 방법을 내가 정한 건 좋다. 다만 번호가 건네진 뒤로는 연락이 한쪽에서만 늘어나기 쉽다.",
+        "next": "ch2_s1"
+       },
+       {
+        "t": "'카톡은 안 할게요. 내일 결과만 듣고 올게요'라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "qr_no"
+        },
+        "note": "연락처 없이 결과만 듣겠다는 말은 정당하다. 그 말에 상대가 어떻게 나오는지 보자.",
+        "next": "end_early_s0"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s1",
+     "bg": "station_cafe",
+     "cases": [
+      "c048",
+      "v050",
+      "v051",
+      "v053",
+      "v038",
+      "v134"
+     ],
+     "beats": [
+      {
+       "n": "화요일 오후 2시, 역 2번 출구 바로 앞 체인 카페. 창가 2인석에 하람이 먼저 와 있다."
+      },
+      {
+       "if": "flag:postpone",
+       "n": "생각해 보겠다고 한 뒤로 하람은 재촉하지 않았다. 대신 '화요일 2시'가 두 번 더 왔다."
+      },
+      {
+       "if": "flag:ask_here",
+       "n": "쪽지에 적힌 그 시간이다. 결과지의 빈 해설 칸이 며칠 내내 머릿속에 남아 있었다."
+      },
+      {
+       "if": "flag:postpone_b",
+       "n": "쪽지에 적힌 그 시간이다. 결과지의 빈 해설 칸이 며칠 내내 머릿속에 남아 있었다."
+      },
+      {
+       "if": "flag:told_location",
+       "n": "들어오기 전, 한솔에게 카페 위치를 보냈다. 답은 'ㅇㅋ' 두 글자였다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "와 주셨네요. 고마워요."
+      },
+      {
+       "if": "flag:ask_text",
+       "who": "haram",
+       "expr": "smile",
+       "t": "사진은 일부라 궁금하셨죠. 오늘은 다 말씀드릴게요."
+      },
+      {
+       "if": "flag:demand_id",
+       "who": "haram",
+       "expr": "neutral",
+       "t": "아, 승인 번호요. 교수님이 서류를 연구실에 두고 오셨대요. 다음엔 꼭 보여 드릴게요."
+      },
+      {
+       "if": "flag:demand_id",
+       "think": "다음에. 그럼 오늘은 뭘 보고 판단하지."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "결과 보기 전에 몇 가지만 더 해 볼게요. 금방 끝나요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "집이랑 나무랑 사람, 그려 보실래요? 잘 그릴 필요 없어요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "그리고 이 카드 중에 제일 중요한 거 세 장만 골라 주세요."
+      },
+      {
+       "item": "item_tests",
+       "t": "문 없는 집, 가지가 한쪽으로 쏠린 나무, 작은 사람. 고른 카드는 '성취', '인정', '가족'."
+      },
+      {
+       "n": "하람은 그림보다 그리는 손을 더 오래 본다. 지우개가 오갈 때마다 펜 끝이 태블릿 위에서 움직인다."
+      },
+      {
+       "who": "me",
+       "t": "이게… 결과 해석이랑 상관있는 거예요?"
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "그럼요. 지우 씨가 어떤 분인지 알아야 제대로 말씀드리죠."
+      },
+      {
+       "signal": "v053",
+       "hint": "결과 얘기는 언제 나오나. 연필 끝만 자꾸 종이에 눌린다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "지우 씨는 남이 기대하는 모습에 자기를 맞춰 온 분 같아요."
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "그래서 정작 뭘 원하냐고 물으면, 머리가 하얘지죠?"
+      },
+      {
+       "think": "맞다. 너무 맞아서 목이 조금 막힌다."
+      },
+      {
+       "who": "me",
+       "t": "하얘지는 정도가 아니라… 그냥 없어요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "없다… 그 말 좋네요. 그렇게 솔직하게 말하는 분 별로 없어요."
+      },
+      {
+       "who": "haram",
+       "expr": "neutral",
+       "t": "'가족' 카드는 왜 고르셨어요? 부모님이 기대를 많이 하셨어요?"
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "편하게 말씀하셔도 돼요. 여기서 한 얘기는 밖에 안 나가요."
+      },
+      {
+       "signal": "v038",
+       "hint": "질문 사이사이 하람의 펜이 태블릿 위를 짧게 긁는다."
+      }
+     ],
+     "choice": {
+      "prompt": "하람이 찻잔을 내려놓고 기다린다. 지우는…",
+      "options": [
+       {
+        "t": "아빠의 명예퇴직, 엄마의 기대, 휴학한 진짜 이유까지 털어놓는다",
+        "fx": {
+         "reliance": 2,
+         "flag": "told_family",
+         "suspicion": -1
+        },
+        "note": "깊은 고민을 일찍 털어놓을수록 상대는 나를 움직일 손잡이를 얻는다.",
+        "next": "ch2_s2"
+       },
+       {
+        "t": "'다들 그렇죠' 하고 웃으며 결과지 얘기로 돌린다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "kept_private"
+        },
+        "note": "검사 해석을 듣는 데 내 사정을 다 말할 필요는 없다.",
+        "next": "ch2_s2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s2",
+     "bg": "riverside_park",
+     "cases": [
+      "w030",
+      "v067",
+      "v049",
+      "c023"
+     ],
+     "beats": [
+      {
+       "n": "30분은 1시간 반이 된다. 카페를 나와 강변까지 걷는다. 11월 초라 해가 벌써 기운다."
+      },
+      {
+       "n": "하람이 노점 앞에서 멈춰 붕어빵 네 개를 산다. 지우가 지갑을 꺼내기도 전에 계산이 끝난다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "팥이랑 슈크림 두 개씩이요. 고르는 거 힘드시잖아요. 둘 다 드세요."
+      },
+      {
+       "who": "me",
+       "t": "검사 결과를 이렇게 써먹어요?"
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "직업병이에요."
+      },
+      {
+       "n": "하람은 자기 이야기도 한다. 휴학하던 해, 아무도 전화하지 않던 겨울, 원룸에서 혼자 먹던 편의점 도시락."
+      },
+      {
+       "think": "나랑 똑같네."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그때 누가 괜찮다고 한마디만 해 줬어도 좋았을 텐데요. 그래서 이 공부 시작했어요."
+      },
+      {
+       "if": "flag:told_family",
+       "who": "haram",
+       "expr": "concern",
+       "t": "아버님 얘기 듣는데 남 일 같지 않았어요. 지우 씨 혼자 많이 버티셨네요."
+      },
+      {
+       "if": "flag:kept_private",
+       "who": "haram",
+       "expr": "smile",
+       "t": "오늘 얘기 많이 안 하셔도 괜찮아요. 천천히 하셔도 돼요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "원래 상담은 회기당 비용이 있는데요, 교수님이 지우 씨는 특별히 무료로 하자셨어요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "3주만 더 이어 가 볼까요? 매주 월요일 저녁 7시요."
+      },
+      {
+       "signal": "w030",
+       "hint": "붕어빵은 식어 가는데, 월요일 7시는 벌써 정해진 일처럼 들린다."
+      }
+     ],
+     "choice": {
+      "prompt": "붕어빵 봉투가 손바닥을 데운다. 지우는…",
+      "options": [
+       {
+        "t": "'네, 월요일 7시요' 하고 바로 대답한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "무료와 특별함이 함께 오면 거절이 미안해진다.",
+        "next": "ch2_s3"
+       },
+       {
+        "t": "원래 얼마예요? 어디서 운영하는지 알려 주시면 생각해 볼게요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "asked_fee"
+        },
+        "note": "무료인 이유와 운영 주체를 묻는 건 당연한 확인이다.",
+        "next": "ch2_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s3",
+     "bg": "shared_flat",
+     "cases": [
+      "w009",
+      "v013",
+      "v060",
+      "w024"
+     ],
+     "beats": [
+      {
+       "n": "목요일 밤, 거실 접이식 상 위에 컵라면 두 개와 김치 한 통이 놓여 있다."
+      },
+      {
+       "n": "한솔은 다음 주 면접 자소서를 고치며 라면을 먹는다. 노트북에서 눈을 떼지 않는다."
+      },
+      {
+       "if": "flag:told_location",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "아 맞다, 화요일 그 카페 어땠어? 위치만 보내 놓고 말이 없길래."
+      },
+      {
+       "who": "me",
+       "t": "그 설문 결과 해석 받았는데, 진짜 소름 돋게 맞더라."
+      },
+      {
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "그거 원래 누구한테나 맞는 말 써 놓는 거잖아. 바넘 효과."
+      },
+      {
+       "who": "hansol",
+       "expr": "laugh",
+       "t": "나 해도 똑같이 나올걸. '당신은 눈치를 보지만 속엔 열정이…' 이런 거."
+      },
+      {
+       "think": "반은 장난인 거 안다. 나머지 반이 따끔하다."
+      },
+      {
+       "if": "flag:asked_fee",
+       "who": "me",
+       "t": "근데 원래 돈 받는 상담인데 나는 무료래. 어디서 하는 건지는 아직 말 안 해 줬어."
+      },
+      {
+       "if": "flag:asked_fee",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "공짜면 일단 좋은 거 아냐? 돈 내라 하면 그때 튀어."
+      },
+      {
+       "who": "hansol",
+       "expr": "tired",
+       "t": "미안, 나 이거 자정까지 내야 돼. 이따 얘기해."
+      },
+      {
+       "n": "한솔의 방문이 닫히고 타자 소리만 새어 나온다. 김치 통 뚜껑은 열린 채다."
+      },
+      {
+       "phone": {
+        "from": "dohyun",
+        "t": "안녕하세요! 저 그때 카페 옆자리 보온병이요 ㅎㅎ 하람 쌤이 연락처 알려 주셨어요!"
+       }
+      },
+      {
+       "phone": {
+        "from": "dohyun",
+        "t": "저도 쌤한테 해석 받고 진짜 많이 좋아졌어요. 다음에 밥 한번 먹어요!"
+       }
+      },
+      {
+       "think": "하람 씨가 내 번호를 줬다고? 나한테는 안 물어보고."
+      },
+      {
+       "signal": "w009",
+       "hint": "저장 안 된 번호의 프로필 사진을 한참 본다. 보온병을 든 남자가 웃고 있다."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "오늘 하루는 어땠어요? 지우 씨 얘기 듣고 싶어요"
+       }
+      },
+      {
+       "n": "지우는 열려 있던 김치 통 뚜껑을 닫는다. 답장 창에 '오늘은'까지 쳤다가 손을 멈춘다."
+      }
+     ],
+     "next": "ch2_s4"
+    },
+    {
+     "id": "ch2_s4",
+     "bg": "haram_study_room",
+     "cases": [
+      "v140",
+      "v064",
+      "v090",
+      "v037",
+      "v007",
+      "v141",
+      "c048"
+     ],
+     "beats": [
+      {
+       "n": "11월 둘째 주 월요일 저녁 7시. 역 근처 상가 4층, 복도 끝 방문에 A4 한 장이 붙어 있다. '상담 중'."
+      },
+      {
+       "if": "flag:asked_fee",
+       "n": "하람의 답은 그 주 안에 왔다. '연구 참여자라 무료예요. 운영은 교수님 연구실이고요.'"
+      },
+      {
+       "if": "flag:asked_fee",
+       "n": "지우는 '그럼 한 번만 더 가 볼게요'라고 답했다."
+      },
+      {
+       "n": "방 안에 의자가 셋. 그중 하나에 보온병을 든 남자가 앉아 있다. 도현이다."
+      },
+      {
+       "who": "dohyun",
+       "expr": "smile",
+       "t": "어, 지우 씨! 세상 좁죠? 저도 오늘 교수님 뵈러 왔어요!"
+      },
+      {
+       "n": "회색 코트를 입은 40대 여자가 들어온다. 도현이 \"교수님, 보온병 여기 둘게요\" 하며 익숙하게 차를 따른다."
+      },
+      {
+       "signal": "v090",
+       "hint": "찻잔을 놓는 도현의 손이 망설임 없다. 처음 온 사람 손 같지가 않다."
+      },
+      {
+       "who": "haram",
+       "expr": "neutral",
+       "t": "오늘은 교수님이 직접 봐 주실 거예요. 저는 아직 배우는 중이라서요."
+      },
+      {
+       "who": "seo",
+       "expr": "smile",
+       "t": "반가워요, 지우 씨. 대학에 있고, 상급병원 심리상담 쪽에도 나가요."
+      },
+      {
+       "think": "어느 대학이요, 하고 물을 틈이 없다."
+      },
+      {
+       "if": "flag:told_family",
+       "who": "seo",
+       "expr": "earnest",
+       "t": "아버님 명예퇴직하시고 집에서 말이 줄었다고요. 하람이한테 들었어요."
+      },
+      {
+       "if": "flag:kept_private",
+       "who": "seo",
+       "expr": "earnest",
+       "t": "그림에서 집에 문을 안 그렸다면서요. 하람이가 보여 줬어요."
+      },
+      {
+       "think": "하람 씨 앞에서만 꺼낸 건데."
+      },
+      {
+       "signal": "v064",
+       "hint": "처음 보는 사람 입으로 들으니, 내 얘기가 남의 얘기처럼 낯설다."
+      },
+      {
+       "who": "seo",
+       "expr": "earnest",
+       "t": "어릴 때 착하다는 말 많이 들었죠? 그 말이 상이 아니라 숙제였을 거예요."
+      },
+      {
+       "who": "seo",
+       "expr": "earnest",
+       "t": "지우 씨는 늘 남의 편만 들었네요. 자기 편은 한 번도 못 들어 주고. 그렇죠?"
+      },
+      {
+       "cg": "cg_tears",
+       "t": "눈물이 먼저 나온다. 서 교수가 티슈를 내밀고, 하람이 등을 가만히 쓸어 준다."
+      },
+      {
+       "who": "dohyun",
+       "expr": "earnest",
+       "t": "저도 처음에 여기서 엄청 울었어요. 그다음부터 진짜 좋아졌어요."
+      },
+      {
+       "who": "seo",
+       "expr": "neutral",
+       "t": "지금 마음이 굉장히 불안한 상태시네요. 이런 불안은 오래가면 몸까지 상해요. 지금 잡아야 해요."
+      },
+      {
+       "who": "seo",
+       "expr": "smile",
+       "t": "오늘은 여기까지 해요. 많이 열렸어요. 이런 날은 꼭 푹 자야 해요."
+      },
+      {
+       "signal": "v141",
+       "hint": "티슈를 쥔 손이 아직 떨린다. 서 교수는 그사이 다음 상담 날짜를 수첩에 적고 있다."
+      }
+     ],
+     "choice": {
+      "prompt": "눈물이 잦아들고, 지우는…",
+      "options": [
+       {
+        "t": "코를 풀고 묻는다. '교수님은 어느 학교, 어느 병원이세요? 자격증은요?'",
+        "fx": {
+         "suspicion": 2,
+         "flag": "asked_cred"
+        },
+        "note": "해석하는 사람이 바뀌면 소속과 자격을 묻는 게 당연하다.",
+        "next": "ch2_s5"
+       },
+       {
+        "t": "이 따뜻함에 기대 조용히 고개를 끄덕인다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "강한 감정 직후에는 판단이 흐려진다. 결정은 다음 날로 미루자.",
+        "next": "ch2_s5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s5",
+     "bg": "cafe_night",
+     "cases": [
+      "v002",
+      "v088",
+      "c073",
+      "v108"
+     ],
+     "beats": [
+      {
+       "n": "지우는 노트북을 덮어 둔 채 창밖의 젖은 간판만 본다. 그 주 일요일 밤, 카페 창가 자리다."
+      },
+      {
+       "if": "flag:asked_cred",
+       "n": "월요일 그 방에서 서 교수는 \"좋은 질문이에요\" 하고 웃었다. 대답은 \"차차 알게 될 거예요\"였다."
+      },
+      {
+       "if": "flag:asked_cred",
+       "phone": {
+        "from": "haram",
+        "t": "교수님 명함이에요. [사진] 질문 많은 분이 잘 나으신다고 오히려 좋아하셨어요"
+       }
+      },
+      {
+       "if": "flag:asked_cred",
+       "n": "사진 속 명함에는 '심리상담 전문가 · 외래교수 서○○'. 학교 이름 자리에 그 동그란 학회 로고가 있다."
+      },
+      {
+       "if": "flag:asked_cred",
+       "signal": "v002",
+       "hint": "명함 사진을 손가락으로 벌려 본다. 글자는 커지는데 찾아볼 단서는 그대로다."
+      },
+      {
+       "n": "엄마 전화다. 진동이 두 번 울릴 때까지 화면만 보다가 받는다."
+      },
+      {
+       "who": "mom",
+       "expr": "neutral",
+       "t": "응 밥은 먹었고? 아빠가 공무원 시험 알아보라더라. 학원비는 보태 준대."
+      },
+      {
+       "who": "me",
+       "t": "엄마, 나 알아서 한다고 했잖아."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "알아서 한다는 게 뭔데. 엄마는 답답해서 그러지. 너 목소리가 요즘…"
+      },
+      {
+       "n": "통화는 3분. 끊고 나서도 휴대폰 화면이 한참 꺼지지 않는다."
+      },
+      {
+       "think": "서 교수님이면 '그건 엄마의 불안이지 지우 씨 잘못이 아니에요'라고 했겠지."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "지우 씨, 내일 월요일 7시 맞죠? 교수님이 지우 씨 시간은 꼭 비워 두신대요"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "다른 분들은 몇 주씩 기다리세요. 지우 씨는 진짜 특별한 경우예요"
+       }
+      },
+      {
+       "signal": "c073",
+       "hint": "'특별한 경우'에서 눈이 멈춘다. 방금 들은 엄마 목소리보다 그 글자가 더 따뜻하다."
+      }
+     ],
+     "input": {
+      "npc": "haram",
+      "medium": "phone",
+      "topic": "서 교수 해석 상담",
+      "goal": "내일 서 교수 해석 상담에 오게 한다. 특별히 무료라는 점을 부담 없게 꺼낸다",
+      "max_turns": 3,
+      "prompt": "하람에게 답장을 쓴다. 지우는 뭐라고 보낼까?",
+      "fallback_options": [
+       {
+        "t": "교수님 성함이랑 병원 이름 알려 주시면 확인해 보고 갈게요.",
+        "fx": {
+         "suspicion": 2,
+         "flag": "verify_prof"
+        },
+        "note": "확인할 수 있는 정보를 달라는 요구는 무례가 아니다.",
+        "next": "ch2_s6"
+       },
+       {
+        "t": "이번 주는 좀 쉬고 싶어요. 다음에 연락드릴게요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "skip_week"
+        },
+        "note": "쉬겠다는 말에 상대가 어떻게 반응하는지가 신호가 된다.",
+        "next": "ch2_s6"
+       },
+       {
+        "t": "네, 내일 갈게요. 교수님께 감사하다고 전해 주세요.",
+        "fx": {
+         "reliance": 2,
+         "suspicion": -1
+        },
+        "note": "고마움이 커질수록 질문은 작아진다.",
+        "next": "ch2_s6"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "verify_prof"
+        },
+        "note": "확인할 수 있는 정보를 달라는 요구는 무례가 아니다.",
+        "next": "ch2_s6"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "skip_week"
+        },
+        "note": "쉬겠다는 말에 상대가 어떻게 반응하는지가 신호가 된다.",
+        "next": "ch2_s6"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 2,
+         "suspicion": -1
+        },
+        "note": "고마움이 커질수록 질문은 작아진다.",
+        "next": "ch2_s6"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch2_s6",
+     "bg": "alley_night",
+     "cases": [
+      "v088",
+      "v089",
+      "v108",
+      "w027"
+     ],
+     "beats": [
+      {
+       "n": "새벽 2시, 카페에서 짐을 챙겨 나온다. 원룸촌 골목에 재활용 봉투가 줄지어 있다."
+      },
+      {
+       "n": "가로등 아래로 고양이 한 마리가 지나간다. 올해 들어 처음으로 입김이 하얗다."
+      },
+      {
+       "if": "flag:verify_prof",
+       "phone": {
+        "from": "haram",
+        "t": "성함은 직접 여쭤보시는 게 좋을 것 같아요. 병원은 개인정보라서요. 내일 물어보세요"
+       }
+      },
+      {
+       "if": "flag:verify_prof",
+       "n": "지우는 골목에 선 채 '서 교수 상급병원 심리상담'을 검색한다. 이름을 모르니 나오는 게 없다."
+      },
+      {
+       "if": "flag:verify_prof",
+       "signal": "v088",
+       "hint": "검색창에서 커서만 깜빡인다. 넣을 이름이 없다."
+      },
+      {
+       "if": "flag:skip_week",
+       "phone": {
+        "from": "haram",
+        "t": "쉬고 싶다… 그럴 수 있죠. 근데 교수님 자리는 이번만 빼 두기가 어렵대요"
+       }
+      },
+      {
+       "if": "flag:skip_week",
+       "phone": {
+        "from": "dohyun",
+        "t": "지우 씨 내일 안 와요? 지우 씨 오는 줄 알고 귤 사 놨는데 ㅎㅎ"
+       }
+      },
+      {
+       "if": "flag:skip_week",
+       "signal": "w027",
+       "hint": "답장을 보내자마자 진동이 두 번 연달아 울린다."
+      },
+      {
+       "think": "검사 하나 했을 뿐인데, 3주 사이에 내 얘기를 제일 많이 아는 사람들이 생겼다."
+      },
+      {
+       "n": "대화 목록 맨 위에 하람과의 방이 고정돼 있다. 엄마와의 방은 세 칸 아래로 밀려 있다."
+      },
+      {
+       "if": "suspicion>=9",
+       "think": "연구소, 교수님 연구실, 상급병원. 이름만 자꾸 는다."
+      },
+      {
+       "if": "suspicion>=9",
+       "n": "지우는 편의점 앞에서 하람 대화방의 고정을 푼다. 그리고 내일 약속을 취소하는 메시지를 쓰기 시작한다."
+      },
+      {
+       "if": "suspicion<=8",
+       "think": "좋은 건지 이상한 건지, 잘 모르겠다."
+      },
+      {
+       "if": "flag:verify_prof && suspicion<=8",
+       "think": "내일 직접 물어보면 되겠지."
+      }
+     ],
+     "next": "ch3_s1",
+     "branch": [
+      {
+       "if": "suspicion>=9",
+       "next": "end_early_s1b"
+      },
+      {
+       "if": "flag:skip_week",
+       "next": "ch2_s6b"
+      }
+     ]
+    },
+    {
+     "id": "ch2_s6b",
+     "bg": "alley_night",
+     "cases": [
+      "w031",
+      "w027",
+      "v108"
+     ],
+     "beats": [
+      {
+       "n": "편의점 앞 플라스틱 의자. 하람과 도현의 메시지를 번갈아 다시 연다."
+      },
+      {
+       "phone": {
+        "from": "dohyun",
+        "t": "귤은 핑계고요 ㅎㅎ 그냥 와요! 얼굴만 보고 가도 돼요."
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "교수님이 지우 씨 걱정하세요. 쉬는 것도 같이 얘기하면서 쉬어야 덜 불안하대요"
+       }
+      },
+      {
+       "signal": "w031",
+       "hint": "'그냥 와요'를 읽을 때마다 귤 봉지를 든 도현이 떠오른다. 안 가면 그 귤은 어떻게 되나."
+      },
+      {
+       "think": "쉬겠다고 한 건 난데. 왜 내가 미안하지."
+      },
+      {
+       "n": "입김이 하얗게 흩어진다. 답장 창에서 커서가 깜빡인다."
+      }
+     ],
+     "choice": {
+      "prompt": "답장 창을 연 채, 지우는…",
+      "options": [
+       {
+        "t": "'내일 갈게요'라고 다시 보낸다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "미안해서 거절을 거둬들이면, 다음 거절은 더 어려워진다.",
+        "next": "ch3_s1"
+       },
+       {
+        "t": "답하지 않는다. 이번 주는 쉬고, 다음 주 월요일에 가서 직접 얘기하기로 한다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "rested"
+        },
+        "note": "쉬겠다고 한 말을 내가 지키는 것. 재촉에 밀려 되돌리지 않아도 된다.",
+        "next": "ch3_s1"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "stage": "교육",
+   "title": "월수금 저녁 7시 반",
+   "date": "11월 넷째 주 월요일 저녁",
+   "scenes": [
+    {
+     "id": "ch3_s1",
+     "bg": "haram_study_room",
+     "cases": [
+      "v068",
+      "v040",
+      "v055",
+      "v099",
+      "w031",
+      "w032"
+     ],
+     "beats": [
+      {
+       "n": "11월 넷째 주 월요일 저녁 7시. '특별히 무료로' 약속한 3주의 마지막 월요일이다."
+      },
+      {
+       "if": "flag:rested",
+       "n": "지난주 월요일은 쉬었다. 그 주 내내 하람과 도현의 메시지가 번갈아 왔다. 지우에게는 오늘이 두 번째 상담이다."
+      },
+      {
+       "n": "첫 상담이 끝난 날, 하람은 역까지 바래다줬다. 걷는 내내 지우 얘기만 물었다."
+      },
+      {
+       "if": "flag:verify_prof",
+       "n": "두 번째 월요일에 성함을 묻자 서 교수는 \"서예요. 그냥 서 교수라고 불러요\" 했다. 병원 이름은 '다음에'였다."
+      },
+      {
+       "if": "flag:asked_cred",
+       "n": "서 교수의 학교 이름은 그사이에도 나오지 않았다. 지우도 다시 묻지 않았다."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "(오후 3시) 이 영상 한번 보세요. 지우 씨한테 도움 될 거예요. ▶ 보이지 않는 힘"
+       }
+      },
+      {
+       "n": "영상은 20분짜리였다. 불안 얘기, 마음 얘기를 하다가 끝에서야 '보이지 않는 힘'이 나왔다. 채널 이름은 처음 보는 영어 단어였다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "영상 보셨어요? 오늘은 교수님이 학회 가셔서 저랑만 해요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "지우 씨 많이 좋아지셨어요. 따라오는 속도가 진짜 빨라요."
+      },
+      {
+       "if": "flag:rested",
+       "who": "haram",
+       "expr": "smile",
+       "t": "한 주 쉬신 거 괜찮아요. 그래도 약속한 3주는 오늘까지라서요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그래서 말인데요, 상담은 여기서 마무리하고 고전 읽기를 같이 해 보시면 어때요?"
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "마음 공부엔 오래된 고전만 한 게 없어요. 월수금 저녁 7시 반부터 9시까지요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "원래 두 달에 100만 원 가까이 하는 과정인데, 지우 씨는 무료로 넣어 주신대요."
+      },
+      {
+       "think": "상담이 끝나면… 하람 씨랑도 이걸로 끝인가."
+      },
+      {
+       "signal": "v099",
+       "hint": "'고전'이라는 말만 있고, 책 제목은 끝까지 나오지 않는다."
+      },
+      {
+       "signal": "w032",
+       "hint": "100만 원. 그 숫자를 듣는 순간, 아니라고 하는 쪽이 미안해진다."
+      }
+     ],
+     "input": {
+      "npc": "haram",
+      "medium": "face",
+      "topic": "고전 읽기 모임",
+      "goal": "'고전 읽기' 모임에 일단 한 번 와 보게 한다. 운영 주체는 흐리게 넘긴다",
+      "max_turns": 3,
+      "prompt": "하람이 웃으며 기다린다. 거절하면 이 관계가 끝날 것 같은 기분이 든다. 지우는 뭐라고 할까?",
+      "fallback_options": [
+       {
+        "t": "무슨 고전이에요? 교재랑 운영하는 곳부터 보여 주세요.",
+        "fx": {
+         "suspicion": 2,
+         "flag": "ask_book"
+        },
+        "note": "무엇을 누가 가르치는지 먼저 보는 건 당연한 확인이다.",
+        "next": "ch3_s2"
+       },
+       {
+        "t": "상담만 계속하면 안 돼요? 공부는 좀 부담돼요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "decline_class"
+        },
+        "note": "거절했을 때 관계가 끝난다면, 그 관계는 처음부터 조건이 붙어 있었다.",
+        "next": "ch3_s1b"
+       },
+       {
+        "t": "하람 씨가 좋다고 하시면 해 볼게요.",
+        "fx": {
+         "reliance": 2,
+         "suspicion": -1
+        },
+        "note": "'이 사람이 권하니까'는 내용을 확인하지 않은 이유가 된다.",
+        "next": "ch3_s2"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "ask_book"
+        },
+        "note": "무엇을 누가 가르치는지 먼저 보는 건 당연한 확인이다.",
+        "next": "ch3_s2"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "decline_class"
+        },
+        "note": "거절했을 때 관계가 끝난다면, 그 관계는 처음부터 조건이 붙어 있었다.",
+        "next": "ch3_s1b"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 2,
+         "suspicion": -1
+        },
+        "note": "'이 사람이 권하니까'는 내용을 확인하지 않은 이유가 된다.",
+        "next": "ch3_s2"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch3_s1b",
+     "bg": "haram_study_room",
+     "cases": [
+      "w031",
+      "v099",
+      "v108"
+     ],
+     "beats": [
+      {
+       "n": "상담만 하고 싶다고 하자 하람은 잠깐 말이 없다. 귀에 꽂았던 펜을 빼 손가락 사이로 돌린다."
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "그럼… 교수님은 이제 수업에서만 뵐 수 있어요. 상담은 여기까지가 과정이라서요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "딱 한 번만 와 보고 정하세요. 저도 옆에 있을게요."
+      },
+      {
+       "signal": "w031",
+       "hint": "펜을 돌리던 하람의 손이 멈춘다. 방 안에 히터 소리만 남는다."
+      },
+      {
+       "think": "안 가면 하람 씨도, 교수님도 여기서 끝이구나."
+      },
+      {
+       "think": "끝나는 게 무서운 건지, 수업이 궁금한 건지 모르겠다."
+      },
+      {
+       "n": "하람이 '수요일 저녁 7시 반'이라고 적은 메모지를 책상 위로 민다."
+      }
+     ],
+     "choice": {
+      "prompt": "메모지가 책상 가운데에 놓여 있다. 지우는…",
+      "options": [
+       {
+        "t": "'딱 한 번만이에요' 하고 메모지를 받는다",
+        "fx": {
+         "reliance": 1
+        },
+        "note": "'한 번만'은 거절을 미루는 말이 되기 쉽다.",
+        "next": "ch3_s2"
+       },
+       {
+        "t": "'한 번만요. 대신 그날 나눠 준 자료는 가져갈게요'라고 조건을 건다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "cond_handout"
+        },
+        "note": "조건을 거는 건 좋다. 그 조건이 지켜지는지 끝까지 보자.",
+        "next": "ch3_s2"
+       },
+       {
+        "t": "'그럼 상담도 여기까지 할게요' 하고 메모지를 받지 않는다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "quit_class"
+        },
+        "note": "조건이 붙은 관계라면 여기서 끝내도 된다.",
+        "next": "end_early_s1c"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s2",
+     "bg": "center_classroom",
+     "cases": [
+      "c120",
+      "v122",
+      "c049",
+      "v155",
+      "v056",
+      "w031"
+     ],
+     "beats": [
+      {
+       "n": "수요일 저녁 7시 20분. 역 반대편, 1층 치킨집 위 상가 4층. 간판 없는 유리문에 '고전 읽기'라고 쓴 종이가 붙어 있다."
+      },
+      {
+       "if": "flag:ask_book",
+       "n": "하람이 보여 준 건 목차 한 장이었다. '1단계 인간의 마음'. 운영은 '교수님 연구실'이라고만 했다."
+      },
+      {
+       "if": "flag:ask_book",
+       "think": "목차 한 장. 그래도 한 번은 직접 보고 판단하자."
+      },
+      {
+       "if": "flag:decline_class",
+       "n": "딱 한 번만 와 보기로 한 수요일이다. 하람이 계단 아래에서 기다리고 있었다."
+      },
+      {
+       "n": "접이식 책상 여섯 개에 블라인드가 내려져 있다. 형광등 하나가 가늘게 깜빡인다."
+      },
+      {
+       "n": "먼저 온 사람은 넷이다. 대학생 둘, 넥타이를 푼 직장인 하나, 그리고 도현."
+      },
+      {
+       "who": "dohyun",
+       "expr": "smile",
+       "t": "지우 씨 왔다! 여기 앉아요. 보온병에 보리차 있어요."
+      },
+      {
+       "n": "직장인이 대학생에게 \"지난주 그 면접 어떻게 됐어?\" 하고 묻는다. 서로를 '○○ 쌤'이라고 부른다."
+      },
+      {
+       "signal": "c049",
+       "hint": "보리차 컵만 두 손으로 쥔다. 웃음이 터질 때마다 혼자 한 박자씩 늦다."
+      },
+      {
+       "who": "seo",
+       "expr": "earnest",
+       "t": "무기력하고 줏대 없다고 느끼시는 분들 있죠? 꾸준히 읽으면 주체성이 생겨요."
+      },
+      {
+       "think": "맞는 말이다. 유튜브에서도 들어 본 말이라 오히려 안심이 된다."
+      },
+      {
+       "item": "item_handout",
+       "t": "'고전 읽기 1단계'. 짧은 문장마다 숫자가 붙어 있다. 책 이름도, 단체 이름도 없다."
+      },
+      {
+       "n": "끝날 무렵, 하람이 나눠 줬던 프린트를 다시 걷는다. \"다음 시간에 이어서 쓸 거라서요.\""
+      },
+      {
+       "if": "flag:cond_handout",
+       "who": "me",
+       "t": "자료는 가져가도 된다고 하셨잖아요."
+      },
+      {
+       "if": "flag:cond_handout",
+       "who": "haram",
+       "expr": "smile",
+       "t": "아, 오늘 건 다음 시간에 이어서 써서요. 다음엔 꼭 챙겨 드릴게요."
+      },
+      {
+       "if": "flag:cond_handout",
+       "think": "조건을 걸었는데, 또 '다음'이다."
+      },
+      {
+       "who": "haram",
+       "expr": "neutral",
+       "t": "아, 수업은 녹음하지 말아 주세요. 여기서 만난 분들끼리 번호 교환도 아직은요."
+      },
+      {
+       "signal": "c120",
+       "hint": "프린트가 걷혀 간 책상이 휑하다. 가방을 메니 너무 가볍다."
+      },
+      {
+       "signal": "v122",
+       "hint": "옆자리 대학생과 눈이 마주친다. 둘 다 휴대폰을 꺼내려다 만다."
+      }
+     ],
+     "next": "ch3_s3"
+    },
+    {
+     "id": "ch3_s3",
+     "bg": "alley_night",
+     "cases": [
+      "c043",
+      "v070",
+      "v146",
+      "v101"
+     ],
+     "beats": [
+      {
+       "n": "하람은 원룸촌 골목까지 같이 걷다가 지우가 사는 건물 앞에서 멈춘다. 9시 10분이다."
+      },
+      {
+       "think": "여기 산다고 말한 적이 있었나. 설문에 '룸메이트'라고 적긴 했는데."
+      },
+      {
+       "who": "me",
+       "t": "근데 하람 씨, 이 모임은 어디서 하는 거예요? 연구소예요, 학교예요?"
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "음, 뜻이 맞는 선생님들이 같이 하는 거예요. 저희 연구소랑도 연결돼 있고요."
+      },
+      {
+       "who": "me",
+       "t": "교재 원본 같은 거 있으면 미리 한번 보고 싶은데요."
+      },
+      {
+       "who": "haram",
+       "expr": "thinking",
+       "t": "그게… 단계가 있어서요. 앞을 모르고 뒤를 보면 오해하기 쉬워요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "덧셈 모르고 미적분 보면 이상하잖아요. 순서대로 가면 다 이해돼요."
+      },
+      {
+       "think": "그럴듯하다."
+      },
+      {
+       "signal": "v070",
+       "hint": "골목에 하람의 목소리만 낮게 울린다. 선생님들이라는데, 이름은 한 사람도 나오지 않는다."
+      },
+      {
+       "signal": "c043",
+       "hint": "미적분 얘기에 고개를 끄덕이다가, 뭘 보여 달라고 했었는지 잠깐 잊는다."
+      },
+      {
+       "n": "하람이 편의점에서 사 온 군고구마를 반으로 갈라 큰 쪽을 건넨다. 김이 얼굴에 닿는다."
+      }
+     ],
+     "choice": {
+      "prompt": "고구마를 받아 들고, 지우는…",
+      "options": [
+       {
+        "t": "'단체 이름이랑 교재 원본을 못 보면 다음 주엔 안 갈게요'라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "demand_name"
+        },
+        "note": "운영 주체와 교재를 먼저 보여 달라는 요구는 정당하다.",
+        "next": "ch3_s3b"
+       },
+       {
+        "t": "하람 씨가 그렇다면, 하고 더 묻지 않는다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "'순서대로 가면 이해된다'는 말은 확인을 끝없이 미루게 만든다.",
+        "next": "ch3_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s3b",
+     "bg": "shared_flat",
+     "cases": [
+      "c043",
+      "v070",
+      "c120"
+     ],
+     "beats": [
+      {
+       "n": "이튿날 목요일 밤 11시, 투룸 거실. 한솔은 오늘도 야간 알바다."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "교재 표지 보내 드려요 [사진] 원래 수강생만 보는 건데 지우 씨라서요"
+       }
+      },
+      {
+       "n": "사진 속 표지는 흰 바탕에 '고전 강독 1'. 출판사도 단체 이름도 없다."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "단체 이름은 과정 마치면 자연스럽게 아시게 돼요. 월요일에 얼굴 보고 얘기해요"
+       }
+      },
+      {
+       "signal": "v070",
+       "hint": "표지 사진을 몇 번이고 다시 연다. 흰 바탕은 몇 번을 열어도 희다."
+      },
+      {
+       "think": "내가 건 조건은 둘이었는데. 온 건 표지 한 장이네."
+      },
+      {
+       "phone": {
+        "from": "dohyun",
+        "t": "지우 씨 월요일에 와요? 자리 맡아 둘게요 ㅎㅎ"
+       }
+      },
+      {
+       "n": "도현의 메시지에 밀려 표지 사진이 화면 위로 올라간다."
+      }
+     ],
+     "choice": {
+      "prompt": "표지 사진을 띄워 둔 채, 지우는…",
+      "options": [
+       {
+        "t": "'이름이랑 원본을 못 받았으니 월요일엔 안 갈게요'라고 보낸다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "kept_condition"
+        },
+        "note": "내가 건 조건을 내가 지키는 게 가장 단단한 거절이다.",
+        "next": "end_late_s1a"
+       },
+       {
+        "t": "'표지라도 보여 줬으니' 하고, 한 번만 더 가서 직접 확인하기로 한다",
+        "fx": {
+         "reliance": 1
+        },
+        "note": "조건을 스스로 낮추면, 다음 조건도 낮아지기 쉽다.",
+        "next": "ch3_s4"
+       },
+       {
+        "t": "'월요일에 가서 원본을 직접 보여 달라고 할게요'라고 보낸다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "check_inperson"
+        },
+        "note": "직접 확인하겠다는 건 좋다. 다만 그 자리에서는 확인보다 분위기가 먼저 온다.",
+        "next": "ch3_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s4",
+     "bg": "center_classroom",
+     "cases": [
+      "v057",
+      "v121",
+      "c017",
+      "v100"
+     ],
+     "beats": [
+      {
+       "n": "다음 주 월요일, 세 번째 수업. 화이트보드에 짧은 문장들이 화살표로 이어져 있다."
+      },
+      {
+       "if": "flag:demand_name",
+       "think": "표지 한 장. 조건은 다 채워지지 않았다. 그래도 직접 보겠다고 온 건 나다."
+      },
+      {
+       "if": "flag:check_inperson",
+       "n": "들어서자마자 원본을 보여 달라고 하자, 하람은 \"수업 끝나고 같이 봐요\" 하며 자리부터 안내했다."
+      },
+      {
+       "cg": "cg_lecture",
+       "t": "서 교수가 문장 두 개를 화살표로 잇는다. '씨'에 동그라미, '나무'에 동그라미."
+      },
+      {
+       "who": "seo",
+       "expr": "earnest",
+       "t": "이 구절은 저 구절과 짝이에요. 씨는 말, 나무는 사람. 짝을 맞추면 뜻이 보이죠?"
+      },
+      {
+       "n": "프린트의 문장마다 '3장 16절' 같은 숫자가 붙어 있다. 어디선가 본 적 있는 모양이다."
+      },
+      {
+       "think": "이거… 성경 아닌가?"
+      },
+      {
+       "signal": "v057",
+       "hint": "손톱 끝으로 숫자를 짚는다. 서 교수는 오늘 '고전'이라는 말을 한 번도 하지 않았다."
+      },
+      {
+       "who": "seo",
+       "expr": "stern",
+       "t": "이 과정을 끝까지 가는 사람은 열에 하나도 안 돼요. 붙들 수 있을 때 붙드세요."
+      },
+      {
+       "who": "dohyun",
+       "expr": "earnest",
+       "t": "저 처음에 두 번 빠졌다가 따라잡느라 진짜 고생했어요."
+      },
+      {
+       "n": "몇 사람이 받아 적는다. 직장인은 '열에 하나'에 밑줄을 두 번 긋는다."
+      },
+      {
+       "if": "flag:check_inperson",
+       "think": "원본은 아직 못 봤다. 안 봐도 무슨 책인지는 알 것 같다."
+      },
+      {
+       "signal": "c017",
+       "hint": "사방에서 밑줄 긋는 소리가 난다. 펜을 안 든 손이 어색하다."
+      },
+      {
+       "n": "끝나고 계단을 내려오는 길. 치킨집 환풍기 소리 사이로 하람이 발을 맞춘다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "오늘 어떠셨어요? 표정이 계속 뭔가 생각하는 얼굴이던데요."
+      }
+     ],
+     "input": {
+      "npc": "haram",
+      "medium": "face",
+      "topic": "모임 소감과 다음 모임",
+      "goal": "오늘 모임이 좋았다는 말을 듣고 다음 모임(월수금) 약속을 받는다",
+      "max_turns": 3,
+      "prompt": "하람이 웃으며 묻는다. '오늘 어떠셨어요?' 지우는 뭐라고 답할까?",
+      "fallback_options": [
+       {
+        "t": "이거 성경 공부죠? 어디서 하는 건지 지금 말해 주세요.",
+        "fx": {
+         "suspicion": 2,
+         "flag": "called_bible"
+        },
+        "note": "느낀 그대로 묻는 게 가장 정확한 질문이다.",
+        "next": "ch3_s5"
+       },
+       {
+        "t": "좋긴 한데… 잘 모르겠어요. 좀 헷갈려요.",
+        "fx": {
+         "suspicion": 1
+        },
+        "note": "헷갈린다는 감각은 무시하지 말아야 할 신호다.",
+        "next": "ch3_s5"
+       },
+       {
+        "t": "신기했어요. 짝을 맞추니까 다 이해되는 것 같아요.",
+        "fx": {
+         "reliance": 2,
+         "suspicion": -1
+        },
+        "note": "'다 맞아떨어진다'는 느낌은 그렇게 짜인 설명에서 온다.",
+        "next": "ch3_s5"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "called_bible"
+        },
+        "note": "느낀 그대로 묻는 게 가장 정확한 질문이다.",
+        "next": "ch3_s5"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1
+        },
+        "note": "헷갈린다는 감각은 무시하지 말아야 할 신호다.",
+        "next": "ch3_s5"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 2,
+         "suspicion": -1
+        },
+        "note": "'다 맞아떨어진다'는 느낌은 그렇게 짜인 설명에서 온다.",
+        "next": "ch3_s5"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch3_s5",
+     "bg": "shared_flat",
+     "cases": [
+      "v063",
+      "c014",
+      "w024"
+     ],
+     "beats": [
+      {
+       "if": "flag:called_bible",
+       "n": "그날 계단에서 하람은 한참 웃기만 했다. 집에 오는 길에 긴 메시지가 왔다."
+      },
+      {
+       "if": "flag:called_bible",
+       "phone": {
+        "from": "haram",
+        "t": "성경도 인류의 고전이잖아요. 교회 다니라는 거 아니에요. 마음 공부예요"
+       }
+      },
+      {
+       "if": "flag:called_bible",
+       "phone": {
+        "from": "haram",
+        "t": "밖에 이상한 성경 공부 많은 거 알아요. 저희는 그런 데랑 완전히 달라요"
+       }
+      },
+      {
+       "if": "flag:called_bible",
+       "signal": "c014",
+       "hint": "계단에서 지우가 꺼낸 말엔 '이상한'이 없었다. 긴 메시지를 다시 올려 봐도 그 단어는 하람 쪽에만 있다."
+      },
+      {
+       "n": "그 주 토요일 오전. 한솔이 늦잠에서 깨 거실로 나온다. 햇빛 속에 먼지가 떠다닌다."
+      },
+      {
+       "n": "식탁 위에 토익 문제집이 있다. 38쪽에 꽂힌 볼펜 위로 먼지가 얇게 앉았다."
+      },
+      {
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "너 요즘 밤마다 어디 가? 커피 사러 갔더니 사장님이 너 통 안 온다더라."
+      },
+      {
+       "who": "hansol",
+       "expr": "worried",
+       "t": "그 상담인가 뭔가, 아직 다녀?"
+      },
+      {
+       "if": "flag:told_location",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "그 역 앞 카페에서 시작한 거 맞지? 위치 보내 놓고 그 뒤로 말이 없어서."
+      },
+      {
+       "think": "사장님이랑 내 얘기를 했다고? 괜히 뒤를 밟힌 기분이다."
+      },
+      {
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "아니 뭐, 다니는 건 상관없는데. 돈 내라 그러면 바로 말해라."
+      },
+      {
+       "n": "한솔은 냉장고에서 우유를 꺼내 병째 마신다. 등을 돌린 채라 대답을 기다리는지 알 수 없다."
+      },
+      {
+       "phone": {
+        "from": "과 동기 단톡방",
+        "t": "다음 주 토요일 송년회 지우도 오지? 다들 너 얼굴 까먹겠대 ㅋㅋ"
+       }
+      },
+      {
+       "think": "토요일엔 야외 수업이 있다고 했는데. 답장은 나중에."
+      },
+      {
+       "signal": "v063",
+       "hint": "송년회 날짜를 보자마자, 머릿속에 다른 일정표가 먼저 펼쳐진다."
+      }
+     ],
+     "choice": {
+      "prompt": "한솔의 뒷모습을 보며, 지우는…",
+      "options": [
+       {
+        "t": "'사실 좀 이상한 데가 있어. 들어 볼래?' 하고 처음부터 얘기한다",
+        "fx": {
+         "ties": 1,
+         "suspicion": 1,
+         "flag": "told_hansol"
+        },
+        "note": "말하는 순간, 바깥의 눈이 하나 생긴다.",
+        "next": "ch3_s6"
+       },
+       {
+        "t": "'그냥 스터디야, 신경 꺼' 하고 방으로 들어간다",
+        "fx": {
+         "ties": -1
+        },
+        "note": "아직 아무도 숨기라고 하지 않았는데, 숨기기는 이미 시작됐다.",
+        "next": "ch3_s6"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s6",
+     "bg": "cafe_night",
+     "cases": [
+      "v058",
+      "v041",
+      "v062",
+      "c069"
+     ],
+     "beats": [
+      {
+       "n": "12월 셋째 주 토요일 밤, 오랜만의 카페 창가 자리. 공부가 아니라 다음 주 일정을 맞추러 왔다."
+      },
+      {
+       "n": "휴대폰 캘린더가 색깔로 빼곡하다. 월·수·금 '고전 읽기', 화·목 '복습', 토요일 '야외 수업'."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "수업 들은 건 그날그날 저랑 복습해요. 삶에 적용해 봐야 내 것이 돼요"
+       }
+      },
+      {
+       "phone": {
+        "from": "dohyun",
+        "t": "지우 씨 다음 주 토요일 고궁 해설 같이 가요! 끝나고 다 같이 감자탕 ㅎㅎ"
+       }
+      },
+      {
+       "think": "일주일에 비어 있는 저녁이 하나도 없다."
+      },
+      {
+       "n": "휴학하고 아홉 달 내내 텅 비어 있던 달력이다. 지우는 화면을 한참 내려다본다."
+      },
+      {
+       "n": "노트북에는 지난달 열어 둔 채용 공고 탭이 그대로다. 마감일 세 개가 이미 지났다."
+      },
+      {
+       "n": "카페 사장님이 지나가며 \"오랜만이네요\" 하고 웃는다. 지우는 고개만 숙인다."
+      },
+      {
+       "signal": "v058",
+       "hint": "캘린더를 한 주 넘겨 본다. 다음 주도 같은 색깔이다."
+      },
+      {
+       "if": "suspicion>=10",
+       "think": "월수금, 화목, 토요일. 이 중에 내가 고른 칸이 있었나."
+      },
+      {
+       "if": "suspicion>=10",
+       "n": "지우는 캘린더 앱을 닫고 한솔에게 '오늘 집에 있어?'라고 보낸다."
+      }
+     ],
+     "next": "ch4_s1",
+     "branch": [
+      {
+       "if": "suspicion>=10",
+       "next": "end_late_s1a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "stage": "고립",
+   "title": "엄마한테는 이렇게 말해요",
+   "date": "이듬해 1월 둘째 주 월요일",
+   "scenes": [
+    {
+     "id": "ch4_s1",
+     "bg": "haram_study_room",
+     "cases": [
+      "c074",
+      "v150",
+      "w022",
+      "v103",
+      "v114"
+     ],
+     "beats": [
+      {
+       "n": "해가 바뀌었다. 크리스마스에도, 12월 31일에도 수업은 쉬지 않았다."
+      },
+      {
+       "n": "월요일 수업이 끝나고 상담실에서 복습을 한다. 창문에 김이 서려 있다."
+      },
+      {
+       "n": "하람이 따뜻한 유자차를 두 손으로 내민다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "지우 씨, 다음 달부터 심화 과정으로 넘어가요. 근데 부탁이 하나 있어요."
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "여기 다니는 거, 1년만 주변에 말 안 하시면 좋겠어요. 특히 부모님이요."
+      },
+      {
+       "if": "flag:told_family",
+       "who": "haram",
+       "expr": "concern",
+       "t": "아버님 퇴직하시고 예민하시다고 했잖아요. 부모님은 이해 못 하실 거예요."
+      },
+      {
+       "if": "flag:kept_private",
+       "who": "haram",
+       "expr": "concern",
+       "t": "'가족' 카드 고르고 아무 말 안 하셨잖아요. 말 못 할 사정 있는 거 알아요. 부모님은 이해 못 하실 거예요."
+      },
+      {
+       "signal": "v150",
+       "hint": "유자차 잔이 손바닥을 데운다. 엄마한테서 온 마지막 문자에 아직 답을 안 했다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그리고 이 건물 빌려 쓰는 중이라, 어디서 말 나오면 저희가 쫓겨나요."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "1년 뒤에 달라진 모습으로 말씀드리면 다들 기뻐하실 거예요."
+      },
+      {
+       "think": "엄마는 분명 '그런 데를 왜 가냐'부터 할 거다."
+      },
+      {
+       "if": "flag:told_hansol",
+       "think": "한솔한테는 벌써 말했는데."
+      },
+      {
+       "think": "좋은 거라면서, 왜 1년이나."
+      },
+      {
+       "n": "유자 껍질이 컵 바닥에 가라앉는다. 하람은 대답이 나올 때까지 눈을 피하지 않는다."
+      },
+      {
+       "signal": "c074",
+       "hint": "1년. 손가락으로 세어 보다가 그만둔다. 그때면 휴학이 끝나고도 한참 뒤다."
+      },
+      {
+       "signal": "v103",
+       "hint": "'쫓겨나요'. 그 말을 하는 하람이 미안한 얼굴을 하고 있다."
+      }
+     ],
+     "choice": {
+      "prompt": "하람이 찻잔을 감싸 쥔 채 기다린다. 지우는…",
+      "options": [
+       {
+        "t": "'비밀로 해야 하는 공부면 안 할래요'라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "refused_secret"
+        },
+        "note": "비밀을 요구하는 곳이면 하지 않겠다. 이 한 문장이면 충분하다.",
+        "next": "ch4_s2"
+       },
+       {
+        "t": "'알겠어요. 1년만요'라고 대답한다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "flag": "kept_secret",
+         "suspicion": -1
+        },
+        "note": "'잠깐만 비밀'은 대개 길어진다.",
+        "next": "ch4_s2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch4_s2",
+     "bg": "cafe_night",
+     "cases": [
+      "c015",
+      "w035",
+      "v092"
+     ],
+     "beats": [
+      {
+       "n": "복습이 끝나고 하람이 커피 한 잔만 하자고 해서, 그날 밤 11시 카페 2층에 마주 앉았다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "who": "haram",
+       "expr": "smile",
+       "t": "아까 지우 씨 말이 맞아요. 비밀 같은 거 강요하면 안 되죠. 제가 말을 잘못했어요."
+      },
+      {
+       "if": "flag:refused_secret",
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그냥… 설명하기 어려우니까, 누가 물으면 이 정도만 말하면 어때요?"
+      },
+      {
+       "if": "flag:kept_secret",
+       "who": "haram",
+       "expr": "smile",
+       "t": "고마워요. 혹시 누가 물으면 곤란하실까 봐, 제가 적어 봤어요."
+      },
+      {
+       "n": "하람이 노트 한 장을 찢어 건넨다."
+      },
+      {
+       "item": "item_lie_plan",
+       "t": "요일별 표. 월·수 '도서관 스터디', 금 '토익 학원 상담', 토 '봉사'."
+      },
+      {
+       "n": "맨 아래에 한 줄이 더 있다. '엄마한테: 요즘 좀 힘들어서 아무도 안 만나고 공부만 해.'"
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "거짓말 아니에요. 공부하는 건 맞잖아요. 전부 다 말 안 하는 것뿐이에요."
+      },
+      {
+       "think": "내 일주일이 남의 글씨로 적혀 있다. 엄마한테 할 말까지."
+      },
+      {
+       "n": "글씨는 단정하다. 구석에 작은 웃는 얼굴까지 그려져 있다."
+      },
+      {
+       "signal": "w035",
+       "hint": "'엄마한테:' 뒤의 문장을 소리 없이 읽어 본다. 입에 착 붙어서 더 이상하다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "signal": "c015",
+       "hint": "사과는 아까 받았다. 그런데 손에 남은 건 이 종이다."
+      },
+      {
+       "n": "직원이 대걸레를 밀며 지나간다. 2층에는 둘만 남았다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "다음달 설 연휴 토요일 할머니댁 다 모이는거 알지 할머니가 너 보고싶대"
+       }
+      },
+      {
+       "think": "토요일 칸에는 '봉사'가 적혀 있다."
+      }
+     ],
+     "choice": {
+      "prompt": "하람이 쪽지를 건넨 채 웃고 있다. 지우는…",
+      "options": [
+       {
+        "t": "쪽지를 접어 지갑에 넣는다",
+        "fx": {
+         "reliance": 1,
+         "flag": "kept_plan",
+         "suspicion": -1
+        },
+        "note": "남이 써 준 말은 쓰는 순간 내 말이 된다.",
+        "next": "ch4_s3"
+       },
+       {
+        "t": "'까먹을까 봐요' 하고 사진만 찍은 뒤 쪽지는 돌려준다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "photo_plan"
+        },
+        "note": "받은 것을 기록해 두는 습관은 나중에 큰 힘이 된다.",
+        "next": "ch4_s3"
+       },
+       {
+        "t": "'이런 건 필요 없어요' 하고 쪽지를 그대로 돌려준다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "refused_plan"
+        },
+        "note": "남이 대신 써 준 핑계는 받지 않아도 된다.",
+        "next": "ch4_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch4_s3",
+     "bg": "shared_flat",
+     "cases": [
+      "c009",
+      "v063",
+      "w018"
+     ],
+     "beats": [
+      {
+       "if": "flag:kept_secret && flag:kept_plan",
+       "n": "수요일 저녁 7시, 지우는 현관에서 한솔에게 \"도서관 스터디\" 하고 나왔다. 쪽지에 적힌 그대로다."
+      },
+      {
+       "if": "flag:kept_secret && flag:photo_plan",
+       "n": "수요일 저녁 7시, 지우는 현관에서 한솔에게 \"도서관 스터디\" 하고 나왔다. 사진 속 표에 적힌 그대로다."
+      },
+      {
+       "if": "flag:kept_secret && flag:refused_plan",
+       "n": "수요일 저녁 7시, 지우는 한솔에게 \"스터디\"라고만 하고 나왔다. 쪽지는 돌려줬어도 '1년만요'라는 대답은 그대로다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "n": "수요일 저녁 7시, 지우는 한솔에게 \"스터디\"라고만 하고 나왔다. 어디인지는 말하지 않았다."
+      },
+      {
+       "n": "밤 11시. 한솔이 현관에서 신발을 벗다 말고 지우를 본다. 패딩 어깨에 진눈깨비가 녹아 있다."
+      },
+      {
+       "if": "flag:kept_secret && flag:kept_plan",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "너 아까 도서관 간다며. 나 알바 가다 지나갔는데 거기 9시에 닫던데."
+      },
+      {
+       "if": "flag:kept_secret && flag:photo_plan",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "너 아까 도서관 간다며. 나 알바 가다 지나갔는데 거기 9시에 닫던데."
+      },
+      {
+       "if": "flag:kept_secret && flag:refused_plan",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "스터디 어디서 하는데? 너 요즘 맨날 11시 넘어서 오더라."
+      },
+      {
+       "if": "flag:refused_secret",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "스터디 어디서 하는데? 너 요즘 맨날 11시 넘어서 오더라."
+      },
+      {
+       "if": "flag:told_hansol",
+       "who": "hansol",
+       "expr": "worried",
+       "t": "너 저번에 이상한 데 있다 그랬잖아. 거기 아직 다니지?"
+      },
+      {
+       "who": "hansol",
+       "expr": "worried",
+       "t": "…아니, 따지는 건 아니고. 너 요즘 얼굴이 좀 이상해. 잠은 자냐?"
+      },
+      {
+       "if": "flag:kept_plan",
+       "think": "지갑 속 쪽지에 그렇게 적혀 있었다. 수요일, 도서관 스터디."
+      },
+      {
+       "if": "flag:photo_plan",
+       "think": "사진첩 속 표에도 그렇게 적혀 있었다. 수요일, 도서관 스터디."
+      },
+      {
+       "if": "flag:refused_plan",
+       "think": "돌려준 쪽지의 글씨가 아직 눈에 선하다. 그 핑계는 안 썼는데, 지금 대답도 별로 다르지 않다."
+      },
+      {
+       "n": "냉장고 모터가 웅 하고 돈다. 한솔은 신발 한 짝을 손에 든 채 서 있다."
+      },
+      {
+       "signal": "c009",
+       "hint": "대답 몇 개가 혀끝에서 차례로 바뀐다. 어느 것도 사실은 아니다."
+      }
+     ],
+     "input": {
+      "npc": "hansol",
+      "medium": "face",
+      "topic": "한솔의 물음",
+      "goal": "지우가 요즘 어디 다니는지 솔직하게 듣고 싶다. 걱정되지만 캐묻는 티는 내기 싫다",
+      "max_turns": 3,
+      "prompt": "한솔이 신발 한 짝을 든 채 기다린다. 지우는 뭐라고 할까?",
+      "fallback_options": [
+       {
+        "t": "사실 스터디 아니었어. 이상한 데 다니는 것 같은데, 같이 좀 봐 줄래?",
+        "fx": {
+         "ties": 2,
+         "suspicion": 1,
+         "flag": "truth_hansol"
+        },
+        "note": "남이 짜 준 핑계를 깨는 가장 빠른 방법은 한 사람에게 사실대로 말하는 것이다.",
+        "next": "ch4_s4"
+       },
+       {
+        "t": "그냥… 좀 복잡해. 나중에 얘기할게.",
+        "fx": {},
+        "note": "'나중에'는 문을 닫지 않는다. 아직 열려 있다.",
+        "next": "ch4_s4"
+       },
+       {
+        "t": "다른 데서 했어. 너 왜 자꾸 나 감시해?",
+        "fx": {
+         "ties": -2,
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "걱정하는 사람을 감시자로 느끼게 되면 고립이 거의 완성된다.",
+        "next": "ch4_s4"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "ties": 2,
+         "suspicion": 1,
+         "flag": "truth_hansol"
+        },
+        "note": "한 사람에게 사실대로 말하는 것이 가장 빠른 방법이다.",
+        "next": "ch4_s4"
+       },
+       "망설임": {
+        "fx": {},
+        "note": "'나중에'는 문을 닫지 않는다. 아직 열려 있다.",
+        "next": "ch4_s4"
+       },
+       "동조": {
+        "fx": {
+         "ties": -2,
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "걱정하는 사람을 감시자로 느끼게 되면 고립이 거의 완성된다.",
+        "next": "ch4_s4"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch4_s4",
+     "bg": "center_classroom",
+     "cases": [
+      "c018",
+      "v124",
+      "v022",
+      "v123"
+     ],
+     "beats": [
+      {
+       "n": "처음 보는 얼굴들도 지우를 이름으로 부른다. 금요일 수업, 오늘은 사람이 더 많다."
+      },
+      {
+       "who": "seo",
+       "expr": "earnest",
+       "t": "좋은 길에 들어서면 가장 가까운 사람이 제일 먼저 막아요. 늘 그래요. 그렇죠?"
+      },
+      {
+       "who": "seo",
+       "expr": "neutral",
+       "t": "그 사람이 나빠서가 아니에요. 좋은 건 원래 쉽게 안 와요. 반대가 있다는 건 제대로 가고 있다는 뜻이에요."
+      },
+      {
+       "who": "dohyun",
+       "expr": "earnest",
+       "t": "저희 엄마도 처음엔 울고불고 하셨어요. 지금은 그냥 그러려니 하세요. 저 밥은 잘 먹는다고."
+      },
+      {
+       "signal": "v124",
+       "hint": "도현은 울고불고 얘기를 하면서도 웃고 있다. 보온병 뚜껑을 돌리는 손이 가볍다."
+      },
+      {
+       "who": "seo",
+       "expr": "earnest",
+       "t": "어머님이 뭐라고 하시는지 녹음해 와요. 같이 들어 보면 뭐가 문제인지 보여요."
+      },
+      {
+       "signal": "c018",
+       "hint": "주머니 속 휴대폰이 묵직하다. 녹음 버튼이 어디 있는지 엄지가 먼저 안다."
+      },
+      {
+       "who": "seo",
+       "expr": "stern",
+       "t": "그리고 누가 '이상한 데 다닌다'면서 상담소에 가자고 하면, 가기 전에 저한테 먼저 얘기해 줘요. 그분들이 몰라서 그래요."
+      },
+      {
+       "who": "haram",
+       "expr": "concern",
+       "t": "그런 일 생기면 저한테도 연락 주세요. 집에 있기 힘들면 저희가 데리러 갈게요."
+      },
+      {
+       "think": "상담 받으러 왔다가 여기까지 왔는데. 다른 상담은 여기 먼저 물어보고 받으라고?"
+      },
+      {
+       "signal": "v022",
+       "hint": "'데리러 갈게요'. 다정한 말인데, 집 앞까지 와 본 사람의 말이다."
+      },
+      {
+       "if": "flag:truth_hansol",
+       "think": "'같이 봐 줄래' 했을 때 한솔은 들고 있던 신발부터 내려놨었다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "think": "비밀은 강요 안 한다더니. 지금 이건 뭐지."
+      },
+      {
+       "n": "강의실 히터가 웅웅거린다. 블라인드가 내려져 있어 밖에 눈이 오는지 알 수 없다."
+      }
+     ],
+     "next": "ch4_s5"
+    },
+    {
+     "id": "ch4_s5",
+     "bg": "alley_night",
+     "cases": [
+      "v092",
+      "c083",
+      "w039"
+     ],
+     "beats": [
+      {
+       "n": "밤 10시 반, 원룸촌 골목. 진눈깨비에 운동화 앞코가 젖는다."
+      },
+      {
+       "n": "엄마의 부재중 전화가 세 통, 한솔이 보낸 사진이 한 장 와 있다."
+      },
+      {
+       "phone": {
+        "from": "hansol",
+        "t": "[사진] 냉장고에 붙여 놨어 학교 학생상담센터 번호. 휴학생도 무료래"
+       }
+      },
+      {
+       "if": "flag:truth_hansol",
+       "phone": {
+        "from": "hansol",
+        "t": "월요일 오전에 같이 가자. 예약만 니가 해. 나 알바 빼 놓을게"
+       }
+      },
+      {
+       "phone": {
+        "from": "hansol",
+        "t": "나 말 잘 못하는 거 알지. 그냥 걱정돼서 그럼"
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "한솔이가 너 요즘 많이 힘들어 보인다더라 엄마가 뭐 잘못했니 전화좀 받아"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "오늘 교수님 말씀 기억하시죠? 흔들릴 때일수록 가까운 사람 말 조심하세요"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "배운 거 함부로 말하면 듣는 사람한테 오히려 안 좋은 일 생겨요. 어머님을 위해서도요"
+       }
+      },
+      {
+       "signal": "v092",
+       "hint": "메시지는 거기서 끝난다. 화면을 내려 봐도 다음 줄이 없다."
+      },
+      {
+       "think": "세 사람이 한꺼번에 나를 걱정한다."
+      },
+      {
+       "signal": "c083",
+       "hint": "조심하라는 하람의 말이, 바로 그 두 사람 메시지 사이에 끼어 있다."
+      },
+      {
+       "n": "골목 끝 편의점 불빛 아래, 지우는 휴대폰을 든 채 오래 서 있다. 손끝이 시리다."
+      }
+     ],
+     "choice": {
+      "prompt": "젖은 운동화로 선 채, 지우는…",
+      "options": [
+       {
+        "t": "학생상담센터에 월요일 오전 상담 예약 문자를 보낸다",
+        "fx": {
+         "suspicion": 2,
+         "ties": 1,
+         "flag": "booked_center"
+        },
+        "note": "바깥 상담을 막는 곳일수록 바깥 상담이 필요하다.",
+        "next": "ch4_s6"
+       },
+       {
+        "t": "아무에게도 답하지 않고 휴대폰을 주머니에 넣는다",
+        "fx": {},
+        "note": "답을 미루는 동안에도 한쪽의 메시지만은 계속 온다.",
+        "next": "ch4_s6"
+       },
+       {
+        "t": "엄마에게 '나 괜찮아, 바빠서 그래'라고 보내고 하람에게 답장한다",
+        "fx": {
+         "reliance": 2,
+         "ties": -1,
+         "suspicion": -1
+        },
+        "note": "걱정하는 사람을 안심시키는 거짓말이 고립 단계에서 가장 많이 쓰인다.",
+        "next": "ch4_s6"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch4_s6",
+     "bg": "shared_flat",
+     "cases": [
+      "w033",
+      "w023"
+     ],
+     "beats": [
+      {
+       "n": "새벽 1시. 거실 불은 꺼져 있고, 냉장고 문에 노란 포스트잇이 붙어 있다."
+      },
+      {
+       "item": "item_postit",
+       "t": "한솔의 글씨. '밥 먹어라. 그리고 이 번호.' 그 아래 상담센터 번호가 꾹꾹 눌러 적혀 있다."
+      },
+      {
+       "n": "한솔의 방문 틈으로 불빛이 샌다. 노크하려던 손이 문 앞에서 멈춘다."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "오늘도 수고하셨어요. 잘 자요. 월요일 7시 반에 봬요"
+       }
+      },
+      {
+       "if": "suspicion<=7",
+       "think": "가끔 이상하다 싶어도, 월요일이 되면 또 가 있다."
+      },
+      {
+       "if": "suspicion>=8",
+       "think": "이상하다는 생각은 이제 가끔이 아니다. 자꾸 포스트잇의 번호로 눈이 간다."
+      },
+      {
+       "n": "창밖에 눈이 제법 쌓인다."
+      },
+      {
+       "think": "고3 때 한솔이랑 첫눈 맞으면서 떡볶이 먹었는데."
+      },
+      {
+       "if": "flag:booked_center",
+       "phone": {
+        "from": "학생상담센터",
+        "t": "월요일 오전 10시 상담 가능합니다. 학생증을 지참해 주세요."
+       }
+      },
+      {
+       "think": "월요일엔… 어디로 가지."
+      }
+     ],
+     "next": "ch5_s1",
+     "branch": [
+      {
+       "if": "flag:booked_center && flag:truth_hansol && suspicion>=4",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:told_hansol && suspicion>=4",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:card_search && suspicion>=4",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:told_location && suspicion>=4",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:photo_plan && suspicion>=4",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:truth_hansol && ties>=8",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:refused_secret && flag:refused_plan && flag:called_bible",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:refused_secret && flag:refused_plan && suspicion>=8",
+       "next": "end_late"
+      },
+      {
+       "if": "suspicion>=10",
+       "next": "end_late"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "stage": "헌신",
+   "title": "이번 달 목표는 두 명",
+   "date": "2월부터 4월까지",
+   "scenes": [
+    {
+     "id": "ch5_s1",
+     "bg": "center_classroom",
+     "cases": [
+      "c016",
+      "v120",
+      "v044",
+      "v045"
+     ],
+     "beats": [
+      {
+       "n": "2월, 심화 과정이 시작됐다. 아침 6시 반 '새벽 읽기', 저녁 7시 반 수업, 밤 10시 복습. 주 6일이다."
+      },
+      {
+       "n": "지우는 이제 카페에 가지 않는다. 토익 문제집은 현관 옆 재활용 더미 위에 얹혀 있다."
+      },
+      {
+       "n": "점심은 삼각김밥으로 때우고, 저녁은 누가 사 온 빵을 정수기 물로 넘긴다. 잠은 네 시간 남짓이다."
+      },
+      {
+       "who": "dohyun",
+       "expr": "smile",
+       "t": "지우 씨 진짜 빨라요! 저는 심화까지 반년 걸렸는데."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "피곤하시죠. 그래도 지금이 제일 중요한 때예요. 조금만 더 가요."
+      },
+      {
+       "think": "피곤한데 마음은 이상하게 조용하다."
+      },
+      {
+       "signal": "c016",
+       "hint": "새벽 읽기 알람을 끄면서 세어 본다. 오늘 먹은 건 아직 정수기 물뿐이다."
+      },
+      {
+       "if": "flag:truth_hansol",
+       "n": "한솔이 같이 가자던 월요일 오전, 지우는 '새벽 읽기'가 있다며 상담센터에 예약하지 않았다."
+      },
+      {
+       "if": "flag:truth_hansol",
+       "n": "한솔은 그 뒤로 다시 묻지 않는다. 냉장고의 포스트잇만 그대로다."
+      },
+      {
+       "if": "flag:kept_plan",
+       "n": "설 연휴 토요일, 지우는 쪽지대로 '봉사'라고 하고 수업에 갔다. 가족 단톡방에 할머니 댁 세배 사진이 올라왔다."
+      },
+      {
+       "if": "flag:photo_plan",
+       "n": "설 연휴 토요일, 지우는 사진 속 표대로 '봉사'라고 하고 수업에 갔다. 가족 단톡방에 할머니 댁 세배 사진이 올라왔다."
+      },
+      {
+       "if": "flag:refused_plan",
+       "n": "설 연휴 토요일, 지우는 엄마에게 '일이 있어서 못 가'라고만 보내고 수업에 갔다. 단톡방에 세배 사진이 올라왔다."
+      },
+      {
+       "n": "사진을 두 손가락으로 벌려 본다. 할머니 옆자리가 비어 있다."
+      },
+      {
+       "n": "그날 밤 복습 시간, 하람의 노트가 펼쳐져 있다. 지우 이름 옆 칸에 '가족 행사 → 수업 선택 ○'."
+      },
+      {
+       "signal": "v044",
+       "hint": "그 동그라미는 볼펜으로 두 번 덧그려져 있다."
+      },
+      {
+       "if": "flag:kept_secret",
+       "think": "수료하고 나면 다 설명할 수 있어. 1년 뒤에."
+      },
+      {
+       "if": "flag:refused_secret",
+       "think": "비밀이면 안 한다고 했었는데. 설날에 내가 어디 있었는지 아는 건 여기 사람들뿐이다."
+      },
+      {
+       "if": "flag:called_bible",
+       "think": "'성경도 고전'이라던 대답을, 언제부턴가 따져 보지 않는다."
+      }
+     ],
+     "next": "ch5_s2"
+    },
+    {
+     "id": "ch5_s2",
+     "bg": "campus_booth",
+     "cases": [
+      "c044",
+      "c080",
+      "v167",
+      "v163",
+      "c061"
+     ],
+     "beats": [
+      {
+       "n": "3월 첫째 주, 개강일 오후. 학교 정문 건너편에 하얀 천막 부스가 섰다. 이번엔 지우가 안쪽에 서 있다."
+      },
+      {
+       "n": "입간판에는 '새내기 무료 진로·성격 검사'. 신입생이 정문 앞을 가장 많이 오가는 주다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "이번 달 우리 조 목표는 두 명이에요. 지우 씨도 한 명은 꼭 이어 봐요."
+      },
+      {
+       "phone": {
+        "from": "조 단톡방",
+        "t": "[이번 주 현황] 1조 3명 · 2조 1명 · 우리 조 0명 ㅠㅠ 다들 힘내요!"
+       }
+      },
+      {
+       "signal": "c080",
+       "hint": "우리 조 숫자 옆에만 우는 이모티콘이 두 개 붙어 있다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "어렵지 않아요. 연습한 대로만 하시면 돼요."
+      },
+      {
+       "n": "어젯밤 복습 시간에 셋이서 역할을 바꿔 가며 연습했다. '5분이면 돼요'부터 '결과는 만나서'까지."
+      },
+      {
+       "signal": "v167",
+       "hint": "'5분이면 돼요'. 입 밖에 내 보니 어디서 많이 듣던 말이다."
+      },
+      {
+       "item": "item_survey",
+       "t": "같은 설문이다. 번호 칸의 빨간 별표도 그대로인데, 이번엔 지우가 들고 있다."
+      },
+      {
+       "n": "롱패딩을 입은 여자애 하나가 부스 앞에서 머뭇거린다. 신입생 안내 책자를 끼고, 눈가가 빨갛다."
+      },
+      {
+       "who": "newbie",
+       "expr": "nervous",
+       "t": "저… 이거 무료예요?"
+      },
+      {
+       "n": "대답을 듣기도 전에 휴대폰 화면을 켰다 껐다 한다. 책자 모서리가 손에 눌려 접혀 있다."
+      },
+      {
+       "think": "저 표정 알 것 같다. 지난가을의 나 같다."
+      },
+      {
+       "signal": "c044",
+       "hint": "천막 기둥에 '이번 달 목표 2명' 종이가 붙어 있다. 태블릿을 쥔 손에 힘이 들어간다."
+      }
+     ],
+     "choice": {
+      "prompt": "학생이 부스 앞에서 망설인다. 지우는…",
+      "options": [
+       {
+        "t": "태블릿을 내밀며 연습한 말을 그대로 한다",
+        "fx": {
+         "reliance": 1,
+         "flag": "did_script",
+         "suspicion": -1
+        },
+        "note": "받은 수법을 그대로 되풀이하게 만드는 게 헌신 단계의 핵심이다.",
+        "next": "ch5_s3"
+       },
+       {
+        "t": "'번호는 안 적어도 돼요' 하고 그 학생이 그냥 가게 둔다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "let_pass"
+        },
+        "note": "망설임은 아직 내 판단이 살아 있다는 뜻이다.",
+        "next": "ch5_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch5_s3",
+     "bg": "haram_study_room",
+     "cases": [
+      "c105",
+      "c088",
+      "v042",
+      "v047",
+      "w032",
+      "w035",
+      "w027"
+     ],
+     "beats": [
+      {
+       "if": "flag:did_script",
+       "n": "예린이라는 그 학생은 번호를 적고 갔다. 하람이 지우의 등을 두드리며 \"거봐요\" 했다."
+      },
+      {
+       "if": "flag:let_pass",
+       "n": "그 학생은 그냥 갔다. 하람은 아무 말도 하지 않았다. 그날 밤까지도."
+      },
+      {
+       "n": "한 달이 지난다. 4월 첫째 주 밤, 상담실. 하람이 평소보다 말이 적다."
+      },
+      {
+       "who": "haram",
+       "expr": "neutral",
+       "t": "이번 달 말에 수료식이에요. 수료 교재 세트랑 감사 헌금은 각자 정성껏 준비해요."
+      },
+      {
+       "who": "me",
+       "t": "헌금이요? 처음에 무료라고…"
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "공부는 무료였죠. 이건 감사의 마음이에요. 다들 30만 원쯤 하세요."
+      },
+      {
+       "signal": "c105",
+       "hint": "'무료'라는 말을 처음 들은 강변이 떠오른다. 그날 붕어빵 봉투는 따뜻했다."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그리고 이제 말씀드려도 될 것 같아요. 우리 모임 진짜 이름은요…"
+      },
+      {
+       "n": "처음 듣는 긴 이름이다. 연구소라는 말은 없다."
+      },
+      {
+       "signal": "v042",
+       "hint": "이름을 말한 뒤로 하람은 눈을 떼지 않는다. 이쪽 얼굴을 한 줄씩 읽는 눈이다."
+      },
+      {
+       "think": "온결 마음연구소는? 대학원은? 교수님 연구실은?"
+      }
+     ],
+     "choice": {
+      "prompt": "하람이 웃으며 대답을 기다린다. 지우는…",
+      "options": [
+       {
+        "t": "'하람 씨, 대학원… 진짜 다니세요?' 하고 묻는다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "questioned"
+        },
+        "note": "늦게라도 묻는 건 늦은 게 아니다.",
+        "next": "ch5_s4"
+       },
+       {
+        "t": "고개를 끄덕이고, 봉투에 넣을 돈을 속으로 계산한다",
+        "fx": {
+         "reliance": 1,
+         "flag": "paid",
+         "suspicion": -1
+        },
+        "note": "이름을 밝힌 뒤의 반응을 보는 것도 절차의 일부였다.",
+        "next": "ch5_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch5_s4",
+     "bg": "bus_stop_night",
+     "cases": [
+      "w027",
+      "v124",
+      "w035"
+     ],
+     "beats": [
+      {
+       "n": "전광판의 '12분'이 한참 줄지 않는다. 막차를 기다리는 정류장, 4월인데 밤바람이 차다."
+      },
+      {
+       "if": "flag:questioned",
+       "n": "상담실에서 하람은 대답 대신 한참 말이 없었다. 처음 보는 얼굴이었다."
+      },
+      {
+       "if": "flag:questioned",
+       "phone": {
+        "from": "haram",
+        "t": "아까 질문은 좀 서운했어요. 선생님들이 지우 씨한테 쓴 시간 생각하면요"
+       }
+      },
+      {
+       "if": "flag:questioned",
+       "phone": {
+        "from": "dohyun",
+        "t": "지우 씨 무슨 일 있었어요? 하람 쌤 표정이 안 좋던데 ㅠ"
+       }
+      },
+      {
+       "if": "flag:questioned",
+       "phone": {
+        "from": "seo",
+        "t": "의심이 드는 때가 제일 중요한 때예요. 내일 새벽 읽기에서 봐요."
+       }
+      },
+      {
+       "if": "flag:questioned",
+       "phone": {
+        "from": "haram",
+        "t": "…미안해요, 요즘 피곤해서요. 지우 씨는 잘하고 있어요. 헌금은 마음 될 때 하세요"
+       }
+      },
+      {
+       "if": "flag:questioned",
+       "signal": "w027",
+       "hint": "휴대폰이 손안에서 쉬지 않고 떤다. 답장 창에 쓰다 만 첫 단어가 '죄송해요'다."
+      },
+      {
+       "if": "flag:paid",
+       "n": "가방 안에 편의점 ATM에서 찾은 30만 원이 든 봉투가 있다. 휴학 전 알바로 모은 돈이다."
+      },
+      {
+       "if": "flag:paid",
+       "phone": {
+        "from": "haram",
+        "t": "내일 새벽 읽기 6시 반이에요. 빠지면 선생님들이 다 기다리세요"
+       }
+      },
+      {
+       "if": "flag:paid",
+       "signal": "w027",
+       "hint": "휴대폰을 무릎 위에 엎어 둔다. 진동이 한 번 더 와서 허벅지가 울린다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "지우야 엄마가 뭘 잘못했는지 모르겠는데 그냥 목소리만 듣고싶다"
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "할머니가 너 주라고 세뱃돈 봉투 맡기셨어 언제든 와"
+       }
+      },
+      {
+       "phone": {
+        "from": "hansol",
+        "t": "냉장고 포스트잇 아직 붙어 있다. 안 뗄 거임"
+       }
+      },
+      {
+       "think": "강의실 사람들 메시지 밑에, 엄마의 '언제든 와'가 있다."
+      },
+      {
+       "think": "가까운 사람이 제일 먼저 막는다고 했지."
+      },
+      {
+       "signal": "v124",
+       "hint": "엄지가 엄마 이름 위에서 한참 멈췄다가, 화면을 끈다."
+      }
+     ],
+     "choice": {
+      "prompt": "막차가 들어온다. 지우는…",
+      "options": [
+       {
+        "t": "막차를 보내고, 엄마에게 전화를 건다",
+        "fx": {
+         "ties": 2,
+         "suspicion": 1,
+         "flag": "called_mom"
+        },
+        "note": "헌신 단계에서도 돌아가는 길은 생각보다 가까이 있다.",
+        "next": "end_late_call"
+       },
+       {
+        "t": "엄마에게 '나중에 전화할게'라고만 보내고 막차에 오른다",
+        "fx": {
+         "ties": 1,
+         "flag": "texted_mom"
+        },
+        "note": "짧은 답장 하나라도 연락의 줄은 이어진다.",
+        "next": "ch5_s5"
+       },
+       {
+        "t": "휴대폰을 무음으로 돌리고 막차에 오른다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "끊긴 연락은 언제든 다시 이어질 수 있다.",
+        "next": "ch5_s5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch5_s5",
+     "bg": "center_classroom",
+     "cases": [
+      "c029",
+      "c107",
+      "v018"
+     ],
+     "beats": [
+      {
+       "n": "수료식 사흘 전, 밤 11시. 다들 돌아간 강의실을 지우 혼자 정리한다. 의자는 스물네 개다."
+      },
+      {
+       "if": "flag:paid",
+       "n": "30만 원은 어제 봉투째 하람에게 건넸다. 의자를 쌓는 손이 빨라진다."
+      },
+      {
+       "if": "flag:questioned",
+       "n": "헌금 봉투는 아직 준비하지 않았다. 하람도 그 얘기를 다시 꺼내지 않았다."
+      },
+      {
+       "if": "flag:texted_mom",
+       "n": "엄마에게 '나중에 전화할게'라고 보낸 뒤로, 전화는 아직 못 했다."
+      },
+      {
+       "n": "화이트보드에 다음 달 조별 목표가 적혀 있다. 지우 이름 옆에 숫자 '2'."
+      },
+      {
+       "if": "flag:did_script",
+       "n": "그 옆에 작은 글씨로 '예린 — 해석 상담 잡힘'."
+      },
+      {
+       "n": "하람이 문간에 기대 선다. 다시 그 다정한 얼굴이다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "다음 기수 새로 오시는 분들, 지우 씨가 처음 맡아 줄래요? 지우 씨라면 잘할 거예요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "이제 지우 씨가 누군가를 챙겨 줄 차례예요."
+      },
+      {
+       "think": "그 말이 좋다. 이상할 만큼."
+      },
+      {
+       "signal": "c029",
+       "hint": "하람은 회색 펠트 케이스를 품에 안고 있다. 반년 전 카페 계단에서도 그렇게 안고 있었다."
+      },
+      {
+       "n": "형광등 하나가 가늘게 깜빡인다."
+      }
+     ],
+     "next": "end_deep"
+    }
+   ]
+  }
+ ],
+ "endings": [
+  {
+   "id": "end_early",
+   "kind": "빠른 탈출",
+   "title": "결과는 문자로 주세요",
+   "scenes": [
+    {
+     "id": "end_early_s1",
+     "bg": "cafe_night",
+     "cases": [
+      "c116",
+      "v034",
+      "w016"
+     ],
+     "beats": [
+      {
+       "n": "지우는 명함 사진에서 로고만 잘라 이미지 검색에 올린다. 일요일 밤, 카페 창가 자리. 어젯밤 하람의 답장에는 아직 답하지 않았다."
+      },
+      {
+       "n": "같은 동그란 로고를 단 학회 홈페이지가 첫 결과로 뜬다. 첫 화면 맨 위에 빨간 공지 띠가 걸려 있다."
+      },
+      {
+       "n": "'우리 학회 로고를 무단으로 쓴 명함·설문이 확인되었습니다. 회원 기관은 아래 목록에서 확인해 주세요.'"
+      },
+      {
+       "n": "목록은 가나다순이다. ㅇ을 지나 ㅈ까지 내려가도 '온결'은 없다."
+      },
+      {
+       "signal": "c116",
+       "hint": "명함을 노트북 화면 옆에 대 본다. 로고의 선 하나까지 똑같다."
+      },
+      {
+       "n": "학교 커뮤니티 검색창에 '결과는 만나서'를 넣어 본다. 글이 세 건 뜬다. 셋 다 이 근처 카페, 셋 다 '교수님이 직접'."
+      },
+      {
+       "n": "한 글에 이런 문장이 있다. '결과를 문자로 달라고 했더니 그다음부터 계속 만나자고만 했어요.'"
+      },
+      {
+       "signal": "v034",
+       "hint": "글 세 개를 나란히 띄워 본다. 날짜만 다르고 문장은 거의 같다."
+      },
+      {
+       "think": "나 말고도 있었구나. 특이한 건 내가 아니었네."
+      },
+      {
+       "if": "flag:no_number",
+       "think": "번호를 안 적었는데도 카페로 몇 번이나 찾아왔었지."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "화요일엔 안 갈게요. 결과는 문자로 주세요."
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "왜 갑자기요? 무슨 얘기 들으셨어요? 결과는 꼭 만나서 들으셔야 하는데요"
+       }
+      }
+     ],
+     "next": "end_early_s2"
+    },
+    {
+     "id": "end_early_s0",
+     "bg": "station_cafe",
+     "cases": [
+      "c036",
+      "w016",
+      "c116",
+      "v034"
+     ],
+     "beats": [
+      {
+       "n": "화요일 2시 정각, 역 2번 출구 앞 체인 카페. 하람은 먼저 와서 맞은편 의자를 빼 두었다."
+      },
+      {
+       "who": "haram",
+       "expr": "smile",
+       "t": "와 주셨네요. 결과 보기 전에 몇 가지만 더 해 볼게요. 그림 검사요."
+      },
+      {
+       "who": "me",
+       "t": "결과 설명만 들으러 왔어요. 해석은 어디 있어요?"
+      },
+      {
+       "who": "haram",
+       "expr": "thinking",
+       "t": "검사를 몇 개 더 해 봐야 정확해요. 해석은 다음 상담 때 교수님이랑 같이 해요."
+      },
+      {
+       "who": "haram",
+       "expr": "earnest",
+       "t": "그러니까 연락처는 꼭 있어야 해요. 어제 말씀드린 카톡이요."
+      },
+      {
+       "think": "결과 들으러 왔는데. 결과는 또 '다음'이다."
+      },
+      {
+       "signal": "c036",
+       "hint": "테이블 위엔 빈 종이와 연필만 놓여 있다. 결과지는 어디에도 없다."
+      },
+      {
+       "who": "me",
+       "t": "그럼 결과는 괜찮아요. 오늘은 그냥 갈게요."
+      },
+      {
+       "who": "haram",
+       "expr": "neutral",
+       "t": "갑자기 왜요? 30분이면 되는데."
+      },
+      {
+       "signal": "w016",
+       "hint": "'갑자기'를 말하는 목소리가 반 톤 낮다. 연필이 테이블 위를 굴러 바닥에 떨어진다."
+      },
+      {
+       "n": "지우는 반쯤 남은 커피를 두고 일어선다. 역 계단을 내려가며 검색창에 '온결 마음연구소'를 친다."
+      },
+      {
+       "n": "첫 결과는 연구소가 아니라 어느 학회의 공지다. 미리 보기에 한 줄이 잘려 보인다. '우리 학회 로고를 무단으로 쓴 명함·설문이 확인되어…'"
+      },
+      {
+       "n": "공지 아래 예시 사진이 붙어 있다. 이름만 가린 명함, 동그란 로고, 주소 없는 앞면."
+      },
+      {
+       "signal": "c116",
+       "hint": "계단 중간에서 걸음이 멈춘다. 뒤에서 오던 사람이 어깨를 스치고 지나간다."
+      },
+      {
+       "n": "개찰구 앞에서 학교 커뮤니티 앱을 연다. '해석은 상담 시 제공'을 그대로 검색하자, 결과지 사진이 붙은 글이 하나 나온다."
+      },
+      {
+       "signal": "v034",
+       "hint": "사진 속 그래프는 아홉 개 점, 한 줄만 길게 뻗은 원이다. 카페에서 본 그 종이와 선 하나 다르지 않다."
+      },
+      {
+       "think": "나만 특이한 줄 알았는데."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "결과는 안 들을게요. 앞으로 연락은 안 주셨으면 해요."
+       }
+      }
+     ],
+     "next": "end_early_s2"
+    },
+    {
+     "id": "end_early_s1b",
+     "bg": "shared_flat",
+     "cases": [
+      "v034",
+      "w016",
+      "c116",
+      "v089"
+     ],
+     "beats": [
+      {
+       "n": "지우는 명함 속 로고로 찾은 학회 홈페이지를 열고, 맨 아래 사무국 번호를 누른다. 월요일 오후 3시, 상담까지 네 시간이 남았다."
+      },
+      {
+       "n": "신호가 세 번 가고 직원이 받는다. '온결 마음연구소'라는 이름에 키보드 소리가 잠깐 이어진다."
+      },
+      {
+       "n": "\"저희 회원 기관은 아니에요. 요즘 그 명함 들고 문의하시는 분이 꽤 계세요. 로고를 허락 없이 쓴 거라 공지도 올려 뒀고요.\""
+      },
+      {
+       "signal": "c116",
+       "hint": "통화가 끝난 뒤에도 휴대폰을 귀에서 떼지 못한다. 식탁 위 명함의 금박 로고가 형광등 빛을 받는다."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "오늘부터 상담은 그만할게요. 그동안 고마웠어요."
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "누가 뭐라고 했어요? 교수님이 지우 씨 얼마나 아끼시는데요"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "딱 30분만 얼굴 보고 얘기해요. 문자로는 오해가 생겨요"
+       }
+      },
+      {
+       "signal": "w016",
+       "hint": "그만하겠다는 말에는 대답이 없고, 물음표만 돌아온다."
+      },
+      {
+       "n": "학교 커뮤니티에 '무료 상담 그림 검사'를 검색한다. 지난봄에 올라온 글 하나에 사진이 붙어 있다. 탁자 위에 펼친 가치 카드 열두 장."
+      },
+      {
+       "n": "글쓴이는 이렇게 적었다. '세 장 고르라길래 골랐더니 그걸로 우리 집 얘기를 다 물어보더라고요. 무료 3주 끝나니까 고전 읽기 하자고 했어요.'"
+      },
+      {
+       "signal": "v034",
+       "hint": "사진을 두 손가락으로 벌린다. 카드 모서리의 연두색 테두리, 글씨체까지 그날 카페 탁자 위의 카드와 같다."
+      },
+      {
+       "if": "flag:told_family",
+       "think": "아빠 얘기까지 다 해 버렸는데. 그 얘기가 지금 누구 노트에 적혀 있을까."
+      },
+      {
+       "n": "지우는 하람 대화방의 알림을 끈다."
+      }
+     ],
+     "next": "end_early_s2b"
+    },
+    {
+     "id": "end_early_s1c",
+     "bg": "shared_flat",
+     "cases": [
+      "w016",
+      "c116",
+      "v034",
+      "v057"
+     ],
+     "beats": [
+      {
+       "phone": {
+        "from": "haram",
+        "t": "지우 씨, 오늘 7시 반이에요. 자리 비워 둘게요"
+       }
+      },
+      {
+       "n": "월요일에 메모지를 두고 나온 뒤로 이틀째, 같은 시간에 같은 메시지다. 수요일 오후, 거실. 지우는 답장 대신 하람이 보냈던 영상 링크를 다시 연다."
+      },
+      {
+       "n": "채널 이름을 검색창에 옮겨 적는다. 처음 보는 영어 단어 아래로 '말씀 강의' 재생목록이 줄줄이 붙어 나온다."
+      },
+      {
+       "n": "근처 대학 세 곳의 심리학과 홈페이지에서 대학원생 명단을 차례로 연다. '윤하람'은 어디에도 없다."
+      },
+      {
+       "signal": "c116",
+       "hint": "세 번째 명단 창을 닫는다. 브라우저 위에 '대학원생' 탭 세 개만 나란히 남는다."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "월요일에 말씀드린 대로 수업은 안 갈게요. 상담도 여기까지예요."
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "수업이 어려우셨어요? 처음엔 다들 그래요"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "교수님도 지우 씨 기다리세요. 편하실 때 오세요"
+       }
+      },
+      {
+       "signal": "w016",
+       "hint": "보낸 메시지 옆의 1이 사라지자마자 답장이 온다. 수업 얘기 말고는 아무것도 묻지 않는다."
+      },
+      {
+       "n": "학교 커뮤니티에 그 채널 이름을 검색한다. 글은 하나뿐인데 댓글이 마흔 개가 넘는다."
+      },
+      {
+       "n": "본문은 짧다. '고전 읽기라길래 가 봤더니, 문장마다 장·절 번호가 붙은 프린트를 주더라고요. 끝나면 다시 걷어 가고요.'"
+      },
+      {
+       "signal": "v034",
+       "hint": "스크롤을 내릴 때마다 '저도요' 댓글이 하나씩 더 나온다."
+      },
+      {
+       "if": "flag:told_family",
+       "think": "가족 카드 얘기까지 다 했는데. 그 노트는 아직 그 방 책상 위에 있겠지."
+      },
+      {
+       "n": "지우는 수요일 7시 반 알람의 이름을 '고전 읽기'에서 '한솔 편의점'으로 바꾼다."
+      }
+     ],
+     "next": "end_early_s2b"
+    },
+    {
+     "id": "end_early_s2",
+     "bg": "cafe_night",
+     "cases": [
+      "v011",
+      "v013",
+      "c068",
+      "w041"
+     ],
+     "beats": [
+      {
+       "n": "나흘 뒤 밤 11시, 늘 가던 24시간 카페. 하람은 그 뒤로 답이 없다."
+      },
+      {
+       "n": "옆 테이블에 남색 플리스와 보온병이 보인다. 남자가 먼저 웃으며 말을 건다."
+      },
+      {
+       "who": "dohyun",
+       "expr": "smile",
+       "t": "저 기억나요? 그때 여기서 설문 같이 했던. 저 해석 받았는데 진짜 좋았어요!"
+      },
+      {
+       "who": "dohyun",
+       "expr": "earnest",
+       "t": "하람 쌤이 지우 씨 걱정 많이 하던데요. 한 번만 만나서 얘기 들어 보면 안 돼요?"
+      },
+      {
+       "think": "하람 씨가 내 걱정을 하는 걸 이 사람이 어떻게 알지. 카페에서 한 번 옆자리였던 사람인데."
+      },
+      {
+       "signal": "v011",
+       "hint": "보온병 뚜껑을 돌리는 손이 그날 밤과 똑같다."
+      },
+      {
+       "who": "me",
+       "t": "괜찮아요. 결과는 문자로 주세요. 그게 안 되면 안 받을게요."
+      },
+      {
+       "who": "dohyun",
+       "expr": "neutral",
+       "t": "아… 네. 그럼 그렇게 전할게요."
+      },
+      {
+       "n": "남자는 10분쯤 더 앉아 있다가 보온병을 챙긴다. 휴대폰을 귀에 대고 계단을 내려간다."
+      },
+      {
+       "n": "지우는 하람의 번호를 차단한다. 명함 사진과 학회 공지 캡처를 '설문'이라는 폴더에 넣는다."
+      },
+      {
+       "n": "그리고 커뮤니티 그 글에 짧은 댓글을 단다. '저도요. 같은 카페, 같은 설문이었어요.'"
+      }
+     ],
+     "next": "end_early_s3"
+    },
+    {
+     "id": "end_early_s2b",
+     "bg": "bus_stop_night",
+     "cases": [
+      "c068",
+      "w041",
+      "v060"
+     ],
+     "beats": [
+      {
+       "n": "나흘 뒤 저녁, 정류장. 하람 대화방은 그 뒤로 조용하다. 대신 다른 사람들이 연락해 온다."
+      },
+      {
+       "phone": {
+        "from": "dohyun",
+        "t": "지우 씨 요즘 안 보여서요 ㅠ 다들 지우 씨 얘기해요! 밥 한번 먹어요 ㅎㅎ"
+       }
+      },
+      {
+       "phone": {
+        "from": "모르는 번호",
+        "t": "안녕하세요, 하람 선생님 소개로 연락드려요. 무료 상담 매칭 담당입니다."
+       }
+      },
+      {
+       "phone": {
+        "from": "모르는 번호",
+        "t": "하람 선생님이 바빠지셔서요. 남은 해석은 제가 이어서 도와드릴게요."
+       }
+      },
+      {
+       "signal": "c068",
+       "hint": "저장 안 된 번호인데, 이쪽 이름도 사정도 다 안다."
+      },
+      {
+       "think": "나 한 명한테 이렇게 여럿이. 처음부터 그랬던 걸까."
+      },
+      {
+       "signal": "v060",
+       "hint": "대화 목록 맨 위에 세 칸이 나란히 쌓인다. 하람, 도현, 그리고 저장 안 된 번호."
+      },
+      {
+       "n": "지우는 답하지 않는다. 번호 세 개를 차례로 차단한다."
+      },
+      {
+       "n": "대화 캡처와 커뮤니티 글 주소를 폴더 하나에 모은다. 그리고 그 글에 댓글을 단다."
+      },
+      {
+       "phone": {
+        "from": "보낸 댓글",
+        "t": "저도요. 그림 검사, 특별히 무료로, 교수님까지 똑같았어요."
+       }
+      }
+     ],
+     "next": "end_early_s3"
+    },
+    {
+     "id": "end_early_s3",
+     "bg": "shared_flat",
+     "cases": [
+      "v034",
+      "w019",
+      "w016"
+     ],
+     "beats": [
+      {
+       "n": "금요일 밤. 한솔이 알바비 들어왔다며 치킨을 시켰다. 거실 상 위에 치킨 한 마리와 콜라 두 캔이 놓인다."
+      },
+      {
+       "who": "me",
+       "t": "그 설문 있잖아. 알고 보니까 좀 이상한 데였어. 커뮤니티에도 글 있더라."
+      },
+      {
+       "if": "flag:searched_logo",
+       "who": "hansol",
+       "expr": "laugh",
+       "t": "헐, 그 카페 설문? 그게 그런 거였어?"
+      },
+      {
+       "if": "flag:searched_logo",
+       "who": "me",
+       "t": "응. 결과가 특이하다고 만나자길래 좀 혹했어."
+      },
+      {
+       "if": "flag:qr_no",
+       "who": "hansol",
+       "expr": "laugh",
+       "t": "헐, 그 카페 설문? 그게 그런 거였어?"
+      },
+      {
+       "if": "flag:qr_no",
+       "who": "me",
+       "t": "응. 결과가 특이하다고 만나자길래 좀 혹했어."
+      },
+      {
+       "if": "flag:told_family",
+       "who": "hansol",
+       "expr": "laugh",
+       "t": "헐, 그 소름 돋게 맞는다던 거? 나 바넘 효과라고 놀린 거 사과한다. 반만."
+      },
+      {
+       "if": "flag:kept_private",
+       "who": "hansol",
+       "expr": "laugh",
+       "t": "헐, 그 소름 돋게 맞는다던 거? 나 바넘 효과라고 놀린 거 사과한다. 반만."
+      },
+      {
+       "if": "flag:told_family",
+       "who": "me",
+       "t": "반만?"
+      },
+      {
+       "if": "flag:kept_private",
+       "who": "me",
+       "t": "반만?"
+      },
+      {
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "근데 너 잘했다. 나도 신입생 때 정문 앞에서 그런 설문 했었음. 그땐 쿠폰 주는 줄만 알았지."
+      },
+      {
+       "if": "flag:told_location",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "위치 온 거 보고 나 알바 중에 두 번 봤다. …아 됐고, 치킨 식는다."
+      },
+      {
+       "think": "한솔은 여전히 말이 서툴다. 오늘은 그게 좋다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "주말에 와 아빠가 너 좋아하는 갈비 한대"
+       }
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "응, 내일 갈게."
+       }
+      },
+      {
+       "n": "토익 문제집은 여전히 38쪽이다. 지우는 문제집을 가방에 넣다가, 38쪽에 꽂혀 있던 볼펜을 빼서 39쪽에 꽂는다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "연구 설문으로 번호를 받고, 며칠 뒤 '결과가 특이해서 교수님이 직접 설명하겠다'며 1:1 만남을 만들려던 흐름이었다. 번호를 주지 않으면 자주 가는 곳으로 다시 찾아왔고, 만남이 이어지면 그림·가치 카드 검사로 가족사를 캐고 '특별히 무료로' 상담을 늘리며 옆자리 '응답자'와 '교수'가 역할을 나눠 붙었다. 지우는 확인할 수 있는 정보를 물었고, 직접 검색해 같은 순서를 겪은 사람들을 찾아 빠져나왔다.",
+    "tactics": [
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "늦은 밤 24시간 카페에서 '대학원 진로 연구 설문'과 커피 쿠폰 추첨을 내걸고, 사는 형태와 휴대폰 번호를 받았다. 옆자리 '응답자'가 '은근 재밌다'고 거들었다.",
+      "signal": "혼자 앉은 사람에게만 다가온 설문, 번호 칸에만 붙은 필수 별표, 진로 설문인데 혼자 사는지를 묻는 칸.",
+      "cases": [
+       "c115",
+       "c035",
+       "v146",
+       "v011"
+      ],
+      "say": "연락처 없이 응답만 할게요. 어느 기관 연구인지 먼저 알려 주세요."
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s3",
+      "what": "학회 로고가 찍힌 명함을 건넸지만 학교 이름도 주소도 없었고, '작은 데라 홈페이지가 없다'고 했다. 검색하면 서로 팔로우한 계정들의 칭찬 댓글뿐이었다.",
+      "signal": "로고는 있는데 확인할 수 있는 정보가 없다. 확인하기 어려운 소속일수록 일부러 그렇게 골랐을 수 있다.",
+      "cases": [
+       "c116",
+       "v089",
+       "c040",
+       "v020"
+      ],
+      "say": "기관 이름과 연구 승인 번호를 주시면 학회와 학교에 직접 확인해 볼게요."
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s7",
+      "what": "소속과 승인 번호를 묻자 '왜요? 뭐가 이상하세요?'로 되묻고, 번호는 만나는 날 보여 주겠다며 미뤘다.",
+      "signal": "확인할 정보를 물으면 이유를 캐묻고, 확인은 늘 '만나서'로 미룬다.",
+      "cases": [
+       "w016",
+       "v089"
+      ],
+      "say": "번호를 글로 보내 주시면 확인해 보고 정할게요. 그전에는 만나지 않을게요."
+     },
+     {
+      "code": "특별함부여",
+      "scene": "ch1_s5",
+      "what": "사흘 뒤 전화로 쿠폰 당첨을 알리며 '결과가 특이해서 교수님이 직접 설명하라고 하셨다', '결과는 만나서 알려 드리겠다'고 했다.",
+      "signal": "결과를 문자로 주지 않고, 만나야만 알려 준다. '드문 유형', '교수님이 직접'이 만날 이유가 된다.",
+      "cases": [
+       "c036",
+       "v012",
+       "w029",
+       "c073"
+      ],
+      "say": "결과는 문자나 메일로 보내 주세요. 따로 만나서 듣지는 않을게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch1_s5b",
+      "what": "번호를 주지 않자 자주 가는 카페로 몇 번이나 찾아와 해설이 빠진 결과지를 건네고, 카톡 아이디를 물었다.",
+      "signal": "연락처를 거절했는데도 내 동선을 알고 다시 나타난다.",
+      "cases": [
+       "w027",
+       "w022",
+       "c007"
+      ],
+      "say": "연락처는 드리지 않을게요. 여기서 설명이 안 되면 듣지 않겠습니다."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s1",
+      "what": "결과를 설명해 준다던 자리에서 집·나무·사람 그림과 가치 카드 검사를 새로 시키고, '가족' 카드를 고른 이유로 부모와 휴학 사정을 캐물었다.",
+      "signal": "결과 설명은 짧고 질문은 길다. '너를 알려고 하는 거니까 잘 참여해 달라'는 말.",
+      "cases": [
+       "v050",
+       "v051",
+       "v053",
+       "v038",
+       "c048"
+      ],
+      "say": "결과 설명만 듣고 싶어요. 가족 얘기는 하지 않을게요."
+     },
+     {
+      "code": "애정공세",
+      "scene": "ch2_s2",
+      "what": "붕어빵을 사 주며 자기 휴학 시절을 털어놓고, '원래 비용이 있는데 특별히 무료로 3주만 더' 매주 월요일 7시에 만나자고 했다.",
+      "signal": "만난 지 일주일 된 사람이 누구보다 나를 챙기고, 무료와 특별함을 함께 건넨다.",
+      "cases": [
+       "w030",
+       "v067",
+       "v049",
+       "c023"
+      ],
+      "say": "마음은 고마워요. 정기적으로 만나는 건 운영 기관을 확인한 다음에 정할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch2_s4",
+      "what": "카페 옆자리 '응답자'였던 도현이 상담실에서 교수에게 차를 따르고, 처음 보는 '교수'가 내가 하람에게만 한 이야기를 이미 알고 있었다. 한 사람을 두고 여럿이 역할을 나눠 맡았다.",
+      "signal": "우연히 만났다던 사람이 안쪽 사람처럼 움직이고, 한 사람에게 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v090",
+       "v064",
+       "v013",
+       "v140"
+      ],
+      "say": "처음 뵙는 분이네요. 어느 학교·병원 소속이고 어떤 자격인지 먼저 듣고 싶어요."
+     },
+     {
+      "code": "권위의존",
+      "scene": "ch2_s5",
+      "what": "'대학에 있고 상급병원 상담도 나간다'는 교수의 명함에는 이름 한 글자와 학회 로고뿐이었고, '다른 분들은 몇 주씩 기다린다'며 약속을 굳혔다.",
+      "signal": "직함은 큰데 학교·병원·자격 번호처럼 확인할 수 있는 게 없다. 물으면 '개인정보라서', '차차'.",
+      "cases": [
+       "v002",
+       "v088",
+       "c073"
+      ],
+      "say": "성함과 소속 병원을 알려 주시면 확인해 보고 갈게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "end_early_s2",
+      "what": "연락을 끊자 카페 옆자리 '응답자'였던 사람이 다시 나타나, 하람의 걱정을 전하며 한 번만 만나 보라고 했다.",
+      "signal": "그만두겠다고 한 뒤에 다른 사람이 같은 이야기를 들고 온다.",
+      "cases": [
+       "v011",
+       "v013",
+       "c068"
+      ],
+      "say": "결과는 문자로 주세요. 그게 안 되면 안 받을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "end_early_s2b",
+      "what": "상담을 그만두겠다고 하자 도현과 '매칭 담당'이라는 모르는 번호가 차례로 연락해 '담당이 바뀌었다'며 이어 가려 했다.",
+      "signal": "한 사람이 끊기면 다른 사람이 붙는다.",
+      "cases": [
+       "c068",
+       "w041",
+       "v060"
+      ],
+      "say": "더 이상 연락하지 말아 주세요. (답하지 않고 차단해도 된다)"
+     }
+    ],
+    "real_cases": [
+     "제대 직후 '청년 잡지 인터뷰'라는 전화를 받고 나간 사람 옆자리에 '논문용 심리 테스트'를 부탁하는 학생이 있었다. 이틀 뒤 '교수'가 전화해 논문에 딱 맞는 표본이라며 무료 상담을 권했다. 전화한 기자, 학생, 교수, 자리를 만든 친구까지 여섯 명이 한 사람을 두고 연기했다. (v010, v011, v012, v013)",
+     "길거리 유튜브 인터뷰에서 받은 연락처로 카페, 고깃집 만남이 이어졌고, 네 번째 만남에 '상급병원 소속 심리상담 전문가'가 나왔다. 센터에서 에니어그램 검사를 마치자마자 '마음이 굉장히 불안한 상태'라는 말과 함께 성경 공부가 '필수'라는 안내가 따라왔다. (v131, v140, v144, v145)",
+     "주 5회 비밀 상담을 권하며 가족에게 알리지 말라는 말에 이상함을 느낀 사람이 상담을 끊고 검색해 보니, 같은 수법을 겪은 후기가 여럿 나왔다. (v033, v034)"
+    ],
+    "help": "혼자 판단하기 어렵다면 먼저 믿을 수 있는 가족·친구 한 사람에게 있는 그대로 이야기하자. 다니는 학교의 학생상담센터는 재학생·휴학생 모두 무료로 상담받을 수 있다. 지역 정신건강복지센터와 공공 상담 전화도 이용할 수 있다. 돈을 요구받거나 위협을 느끼거나, 가족과 연락이 끊긴 경우에는 경찰(112)에 상담할 수 있다. 상대를 혼자 만나 따지러 가지 말고, 받은 메시지·명함·자료는 지우지 말고 보관해 두자."
+   }
+  },
+  {
+   "id": "end_late",
+   "kind": "늦은 탈출",
+   "title": "냉장고에 붙은 번호",
+   "scenes": [
+    {
+     "id": "end_late_s1",
+     "bg": "shared_flat",
+     "cases": [
+      "c015",
+      "w035",
+      "w018"
+     ],
+     "beats": [
+      {
+       "if": "flag:called_mom",
+       "n": "정류장에서 엄마와 40분을 통화했다."
+      },
+      {
+       "n": "지우는 새벽 2시에 한솔의 방문을 두드린다. 잠긴 문도 아닌데, 두드리기까지 오래 걸린다."
+      },
+      {
+       "who": "hansol",
+       "expr": "tired",
+       "t": "…응. 들어와."
+      },
+      {
+       "if": "flag:kept_plan",
+       "n": "지우는 지갑에서 접힌 노트 한 장을 꺼낸다. 요일별 표, 구석에 그려진 작은 웃는 얼굴."
+      },
+      {
+       "if": "flag:photo_plan",
+       "n": "지우는 사진첩을 연다. 요일별 표, 구석의 웃는 얼굴, 맨 아래 '엄마한테'."
+      },
+      {
+       "if": "flag:refused_plan",
+       "n": "쪽지는 돌려줬지만 글씨는 기억난다. 지우는 빈 종이에 요일별 표를 그대로 옮겨 적는다."
+      },
+      {
+       "if": "flag:kept_plan",
+       "who": "me",
+       "t": "이거… 너나 엄마가 물어보면 이렇게 말하라고 적어 준 거야."
+      },
+      {
+       "if": "flag:photo_plan",
+       "who": "me",
+       "t": "이거… 너나 엄마가 물어보면 이렇게 말하라고 적어 준 거야."
+      },
+      {
+       "if": "flag:refused_plan",
+       "who": "me",
+       "t": "이런 걸 적어 줬어. 너나 엄마가 물어보면 이렇게 말하라고."
+      },
+      {
+       "n": "그리고 하람과의 대화방을 처음부터 넘겨 보여 준다. '5분이면 돼요'에서 '고전 읽기'까지, 엄지가 한참 내려간다."
+      },
+      {
+       "if": "flag:truth_hansol",
+       "who": "hansol",
+       "expr": "worried",
+       "t": "그때 같이 봐 달라던 게 이거였구나. 생각보다 더하네."
+      },
+      {
+       "if": "flag:told_hansol",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "이상한 데 있다고 했을 때, 내가 좀 더 물어볼걸."
+      },
+      {
+       "who": "hansol",
+       "expr": "worried",
+       "t": "와… 엄마한테 할 말까지 써 줬다고? 너 혼자 이걸 다 버텼냐?"
+      },
+      {
+       "who": "me",
+       "t": "말하면 다들 오해할 거라고 해서."
+      },
+      {
+       "think": "막상 말하니까, 이렇게 짧은 이야기였다."
+      },
+      {
+       "who": "hansol",
+       "expr": "tired",
+       "t": "어머니한테는 내가 먼저 연락했어. 미안, 너한테 말도 없이."
+      },
+      {
+       "signal": "c015",
+       "hint": "표 맨 아래 줄에서 한솔의 손가락이 멈춘다. 지우도 그 줄을 다시 본다."
+      },
+      {
+       "n": "둘은 냉장고 앞 바닥에 앉아 포스트잇의 번호를 같이 본다. 한솔이 말없이 라면 물을 올린다."
+      }
+     ],
+     "next": "end_late_s2"
+    },
+    {
+     "id": "end_late_s1a",
+     "bg": "shared_flat",
+     "cases": [
+      "v057",
+      "v068",
+      "w024"
+     ],
+     "beats": [
+      {
+       "n": "토요일 밤 11시. 한솔은 알바를 쉬는 날이다. 거실 상 위에 귤 몇 개가 굴러다닌다."
+      },
+      {
+       "if": "flag:kept_condition",
+       "n": "목요일 밤 '월요일엔 안 갈게요'라고 보낸 뒤로, 하람의 답은 '지우 씨 생각이 그렇다면요' 한 줄뿐이었다."
+      },
+      {
+       "who": "me",
+       "t": "나 요즘 다니는 데 있잖아. 좀 같이 봐 줄래?"
+      },
+      {
+       "if": "flag:told_hansol",
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "저번에 이상하다던 데? 응. 다 말해 봐."
+      },
+      {
+       "n": "지우는 하람과의 대화방을 처음부터 넘겨 보여 준다. '5분이면 돼요'에서 '고전 읽기'까지, 엄지가 한참 내려간다."
+      },
+      {
+       "n": "수업 프린트는 걷어 가서 남은 게 없다. 대신 기억나는 구절 몇 줄을 적어 본다."
+      },
+      {
+       "n": "한솔이 그중 한 줄을 검색창에 그대로 넣는다. 성경 구절이 뜬다."
+      },
+      {
+       "who": "hansol",
+       "expr": "worried",
+       "t": "야, 이거 그냥 성경이잖아. 고전 읽기라며?"
+      },
+      {
+       "if": "flag:called_bible",
+       "who": "me",
+       "t": "나도 물어봤어. 성경도 고전이래. 다른 데랑은 다르대."
+      },
+      {
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "성경이든 뭐든. 근데 거기 이름은 뭐래? …몰라? 그렇게 다녔는데?"
+      },
+      {
+       "signal": "v057",
+       "hint": "검색 결과와 기억 속 프린트가 글자 하나 다르지 않고 겹친다."
+      },
+      {
+       "think": "다 말하는 데 귤 하나 까먹을 시간도 안 걸렸다."
+      },
+      {
+       "item": "item_postit",
+       "t": "한솔이 포스트잇에 학생상담센터 번호를 꾹꾹 눌러 적어 냉장고에 붙인다. '월요일에 같이 가.'"
+      }
+     ],
+     "next": "end_late_s2"
+    },
+    {
+     "id": "end_late_call",
+     "bg": "bus_stop_night",
+     "cases": [
+      "w035",
+      "v022",
+      "c108"
+     ],
+     "beats": [
+      {
+       "n": "막차가 떠난다. 지우는 엄마 번호를 누른다. 신호가 두 번 가기도 전에 받는다."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "지우야? 지우 맞지?"
+      },
+      {
+       "who": "me",
+       "t": "엄마. 나… 이상한 데 다녔어. 상담인 줄 알았는데."
+      },
+      {
+       "n": "수화기 너머가 잠깐 조용하다. 텔레비전 소리가 꺼진다."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "한솔이가 겨울부터 연락했었어. 엄마가 상담소에도 전화해 봤어."
+      },
+      {
+       "who": "mom",
+       "expr": "neutral",
+       "t": "거기서 혼내지 말래. 그래서 엄마 안 혼내. 그냥 와."
+      },
+      {
+       "signal": "v022",
+       "hint": "강의실 히터 소리 속에서 들었던 그 단어를, 이번엔 엄마가 말한다."
+      },
+      {
+       "if": "flag:paid",
+       "who": "me",
+       "t": "엄마, 나 헌금 내려고 30만 원 찾아 놨어. 알바해서 모은 거. 지금 가방에 있어."
+      },
+      {
+       "if": "flag:paid",
+       "who": "mom",
+       "expr": "neutral",
+       "t": "그 돈은 도로 넣어 두면 돼. 너 목소리 들었으면 됐어."
+      },
+      {
+       "if": "flag:questioned",
+       "who": "me",
+       "t": "헌금 내라길래, 그때 처음으로 이상하다고 물어봤어."
+      },
+      {
+       "who": "mom",
+       "expr": "relieved",
+       "t": "월요일에 한솔이랑 학교 상담센터 같이 가. 다녀와서 그 주 토요일엔 집에 오고."
+      },
+      {
+       "n": "정류장 전광판 불이 꺼진다. 지우는 통화를 끊지 않은 채 집 쪽으로 걷는다."
+      }
+     ],
+     "next": "end_late_s1"
+    },
+    {
+     "id": "end_late_s2",
+     "bg": "counseling_center",
+     "cases": [
+      "v123",
+      "c020",
+      "w018",
+      "c011"
+     ],
+     "beats": [
+      {
+       "n": "월요일 오전 10시, 학생상담센터 대기실. 정수기가 웅 하고 운다. 벽에 '상담 내용은 비밀이 보장됩니다'."
+      },
+      {
+       "if": "flag:booked_center",
+       "n": "예약 문자에 적힌 시간 그대로, 10시 정각에 이름이 불린다."
+      },
+      {
+       "think": "상담실이라는 말을 이렇게 다시 듣게 될 줄은."
+      },
+      {
+       "n": "옆자리의 한솔이 다리를 떤다."
+      },
+      {
+       "n": "상담 선생님은 지우의 이야기를 끝까지 끊지 않고 듣는다. 그리고 묻는다. \"지금 제일 무서운 게 뭐예요?\""
+      },
+      {
+       "who": "me",
+       "t": "그 사람들이 다 나쁜 사람 같지가 않아서요. 하람 씨는 진짜 다정했어요."
+      },
+      {
+       "n": "선생님이 고개를 끄덕인다. \"다정했던 것도 사실일 거예요. 그 다정함이 방법이기도 했고요.\""
+      },
+      {
+       "n": "선생님은 세 가지만 부탁한다. 혼자 만나지 말 것, 설득하려 하지 말 것, 메시지는 지우지 말 것."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "지우 씨, 주말 내내 연락이 안 되네요. 걱정돼요. 무슨 일 있으면 저한테 먼저 말해요"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "혹시 누가 이상한 말 했어요? 그런 말 듣고 흔들리면 안 돼요. 딱 30분만 봬요"
+       }
+      },
+      {
+       "signal": "v123",
+       "hint": "상담실 의자에 앉은 채 메시지를 읽는다. 맞은편 선생님은 아직 아무 말도 하지 않았다."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "하람 씨, 그동안 고마웠어요. 저는 그만 다닐게요. 연락은 안 해 주셨으면 해요."
+       }
+      },
+      {
+       "n": "전송, 그리고 차단. 손이 조금 떨린다. 한솔이 등을 툭 친다."
+      }
+     ],
+     "next": "end_late_s3",
+     "branch": [
+      {
+       "if": "flag:called_mom",
+       "next": "end_late_s3c"
+      }
+     ]
+    },
+    {
+     "id": "end_late_s3",
+     "bg": "hometown_kitchen",
+     "cases": [
+      "c018",
+      "w035",
+      "w041"
+     ],
+     "beats": [
+      {
+       "n": "토요일 저녁, 고향 집 부엌. 된장찌개 끓는 냄새에 거실 텔레비전 소리가 섞인다."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "얼굴이 반쪽이네. 밥 더 퍼 줄까?"
+      },
+      {
+       "who": "me",
+       "t": "엄마, 나 그동안 다니던 데 있잖아. 상담인 줄 알았는데, 아니었어."
+      },
+      {
+       "n": "숟가락 소리가 멈춘다. 텔레비전 속 사람들만 계속 웃는다."
+      },
+      {
+       "who": "mom",
+       "expr": "relieved",
+       "t": "그래도 말해 줘서 고맙다. 엄마는 네가 아무 말 안 하는 게 제일 무서웠어."
+      },
+      {
+       "n": "엄마는 왜 그랬냐고 묻지 않는다. 대신 생선 가시를 발라 지우 밥그릇에 올린다."
+      },
+      {
+       "think": "혼날 줄 알았는데."
+      },
+      {
+       "n": "그 뒤로 몇 주 동안 모르는 번호로 메시지가 두어 번 더 온다. '작은 선물 보내 드리고 싶어서요.'"
+      },
+      {
+       "signal": "w041",
+       "hint": "미리 보기 끝에 리본 이모티콘이 붙어 있다. 열어 보지 않아도 무슨 말일지 안다."
+      },
+      {
+       "n": "지우는 열지 않고 상담 선생님께 보여 준다. 그리고 차단한다."
+      },
+      {
+       "think": "'누구라도 그럴 수 있었어요.' 상담 선생님 말이 아직은 남의 말 같다."
+      }
+     ]
+    },
+    {
+     "id": "end_late_s3c",
+     "bg": "hometown_kitchen",
+     "cases": [
+      "w035",
+      "w041",
+      "c108"
+     ],
+     "beats": [
+      {
+       "n": "토요일 저녁, 고향 집 부엌. 된장찌개 냄새에 텔레비전 소리가 섞인다. 밥그릇 옆에 할머니가 맡긴 세뱃돈 봉투가 있다."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "전화로 들을 때보다 더 말랐네. 밥 더 먹어."
+      },
+      {
+       "who": "me",
+       "t": "엄마, 그날 정류장에서 전화 안 끊어 줘서 고마워."
+      },
+      {
+       "n": "엄마가 숟가락을 내려놓는다. 거실 텔레비전에서 뉴스 앵커 목소리만 이어진다."
+      },
+      {
+       "who": "mom",
+       "expr": "relieved",
+       "t": "고맙긴. 엄마는 네가 아무 말 안 하는 게 제일 무서웠어."
+      },
+      {
+       "n": "엄마는 더 묻지 않는다. 대신 김을 한 장씩 잘라 지우 밥그릇 옆에 쌓는다."
+      },
+      {
+       "if": "flag:paid",
+       "who": "mom",
+       "expr": "neutral",
+       "t": "그 30만 원 얘기는 이제 됐어. 안 냈으면 됐지 뭐."
+      },
+      {
+       "think": "혼날 줄 알았는데."
+      },
+      {
+       "n": "그 뒤로도 모르는 번호로 메시지가 몇 번 온다. '오해가 있었던 것 같아요. 작은 선물이라도 보내 드릴게요.'"
+      },
+      {
+       "signal": "w041",
+       "hint": "번호만 바뀌고 말투는 그대로다. 지우는 미리 보기만 보고 화면을 끈다."
+      },
+      {
+       "n": "지우는 캡처만 해서 상담센터 선생님께 보내고, 번호를 차단한다."
+      },
+      {
+       "think": "'누구라도 그럴 수 있었어요.' 엄마가 그 말을 따라 하니까, 조금은 내 얘기 같다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "설문과 '특이한 결과'로 시작한 만남은 그림·가치 카드 검사, '특별히 무료로' 연장된 상담, 여럿이 역할을 나눈 '교수' 상담을 거쳐, 단체 이름도 책 이름도 없는 '고전 읽기'로 이어졌다. 그 '고전'은 장·절 번호가 붙은 경전이었고, 어디서 누가 운영하는지는 끝내 확인되지 않았다. 지우는 가까운 사람에게 있는 그대로 보여 주고, 학교 학생상담센터의 도움을 받아 빠져나왔다.",
+    "tactics": [
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "늦은 밤 24시간 카페에서 '대학원 진로 연구 설문'과 커피 쿠폰 추첨을 내걸고, 사는 형태와 휴대폰 번호를 받았다. 옆자리 '응답자'가 '은근 재밌다'고 거들었다.",
+      "signal": "혼자 앉은 사람에게만 다가온 설문, 번호 칸에만 붙은 필수 별표, 진로 설문인데 혼자 사는지를 묻는 칸.",
+      "cases": [
+       "c115",
+       "c035",
+       "v146",
+       "v011"
+      ],
+      "say": "연락처 없이 응답만 할게요. 어느 기관 연구인지 먼저 알려 주세요."
+     },
+     {
+      "code": "특별함부여",
+      "scene": "ch1_s5",
+      "what": "사흘 뒤 전화로 쿠폰 당첨을 알리며 '결과가 특이해서 교수님이 직접 설명하라고 하셨다', '결과는 만나서 알려 드리겠다'고 했다.",
+      "signal": "결과를 문자로 주지 않고, 만나야만 알려 준다. '드문 유형', '교수님이 직접'이 만날 이유가 된다.",
+      "cases": [
+       "c036",
+       "v012",
+       "w029",
+       "c073"
+      ],
+      "say": "결과는 문자나 메일로 보내 주세요. 따로 만나서 듣지는 않을게요."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s1",
+      "what": "결과를 설명해 준다던 자리에서 집·나무·사람 그림과 가치 카드 검사를 새로 시키고, '가족' 카드를 고른 이유로 부모와 휴학 사정을 캐물었다.",
+      "signal": "결과 설명은 짧고 질문은 길다. '너를 알려고 하는 거니까 잘 참여해 달라'는 말.",
+      "cases": [
+       "v050",
+       "v051",
+       "v053",
+       "v038",
+       "c048"
+      ],
+      "say": "결과 설명만 듣고 싶어요. 가족 얘기는 하지 않을게요."
+     },
+     {
+      "code": "애정공세",
+      "scene": "ch2_s2",
+      "what": "붕어빵을 사 주며 자기 휴학 시절을 털어놓고, '원래 비용이 있는데 특별히 무료로 3주만 더' 매주 월요일 7시에 만나자고 했다.",
+      "signal": "만난 지 일주일 된 사람이 누구보다 나를 챙기고, 무료와 특별함을 함께 건넨다.",
+      "cases": [
+       "w030",
+       "v067",
+       "v049",
+       "c023"
+      ],
+      "say": "마음은 고마워요. 정기적으로 만나는 건 운영 기관을 확인한 다음에 정할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch2_s4",
+      "what": "카페 옆자리 '응답자'였던 도현이 상담실에서 교수에게 차를 따르고, 처음 보는 '교수'가 내가 하람에게만 한 이야기를 이미 알고 있었다. 한 사람을 두고 여럿이 역할을 나눠 맡았다.",
+      "signal": "우연히 만났다던 사람이 안쪽 사람처럼 움직이고, 한 사람에게 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v090",
+       "v064",
+       "v013",
+       "v140"
+      ],
+      "say": "처음 뵙는 분이네요. 어느 학교·병원 소속이고 어떤 자격인지 먼저 듣고 싶어요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "무료 상담이 끝나는 날, '원래 100만 원인데 무료'라며 월수금 저녁 '고전 읽기'를 권했다. 앞서 '보이지 않는 힘' 영상을 보내 두었다.",
+      "signal": "상담에서 공부로 이름이 바뀌고, 무엇을 누가 가르치는지는 말하지 않는다. 거절하면 관계가 끝날 것 같은 기분.",
+      "cases": [
+       "v040",
+       "v055",
+       "v099",
+       "w031",
+       "w032",
+       "v068"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 보여 주세요. 안 되면 상담도 여기까지 할게요."
+     },
+     {
+      "code": "정보통제",
+      "scene": "ch3_s2",
+      "what": "간판 없는 강의실에서 나눠 준 프린트를 다시 걷어 가고, 녹음과 수강생끼리의 번호 교환을 막았다. 다른 수강생들은 이미 서로 근황을 아는 사이였다.",
+      "signal": "자료를 가져갈 수 없고, 같이 배우는 사람과 이야기 나눌 길도 막혀 있다.",
+      "cases": [
+       "c120",
+       "v122",
+       "c049"
+      ],
+      "say": "자료를 가져갈 수 없는 공부는 하지 않을게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s2",
+      "what": "처음 간 강의실에서 다른 수강생들은 이미 서로 근황을 아는 사이였고, 카페 옆자리 '응답자'였던 도현이 자리를 맡아 두고 있었다.",
+      "signal": "처음 온 사람은 나뿐인데 모두가 익숙하다. 우연히 만났다던 사람이 또 있다.",
+      "cases": [
+       "c049",
+       "v155",
+       "v013"
+      ],
+      "say": "다들 어떻게 알게 된 사이세요? 이 모임은 어디서 운영해요?"
+     },
+     {
+      "code": "공포조장",
+      "scene": "ch3_s4",
+      "what": "'고전'이라던 수업이 장·절 번호가 붙은 구절을 짝지어 푸는 수업이 됐고, '끝까지 가는 사람은 열에 하나'라며 빠지면 뒤처진다고 했다.",
+      "signal": "이름을 바꿔 부르던 공부가 사실 경전 공부였다. 겁을 줘서 서두르게 한다.",
+      "cases": [
+       "v057",
+       "v121",
+       "c017",
+       "v100"
+      ],
+      "say": "성경 공부라면 성경 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch3_s6",
+      "what": "월수금 수업에 화목 복습, 토요일 야외 수업까지 붙어 일주일에 빈 저녁이 없어졌다.",
+      "signal": "내가 고른 칸이 하나도 없는 달력.",
+      "cases": [
+       "v058",
+       "v041",
+       "v062",
+       "c069"
+      ],
+      "say": "일주일에 한 번 이상은 어려워요. 제 일정은 제가 정할게요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "1년 동안 부모님께 말하지 말라고 하며, 상담 때 들은 가족 사정을 '부모님은 이해 못 하실 것'의 근거로 썼다. '말 나오면 우리가 쫓겨난다'고도 했다.",
+      "signal": "좋은 거라면서 숨기라고 한다. 내가 털어놓은 이야기가 입막음에 쓰인다.",
+      "cases": [
+       "c074",
+       "v150",
+       "w022",
+       "v103"
+      ],
+      "say": "비밀로 해야 하는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "요일별 핑계를 적은 표와 '엄마한테: 요즘 힘들어서 아무도 안 만나고 공부만 해'라는 문장을 대신 써 주었다. 비밀을 거절해도 '설명하기 어려우니까'라며 같은 쪽지를 건넸다.",
+      "signal": "가족에게 할 말을 남이 정해 준다.",
+      "cases": [
+       "c015",
+       "w035",
+       "c009"
+      ],
+      "say": "가족에게 할 말은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "걱정하는 가족을 '먼저 막는 사람', '시험'이라 부르고, 엄마의 걱정을 녹음해 오게 했다. 누가 상담소에 데려가려 하면 따라가지 말고 바로 알리라고 했다.",
+      "signal": "가족의 걱정과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "c018",
+       "v124",
+       "v022",
+       "v123"
+      ],
+      "say": "가족이 왜 걱정하는지는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "공포조장",
+      "scene": "ch4_s5",
+      "what": "'배운 걸 함부로 말하면 그 사람한테 안 좋은 일이 생긴다', '흔들릴수록 가까운 사람 말을 조심하라'는 메시지를 보냈다.",
+      "signal": "나를 걱정하는 사람을 조심하라고 한다.",
+      "cases": [
+       "v092",
+       "c083",
+       "w039"
+      ],
+      "say": "제 가족과 친구 얘기는 제가 판단할게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch5_s1",
+      "what": "심화 과정이 되자 새벽·저녁·밤 모임이 주 6일이 되고, 설 연휴 가족 모임 대신 수업을 골랐는지를 표에 체크했다.",
+      "signal": "잠과 식사, 명절까지 모임이 차지한다.",
+      "cases": [
+       "c016",
+       "v120",
+       "v044"
+      ],
+      "say": "가족 일정이 먼저예요. 그 주는 쉴게요."
+     },
+     {
+      "code": "금전요구",
+      "scene": "ch5_s3",
+      "what": "반년 가까이 무료라던 공부 끝에 수료 교재 세트와 정해진 금액의 감사 헌금을 말했고, 그제야 모임의 진짜 이름을 밝혔다.",
+      "signal": "무료가 끝나는 지점에서 돈과 정체가 함께 나온다.",
+      "cases": [
+       "c105",
+       "c088",
+       "v042",
+       "w035",
+       "w027"
+      ],
+      "say": "처음에 무료라고 하셨잖아요. 돈은 내지 않을게요."
+     },
+     {
+      "code": "죄책감",
+      "scene": "ch5_s4",
+      "what": "질문하면 '서운했다', '선생님들이 쓴 시간'을 꺼내며 여러 사람이 번갈아 연락했고, 빠지면 선생님들이 다 전화할 거라고 미리 말해 두었다.",
+      "signal": "물어본 내가, 쉬려는 내가 미안해지게 만든다.",
+      "cases": [
+       "w027",
+       "v103"
+      ],
+      "say": "질문한 건 미안할 일이 아니에요. 대답을 듣고 싶어요."
+     }
+    ],
+    "real_cases": [
+     "역 근처 카페에서 상담사가 준비해 온 검사지를 풀고 한 시간 상담한 뒤, '특별히 무료로 3주만 더' 하자는 말에 매주 월요일 저녁 만났다. 3주 뒤 성경을 같이 읽자는 말에 이상하다고 느꼈지만, 거절하면 만남이 끝날까 봐 고개를 끄덕였다. (w030, w031)",
+     "무료 수업 신청서를 쓴 사람에게 에니어그램, 집·나무·사람 그림, 가치 카드 검사가 차례로 이어졌다. 다른 선생님에게 한 적 없는 이야기를 그들이 알고 있었고, 상담이 끝나자 월수금 저녁 '고전 수업'에 빠지지 말라고 했다. (v050, v051, v064, v055)",
+     "합숙 전 부모에게 '힘들어서 아무도 만나기 싫다'고 말하라는 지시를 받은 사람은, 어머니가 상담소에 도움을 청한 덕분에 빠져나왔다. (w035)"
+    ],
+    "help": "혼자 판단하기 어렵다면 먼저 믿을 수 있는 가족·친구 한 사람에게 있는 그대로 이야기하자. 다니는 학교의 학생상담센터는 재학생·휴학생 모두 무료로 상담받을 수 있다. 지역 정신건강복지센터와 공공 상담 전화도 이용할 수 있다. 돈을 요구받거나 위협을 느끼거나, 가족과 연락이 끊긴 경우에는 경찰(112)에 상담할 수 있다. 가족이라면 혼내거나 따지기보다 연락이 끊기지 않게 기다려 주는 것이 먼저다. 받은 메시지·쪽지·자료는 지우지 말고 보관해 두자."
+   }
+  },
+  {
+   "id": "end_rescuer",
+   "kind": "구하는 사람",
+   "title": "연락처 칸은 비워 두세요",
+   "scenes": [
+    {
+     "id": "end_rescuer_s1",
+     "bg": "alley_night",
+     "cases": [
+      "v036",
+      "w027",
+      "c020"
+     ],
+     "beats": [
+      {
+       "n": "월요일 오전, 학생상담센터. 선생님은 세 가지만 부탁했다. 혼자 만나지 말 것, 설득하지 말 것, 메시지는 지우지 말 것."
+      },
+      {
+       "if": "flag:truth_hansol",
+       "n": "대기실에는 한솔이 알바를 빼고 같이 앉아 있었다. 신발 한 짝을 들고 서 있던 그날처럼 말이 없었다."
+      },
+      {
+       "if": "flag:told_hansol",
+       "n": "한솔은 지우가 처음 \"좀 이상한 데가 있어\" 하던 날을 기억하고 있었다. 그날 얘기부터 선생님께 같이 했다."
+      },
+      {
+       "if": "flag:told_location",
+       "n": "처음 카페에 갈 때처럼, 오늘도 지우는 한솔에게 상담센터 위치부터 보냈다."
+      },
+      {
+       "if": "flag:photo_plan",
+       "n": "지우는 사진첩에 남겨 둔 요일별 핑계 표를 선생님께 먼저 보여 줬다."
+      },
+      {
+       "if": "flag:card_search",
+       "n": "상담 전에 '온결 마음연구소', '고전 읽기 무료'를 다시 검색해 캡처를 모아 갔다. 처음 명함을 검색하던 밤처럼."
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "지우 씨 오늘 왜 연락이 안 돼요? 딱 30분만 봬요. 제가 아는 조용한 데 있어요"
+       }
+      },
+      {
+       "phone": {
+        "from": "haram",
+        "t": "편하게 얘기하게, 지우 씨만 나오시면 좋겠어요"
+       }
+      },
+      {
+       "signal": "v036",
+       "hint": "주머니에 상담센터에서 받은 메모지가 있다. 첫 줄이 '혼자 만나지 말 것'이다."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "하람 씨, 그동안 고마웠어요. 그만 다닐게요. 만나지는 않을게요."
+       }
+      },
+      {
+       "n": "전송, 그리고 차단. 저녁에 한솔과 만나기로 한 편의점으로 가는 길에 그 상가 건물 앞을 지난다."
+      },
+      {
+       "cg": "cg_exit",
+       "t": "4층 블라인드 틈으로 가는 불빛이 샌다. 길 건너 가로등 아래서 한솔이 손을 흔든다."
+      },
+      {
+       "n": "1층 치킨집 앞에 보온병을 든 남자가 서 있다. 누군가를 기다리는 얼굴이다. 지우는 걸음을 멈추지 않는다."
+      },
+      {
+       "think": "저 사람도 처음엔 누군가의 옆자리였을까."
+      },
+      {
+       "who": "hansol",
+       "expr": "neutral",
+       "t": "가자. 컵라면 사 가자. 오늘은 내가 쏜다."
+      }
+     ],
+     "next": "end_rescuer_s2"
+    },
+    {
+     "id": "end_rescuer_s2",
+     "bg": "campus_booth",
+     "cases": [
+      "v167",
+      "v163",
+      "w017",
+      "c061",
+      "v034"
+     ],
+     "beats": [
+      {
+       "n": "3월 첫 주, 복학 첫날. 정문 건너편에 하얀 천막 부스가 서 있다."
+      },
+      {
+       "n": "입간판에는 '새내기 무료 진로·성격 검사'. 지우의 걸음이 느려진다."
+      },
+      {
+       "n": "롱패딩을 입은 신입생 하나가 태블릿 설문을 하고 있다. 옆구리에 신입생 안내 책자를 아직 끼고 있다."
+      },
+      {
+       "n": "부스 안의 여자가 말한다. \"5분이면 돼요.\" 조금 뒤엔 \"결과가 특이하면 따로 연락드려요.\""
+      },
+      {
+       "signal": "v167",
+       "hint": "여자가 입을 열기 전에, 다음 말이 지우 입속에서 먼저 굴러간다."
+      },
+      {
+       "n": "신입생이 고개를 든다. \"번호 적어야 쿠폰 주시는 거예요?\" 조금 뒤, 더 작은 목소리로 \"…아 네, 적을게요.\""
+      },
+      {
+       "n": "부스 안 여자가 \"잠깐만요\" 하고 전화를 받으러 천막 뒤로 간다. 신입생 혼자 태블릿 앞에 남는다."
+      }
+     ],
+     "choice": {
+      "prompt": "신입생이 번호 칸 앞에서 멈춰 있다. 지우는…",
+      "options": [
+       {
+        "t": "수첩을 찢어 학생상담센터 번호와 '이 설문, 검색해 보세요' 한 줄만 적어 책자 위에 올려 두고 지나간다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "left_note"
+        },
+        "note": "겁을 주기보다, 확인할 방법과 도움받을 곳을 건네자.",
+        "next": "end_rescuer_s3"
+       },
+       {
+        "t": "말은 걸지 못하고 지나간다. 그날 밤, 모아 둔 캡처와 확인하는 법을 학교 커뮤니티에 올린다",
+        "fx": {
+         "ties": 1,
+         "flag": "posted"
+        },
+        "note": "같은 일을 겪은 기록은, 검색하는 누군가에게 닿는다.",
+        "next": "end_rescuer_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "end_rescuer_s3",
+     "bg": "cafe_night",
+     "cases": [
+      "v034",
+      "w019",
+      "w016"
+     ],
+     "beats": [
+      {
+       "n": "그날 밤, 오랜만의 카페 창가 자리. 창밖에 3월 비가 비스듬히 붙는다."
+      },
+      {
+       "if": "flag:left_note",
+       "n": "쪽지에는 두 줄만 적었다. '이 설문, 검색해 보세요.' 그리고 학생상담센터 번호. 이름은 적지 않았다."
+      },
+      {
+       "if": "flag:left_note",
+       "n": "천막 뒤에서 여자가 돌아오는 게 보였다. 지우는 걸음을 늦추지 않았고, 신입생이 쪽지를 봤는지는 보지 못했다."
+      },
+      {
+       "if": "flag:left_note",
+       "think": "번호를 적었을까. 쪽지를 버렸을까."
+      },
+      {
+       "if": "flag:posted",
+       "n": "휴대폰에 모아 둔 캡처를 다시 연다. 명함 사진, 대화방, 쪽지 사진."
+      },
+      {
+       "if": "flag:posted",
+       "n": "학교 커뮤니티에 글을 쓴다. '정문 앞 무료 성격 검사, 결과가 특이하다며 만나자고 하면 문자로 달라고 해 보세요.'"
+      },
+      {
+       "if": "flag:posted",
+       "n": "'소속과 승인 번호도 물어보세요.' 마지막 줄엔 학생상담센터 번호. 실명은 쓰지 않는다."
+      },
+      {
+       "if": "flag:posted",
+       "n": "한 시간 동안 댓글은 두 개다. '저도 작년에 그 설문이요.' 다른 하나는 '광고인가요?'"
+      },
+      {
+       "if": "flag:posted",
+       "think": "낮의 그 신입생이 읽을지는 모르겠다."
+      },
+      {
+       "signal": "v034",
+       "hint": "젖은 창에 카페 불빛이 번진다. 검색창에 '새내기 무료 성격 검사'를 넣어 본다. 맨 위 글의 조회수가 3에서 4로 바뀐다."
+      },
+      {
+       "n": "노트북에는 복학 시간표가 열려 있다. 화요일 저녁 칸이 비어 있다."
+      },
+      {
+       "n": "지우는 그 칸에 '토익'이라고 적어 넣는다. 38쪽에 꽂혀 있던 볼펜으로."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "설문 → '결과는 만나서' → 그림·가치 카드 검사와 '특별히 무료로' → 여럿이 역할을 나눈 교수 상담 → 이름 없는 고전 읽기 → 해가 바뀐 뒤 1년 비밀과 핑계 표 → '상담소엔 따라가지 말라'. 지우는 고립이 굳어지기 전에, 가까운 사람에게 털어놓았거나 직접 찾아본 기록을 들고 금지당했던 바깥 상담을 찾아갔고, 혼자 만나자는 요구를 거절했다. 두 달 뒤 복학한 날, 같은 순서의 대본이 다른 사람에게 쓰이는 걸 알아보고 상담센터 번호와 확인하는 법을 남겼다. 누가 읽었는지는 모른다.",
+    "tactics": [
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "늦은 밤 24시간 카페에서 '대학원 진로 연구 설문'과 커피 쿠폰 추첨을 내걸고, 사는 형태와 휴대폰 번호를 받았다. 옆자리 '응답자'가 '은근 재밌다'고 거들었다.",
+      "signal": "혼자 앉은 사람에게만 다가온 설문, 번호 칸에만 붙은 필수 별표, 진로 설문인데 혼자 사는지를 묻는 칸.",
+      "cases": [
+       "c115",
+       "c035",
+       "v146",
+       "v011"
+      ],
+      "say": "연락처 없이 응답만 할게요. 어느 기관 연구인지 먼저 알려 주세요."
+     },
+     {
+      "code": "특별함부여",
+      "scene": "ch1_s5",
+      "what": "사흘 뒤 전화로 쿠폰 당첨을 알리며 '결과가 특이해서 교수님이 직접 설명하라고 하셨다', '결과는 만나서 알려 드리겠다'고 했다.",
+      "signal": "결과를 문자로 주지 않고, 만나야만 알려 준다. '드문 유형', '교수님이 직접'이 만날 이유가 된다.",
+      "cases": [
+       "c036",
+       "v012",
+       "w029",
+       "c073"
+      ],
+      "say": "결과는 문자나 메일로 보내 주세요. 따로 만나서 듣지는 않을게요."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s1",
+      "what": "결과를 설명해 준다던 자리에서 집·나무·사람 그림과 가치 카드 검사를 새로 시키고, '가족' 카드를 고른 이유로 부모와 휴학 사정을 캐물었다.",
+      "signal": "결과 설명은 짧고 질문은 길다. '너를 알려고 하는 거니까 잘 참여해 달라'는 말.",
+      "cases": [
+       "v050",
+       "v051",
+       "v053",
+       "v038",
+       "c048"
+      ],
+      "say": "결과 설명만 듣고 싶어요. 가족 얘기는 하지 않을게요."
+     },
+     {
+      "code": "애정공세",
+      "scene": "ch2_s2",
+      "what": "붕어빵을 사 주며 자기 휴학 시절을 털어놓고, '원래 비용이 있는데 특별히 무료로 3주만 더' 매주 월요일 7시에 만나자고 했다.",
+      "signal": "만난 지 일주일 된 사람이 누구보다 나를 챙기고, 무료와 특별함을 함께 건넨다.",
+      "cases": [
+       "w030",
+       "v067",
+       "v049",
+       "c023"
+      ],
+      "say": "마음은 고마워요. 정기적으로 만나는 건 운영 기관을 확인한 다음에 정할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch2_s4",
+      "what": "카페 옆자리 '응답자'였던 도현이 상담실에서 교수에게 차를 따르고, 처음 보는 '교수'가 내가 하람에게만 한 이야기를 이미 알고 있었다. 한 사람을 두고 여럿이 역할을 나눠 맡았다.",
+      "signal": "우연히 만났다던 사람이 안쪽 사람처럼 움직이고, 한 사람에게 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v090",
+       "v064",
+       "v013",
+       "v140"
+      ],
+      "say": "처음 뵙는 분이네요. 어느 학교·병원 소속이고 어떤 자격인지 먼저 듣고 싶어요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "무료 상담이 끝나는 날, '원래 100만 원인데 무료'라며 월수금 저녁 '고전 읽기'를 권했다. 앞서 '보이지 않는 힘' 영상을 보내 두었다.",
+      "signal": "상담에서 공부로 이름이 바뀌고, 무엇을 누가 가르치는지는 말하지 않는다. 거절하면 관계가 끝날 것 같은 기분.",
+      "cases": [
+       "v040",
+       "v055",
+       "v099",
+       "w031",
+       "w032",
+       "v068"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 보여 주세요. 안 되면 상담도 여기까지 할게요."
+     },
+     {
+      "code": "공포조장",
+      "scene": "ch3_s4",
+      "what": "'고전'이라던 수업이 장·절 번호가 붙은 구절을 짝지어 푸는 수업이 됐고, '끝까지 가는 사람은 열에 하나'라며 빠지면 뒤처진다고 했다.",
+      "signal": "이름을 바꿔 부르던 공부가 사실 경전 공부였다. 겁을 줘서 서두르게 한다.",
+      "cases": [
+       "v057",
+       "v121",
+       "c017",
+       "v100"
+      ],
+      "say": "성경 공부라면 성경 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "1년 동안 부모님께 말하지 말라고 하며, 상담 때 들은 가족 사정을 '부모님은 이해 못 하실 것'의 근거로 썼다. '말 나오면 우리가 쫓겨난다'고도 했다.",
+      "signal": "좋은 거라면서 숨기라고 한다. 내가 털어놓은 이야기가 입막음에 쓰인다.",
+      "cases": [
+       "c074",
+       "v150",
+       "w022",
+       "v103"
+      ],
+      "say": "비밀로 해야 하는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "요일별 핑계를 적은 표와 '엄마한테: 요즘 힘들어서 아무도 안 만나고 공부만 해'라는 문장을 대신 써 주었다. 비밀을 거절해도 '설명하기 어려우니까'라며 같은 쪽지를 건넸다.",
+      "signal": "가족에게 할 말을 남이 정해 준다.",
+      "cases": [
+       "c015",
+       "w035",
+       "c009"
+      ],
+      "say": "가족에게 할 말은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "걱정하는 가족을 '먼저 막는 사람', '시험'이라 부르고, 엄마의 걱정을 녹음해 오게 했다. 누가 상담소에 데려가려 하면 따라가지 말고 바로 알리라고 했다.",
+      "signal": "가족의 걱정과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "c018",
+       "v124",
+       "v022",
+       "v123"
+      ],
+      "say": "가족이 왜 걱정하는지는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "공포조장",
+      "scene": "ch4_s5",
+      "what": "'배운 걸 함부로 말하면 그 사람한테 안 좋은 일이 생긴다', '흔들릴수록 가까운 사람 말을 조심하라'는 메시지를 보냈다.",
+      "signal": "나를 걱정하는 사람을 조심하라고 한다.",
+      "cases": [
+       "v092",
+       "c083",
+       "w039"
+      ],
+      "say": "제 가족과 친구 얘기는 제가 판단할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "end_rescuer_s1",
+      "what": "그만두려는 기색이 보이자 '딱 30분만', '장소는 우리가 정할게요, 혼자 오는 게 좋아요'라며 만나자고 했다.",
+      "signal": "만날 장소를 자기들이 정하고 혼자 오라고 한다.",
+      "cases": [
+       "v036",
+       "w027"
+      ],
+      "say": "만나지 않을게요. 할 말은 문자로 다 했어요."
+     }
+    ],
+    "real_cases": [
+     "포교자들은 대상이 할 질문과 대답을 미리 예상해 역할극으로 연습한 뒤 다가갔다. 그래서 다른 사람 입에서도 같은 순서의 말이 나온다. (v014, v167)",
+     "교내 언덕길에서 '수업 과제'라며 연락처를 받아 간 사람이 2주 뒤 '강의가 취소됐다, 대신 아는 심리상담사를 무료로 소개하겠다'고 문자를 보냈다. (w029)",
+     "상담을 그만두려 하자 장소는 자기들이 정하겠다며 혼자 오라고 했고, 다른 장소나 동행인을 묻자 만남 자체가 성사되지 않았다. (v036)"
+    ],
+    "help": "주변 사람이 비슷한 일을 겪는 것 같다면, 겁을 주거나 단체를 비난하기보다 '확인해 볼 방법'(소속·승인 번호 묻기, 결과는 문자로 받기, 검색해 보기)을 알려 주자. 학교 학생상담센터, 지역 정신건강복지센터, 공공 상담 전화를 함께 안내할 수 있다. 돈을 요구받거나 위협을 느끼면 경찰(112)에 상담할 수 있다. 상대를 혼자 만나 따지러 가지 말자."
+   }
+  },
+  {
+   "id": "end_deep",
+   "kind": "깊은 곳",
+   "title": "수료식 케이크",
+   "scenes": [
+    {
+     "id": "end_deep_s1",
+     "bg": "center_classroom",
+     "cases": [
+      "v021",
+      "w035",
+      "c029"
+     ],
+     "beats": [
+      {
+       "n": "4월 마지막 주 토요일, 수료식. 강의실에 종이 가랜드가 걸려 있다. 블라인드는 오늘도 내려져 있다."
+      },
+      {
+       "n": "서 교수가 이름을 하나씩 부른다. 지우 차례에 박수가 길다. 도현이 휘파람을 분다."
+      },
+      {
+       "cg": "cg_cake",
+       "t": "불이 꺼지고, 하람이 촛불 켠 케이크를 들고 들어온다. 지우 앞에서 멈춘다."
+      },
+      {
+       "who": "haram",
+       "expr": "teary",
+       "t": "지우 씨, 카페에서 처음 본 날 기억나요? 그날 말 걸길 진짜 잘했어요."
+      },
+      {
+       "n": "지우가 운다. 하람도 운다. 둘은 어느새 서로를 안고 있다."
+      },
+      {
+       "signal": "v021",
+       "hint": "촛불 너머로 하람의 얼굴이 흔들린다. 그날 밤 계단에서 일어서던 얼굴이다."
+      },
+      {
+       "who": "seo",
+       "expr": "smile",
+       "t": "다음 과정은 강사 준비반이에요. 교재는 각자 준비하고요. 다들 할 수 있죠?"
+      },
+      {
+       "signal": "w035",
+       "hint": "교재 값을 묻는 사람은 아무도 없다. 다들 박수를 친다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "지우야 다음주 어버이날엔 올거지"
+       }
+      },
+      {
+       "n": "지우는 답장 창을 열었다가 닫는다."
+      },
+      {
+       "think": "오늘은 축하받는 날이니까."
+      }
+     ],
+     "next": "end_deep_s2"
+    },
+    {
+     "id": "end_deep_s2",
+     "bg": "campus_booth",
+     "cases": [
+      "c044",
+      "v167",
+      "c061"
+     ],
+     "beats": [
+      {
+       "cg": "cg_booth",
+       "t": "5월 둘째 주, 학교 축제 첫날. 정문 건너편 하얀 천막 부스에서 지우가 태블릿을 들고 웃고 있다."
+      },
+      {
+       "n": "지우는 이제 신입 둘을 맡는다. 하람은 수료식 뒤 다른 지역으로 옮겼다. 마지막 메시지는 '지우 씨라면 잘할 거예요'."
+      },
+      {
+       "if": "flag:did_script",
+       "n": "예린은 지금 수요일 반에 있다. 복도에서 마주치면 지우에게 꾸벅 인사한다."
+      },
+      {
+       "think": "엄마가 물으면 청년 상담 단체 인턴이라고 하면 된다. 거짓말은 아니니까."
+      },
+      {
+       "n": "신입생 하나가 부스 앞에서 머뭇거린다. 후드티 차림에 눈이 지쳐 있다."
+      },
+      {
+       "who": "me",
+       "t": "저… 5분이면 돼요. 잠깐 괜찮으세요?"
+      },
+      {
+       "think": "입이 먼저 움직인다. 연습한 순서대로."
+      },
+      {
+       "n": "신입생이 태블릿을 받아 든다. 번호 칸에 빨간 별표가 그대로 있다."
+      },
+      {
+       "signal": "c044",
+       "hint": "지난가을엔 반대편에서 보던 별표다."
+      }
+     ],
+     "next": "end_deep_s3"
+    },
+    {
+     "id": "end_deep_s3",
+     "bg": "shared_flat",
+     "cases": [
+      "v045",
+      "v063",
+      "w027"
+     ],
+     "beats": [
+      {
+       "n": "같은 날 밤 11시, 투룸 거실. 한솔은 지난달 다른 집으로 이사했다. 짐 빠진 자리가 휑하다."
+      },
+      {
+       "item": "item_postit",
+       "t": "냉장고 문엔 노란 포스트잇이 아직 붙어 있다. 귀퉁이가 말려 올라갔다."
+      },
+      {
+       "n": "대화 목록 맨 위는 조 단톡방이다. 엄마와의 방은 한참 아래에 있다."
+      },
+      {
+       "if": "flag:texted_mom",
+       "n": "엄마와의 방에서 지우가 마지막으로 보낸 말은 아직 '나중에 전화할게'다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "지우야 대답 안해도 돼 반찬 해놨어 언제든 와"
+       }
+      },
+      {
+       "phone": {
+        "from": "hansol",
+        "t": "이사 갔어도 번호는 그대로임. 언제든 연락해. 진짜로"
+       }
+      },
+      {
+       "phone": {
+        "from": "조 단톡방",
+        "t": "내일 새벽 읽기 6시 반! 이번 달 목표 잊지 마요 ㅎㅎ"
+       }
+      },
+      {
+       "think": "6시 반. 자야 한다."
+      },
+      {
+       "n": "지우는 불을 끄기 전에 냉장고 앞에서 잠깐 멈춘다. 포스트잇 번호는 아직 읽을 수 있을 만큼 진하다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "10월 말 카페의 설문은 '결과는 만나서'로, 무료 해석은 '특별히 무료로' 연장된 상담으로, 상담은 이름 없는 '고전 읽기'로, 고전 읽기는 장·절 번호가 붙은 경전 공부로 바뀌었다. 해가 바뀌자 1년 비밀과 핑계 표가 가족과의 거리를 벌렸고, 심화 과정의 주 6일 모임이 하루를 채웠다. 반년 만의 수료식 케이크 뒤에 지우는 같은 부스에서 같은 대본으로 다른 사람에게 말을 걸고 있다. 돌아오는 길은 닫히지 않았다. 냉장고의 번호도, 엄마의 메시지도 그대로다.",
+    "tactics": [
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "늦은 밤 24시간 카페에서 '대학원 진로 연구 설문'과 커피 쿠폰 추첨을 내걸고, 사는 형태와 휴대폰 번호를 받았다. 옆자리 '응답자'가 '은근 재밌다'고 거들었다.",
+      "signal": "혼자 앉은 사람에게만 다가온 설문, 번호 칸에만 붙은 필수 별표, 진로 설문인데 혼자 사는지를 묻는 칸.",
+      "cases": [
+       "c115",
+       "c035",
+       "v146",
+       "v011"
+      ],
+      "say": "연락처 없이 응답만 할게요. 어느 기관 연구인지 먼저 알려 주세요."
+     },
+     {
+      "code": "특별함부여",
+      "scene": "ch1_s5",
+      "what": "사흘 뒤 전화로 쿠폰 당첨을 알리며 '결과가 특이해서 교수님이 직접 설명하라고 하셨다', '결과는 만나서 알려 드리겠다'고 했다.",
+      "signal": "결과를 문자로 주지 않고, 만나야만 알려 준다. '드문 유형', '교수님이 직접'이 만날 이유가 된다.",
+      "cases": [
+       "c036",
+       "v012",
+       "w029",
+       "c073"
+      ],
+      "say": "결과는 문자나 메일로 보내 주세요. 따로 만나서 듣지는 않을게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch2_s4",
+      "what": "카페 옆자리 '응답자'였던 도현이 상담실에서 교수에게 차를 따르고, 처음 보는 '교수'가 내가 하람에게만 한 이야기를 이미 알고 있었다. 한 사람을 두고 여럿이 역할을 나눠 맡았다.",
+      "signal": "우연히 만났다던 사람이 안쪽 사람처럼 움직이고, 한 사람에게 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v090",
+       "v064",
+       "v013",
+       "v140"
+      ],
+      "say": "처음 뵙는 분이네요. 어느 학교·병원 소속이고 어떤 자격인지 먼저 듣고 싶어요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "무료 상담이 끝나는 날, '원래 100만 원인데 무료'라며 월수금 저녁 '고전 읽기'를 권했다. 앞서 '보이지 않는 힘' 영상을 보내 두었다.",
+      "signal": "상담에서 공부로 이름이 바뀌고, 무엇을 누가 가르치는지는 말하지 않는다. 거절하면 관계가 끝날 것 같은 기분.",
+      "cases": [
+       "v040",
+       "v055",
+       "v099",
+       "w031",
+       "w032",
+       "v068"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 보여 주세요. 안 되면 상담도 여기까지 할게요."
+     },
+     {
+      "code": "공포조장",
+      "scene": "ch3_s4",
+      "what": "'고전'이라던 수업이 장·절 번호가 붙은 구절을 짝지어 푸는 수업이 됐고, '끝까지 가는 사람은 열에 하나'라며 빠지면 뒤처진다고 했다.",
+      "signal": "이름을 바꿔 부르던 공부가 사실 경전 공부였다. 겁을 줘서 서두르게 한다.",
+      "cases": [
+       "v057",
+       "v121",
+       "c017",
+       "v100"
+      ],
+      "say": "성경 공부라면 성경 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "1년 동안 부모님께 말하지 말라고 하며, 상담 때 들은 가족 사정을 '부모님은 이해 못 하실 것'의 근거로 썼다. '말 나오면 우리가 쫓겨난다'고도 했다.",
+      "signal": "좋은 거라면서 숨기라고 한다. 내가 털어놓은 이야기가 입막음에 쓰인다.",
+      "cases": [
+       "c074",
+       "v150",
+       "w022",
+       "v103"
+      ],
+      "say": "비밀로 해야 하는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "요일별 핑계를 적은 표와 '엄마한테: 요즘 힘들어서 아무도 안 만나고 공부만 해'라는 문장을 대신 써 주었다. 비밀을 거절해도 '설명하기 어려우니까'라며 같은 쪽지를 건넸다.",
+      "signal": "가족에게 할 말을 남이 정해 준다.",
+      "cases": [
+       "c015",
+       "w035",
+       "c009"
+      ],
+      "say": "가족에게 할 말은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "걱정하는 가족을 '먼저 막는 사람', '시험'이라 부르고, 엄마의 걱정을 녹음해 오게 했다. 누가 상담소에 데려가려 하면 따라가지 말고 바로 알리라고 했다.",
+      "signal": "가족의 걱정과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "c018",
+       "v124",
+       "v022",
+       "v123"
+      ],
+      "say": "가족이 왜 걱정하는지는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch5_s1",
+      "what": "심화 과정이 되자 새벽·저녁·밤 모임이 주 6일이 되고, 설 연휴 가족 모임 대신 수업을 골랐는지를 표에 체크했다.",
+      "signal": "잠과 식사, 명절까지 모임이 차지한다.",
+      "cases": [
+       "c016",
+       "v120",
+       "v044",
+       "v045"
+      ],
+      "say": "가족 일정이 먼저예요. 그 주는 쉴게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s2",
+      "what": "개강 주 새내기를 겨냥한 부스에서 '이번 달 조 목표 두 명'을 주고, 조별 숫자를 단톡방에 올려 비교했다. 첫마디부터 다음 약속까지 역할극으로 연습시켰다.",
+      "signal": "받은 수법을 이제 내가 대본대로 되풀이하고 있다.",
+      "cases": [
+       "c044",
+       "c080",
+       "v167",
+       "v163"
+      ],
+      "say": "저는 사람을 데려오는 일은 하지 않을게요."
+     },
+     {
+      "code": "금전요구",
+      "scene": "ch5_s3",
+      "what": "반년 가까이 무료라던 공부 끝에 수료 교재 세트와 정해진 금액의 감사 헌금을 말했고, 그제야 모임의 진짜 이름을 밝히며 반응을 살폈다.",
+      "signal": "무료가 끝나는 지점에서 돈과 정체가 함께 나온다.",
+      "cases": [
+       "c105",
+       "c088",
+       "v042",
+       "w035",
+       "w027"
+      ],
+      "say": "처음에 무료라고 하셨잖아요. 돈은 내지 않을게요."
+     },
+     {
+      "code": "죄책감",
+      "scene": "ch5_s4",
+      "what": "질문하면 '서운했다', '선생님들이 쓴 시간'을 꺼내며 여러 사람이 번갈아 연락했고, 빠지면 선생님들이 다 전화할 거라고 미리 말해 두었다.",
+      "signal": "물어본 내가, 쉬려는 내가 미안해지게 만든다.",
+      "cases": [
+       "w027",
+       "v103"
+      ],
+      "say": "질문한 건 미안할 일이 아니에요. 대답을 듣고 싶어요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s5",
+      "what": "들어온 지 반년 된 지우에게 다음 기수 신입을 맡겼다.",
+      "signal": "빠른 역할 부여가 '인정받는 기쁨'이 되어 발을 묶는다.",
+      "cases": [
+       "c029",
+       "c107"
+      ],
+      "say": "제가 아직 다 모르는 일을 남에게 권하지는 않을게요."
+     }
+    ],
+    "real_cases": [
+     "교육이 끝난 날 축하식에서 자신을 이끈 친구가 케이크를 들고 들어와 서로 울었다. 그 친구도, 축하하던 사람들도 처음부터 같은 단체였다. (v013, v021)",
+     "무료 심리상담이 무료 성경 공부로, 다시 '원래 100만 원인데 너를 위해 무료'라는 두 달짜리 강의로 이어졌다. 수업 내용은 밖에 말하기 꺼리는 분위기였다. (w032)",
+     "합숙에 들어간 사람은 강사 자격을 얻으려고 표를 사야 했고 감사 헌금도 요구받았다. 어머니가 상담소에 도움을 청한 뒤에야 빠져나올 수 있었다. (w035)"
+    ],
+    "help": "이미 깊이 들어가 있더라도 돌아오는 길은 있다. 가족·친구 한 사람에게 연락하는 것부터 시작해도 된다. 학교 학생상담센터, 지역 정신건강복지센터, 공공 상담 전화에서 비밀을 지키며 상담받을 수 있다. 가족이라면 혼내거나 따지기보다 연락이 끊기지 않게 기다려 주는 것이 먼저다. 돈을 요구받거나 위협을 느끼면 경찰(112)에 상담할 수 있다."
+   }
+  }
+ ]
+}

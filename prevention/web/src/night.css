@@ -1,0 +1,242 @@
+/* 다정한 덫 — 기본 화면 '현대 밤' (12/14)
+   교단 만들기(에델 마을) 화면 언어를 현대 도시의 밤으로 옮김:
+   전면 도트 그림 + 어두운 그늘, 빛나는 금색 도트 제목, 짙은 보라 패널에 놋쇠색 가는 테두리,
+   포도주색 주 단추, 이중 액자 카드, Galmuri 글꼴, 그림의 느린 움직임.
+   강조색은 금색 하나(이름·제목), 내 말·속마음만 연보라. 화자별 색 띠·여러 색 박스는 쓰지 않는다. */
+
+body[data-theme="night"] {
+  --n-bg: #0c0a12; --n-panel: #1d1a24; --n-panel2: #2a2432; --n-deep: #120e18;
+  --n-brass: #b89a6a; --n-brass2: #6a5a44; --n-gold: #f4d890; --n-glow: #d9a441;
+  --n-paper: #efe4c8; --n-paper2: #e8dcc0; --n-muted: #a89a80; --n-dim: #8a7e70;
+  --n-lilac: #c8a8e0; --n-wine: #5a2e4a; --n-wine2: #6e3a5a; --n-good: #a8c890; --n-bad: #e09a88;
+  background: var(--n-bg);
+  font-family: "Galmuri11", monospace;
+}
+
+/* ── 도트 그림 층: 그림이 없을 때의 임시 판도 밤 색으로 ── */
+body[data-theme="night"] #pix {
+  background: var(--n-bg);
+  /* 그림은 움직이지 않음: 늘이거나 미끄러뜨리면 도트가 흐려짐 (pix.ts 정수 배율 유지) */
+  .px.dim { filter: brightness(.55) saturate(.8); }
+  .px-item { box-shadow: 0 0 0 3px var(--n-brass2), 0 10px 30px #000c; }
+  .ph { color: var(--n-dim); font-family: "Galmuri11", monospace; }
+  .ph b { color: var(--n-muted); font-size: 14px; }
+  .ph-bg { background:
+      radial-gradient(ellipse at 72% 18%, #f4d89022 0 6%, transparent 7%),
+      radial-gradient(ellipse at 50% 120%, #5a2e4a66, transparent 60%),
+      linear-gradient(#141226, #221c33 55%, #17131d); justify-content: center; }
+  .ph-cg { background: linear-gradient(#1f1a2a, #2c2232 60%, #1a1520); justify-content: center; }
+  .ph-item { background: #221e2a; border: 0; color: var(--n-paper2); }
+  .ph-por { background: linear-gradient(#3a3348, #231f2b); border: 0; border-radius: 45% 45% 0 0 / 30% 30% 0 0; color: var(--n-paper2); }
+  .ph-por b { color: var(--n-paper); }
+}
+
+#stage[data-theme="night"] {
+  --ink: #efe4c8; --ink2: #e8dcc0; --ink3: #a89a80; --muted: #8a7e70; --paper: #b89a6a; --night: #1d1a24; --deep: #0c0a12;
+  --panel: #1d1a24; --line: #b89a6a; --mint: #a8c890; --gold: #f4d890; --rose: #e09a88; --sky: #c8a8e0; --focus: #f4d890;
+  color: var(--n-paper);
+
+  /* 위쪽 그늘 (교단 만들기 HUD 띠) */
+  &::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 80px; z-index: 6; pointer-events: none;
+    background: linear-gradient(#0c0a12aa, #0c0a1200); }
+
+  /* ── 대화창 ── */
+  #box { left: 24px; right: 24px; bottom: 16px; min-height: 120px; padding: 16px 24px 20px;
+    background: #1d1a24ee; border: 2px solid var(--n-brass); border-radius: 6px; box-shadow: 0 6px 24px #000a; }
+  #box.in { animation: n-up .4s ease-out; }
+  #name { position: static; background: none; color: var(--n-gold); padding: 0; margin: 0 0 6px; font-size: 17px; letter-spacing: .06em; }
+  #text { color: var(--n-paper); font-size: 18px; line-height: 1.65; }
+  #box.narr #text { color: var(--n-paper2); }
+  #box.think #text { color: #d8b8e8; font-style: italic; }
+  #box.me #name { background: none; color: var(--n-lilac); }
+  #more { color: var(--n-gold); right: 18px; bottom: 10px; }
+
+  /* ── 선택지: 그림 위에 어둡게 깔고 놋쇠 테두리 단추를 세로로 (교단 만들기 시작 단추와 같은 꼴) ── */
+  #choices { background: radial-gradient(ellipse at 50% 60%, #0c0a1299, #0c0a12dd); gap: 10px; animation: fade .3s; }
+  #choices .q { color: var(--n-paper); font-size: 18px; text-shadow: 0 2px 0 #000; margin-bottom: 14px; animation: n-in .5s ease-out both; }
+  .opt { width: 640px; background: #1d1a24d8; color: var(--n-paper); border: 1px solid var(--n-brass); border-radius: 5px; padding: 13px 18px;
+    align-items: baseline; gap: 14px; transition: transform .15s, background .15s, border-color .15s;
+    animation: n-in .5s ease-out both; animation-delay: calc(var(--i, 0) * 90ms + 120ms); }
+  .opt:hover, .opt:focus-visible { background: #2a2432ee; border-color: var(--n-gold); transform: translateY(-2px); }
+  .opt .num { background: none; color: var(--n-gold); min-width: 0; height: auto; font-size: 15px; }
+  .opt.ghost { border-style: dashed; color: var(--n-muted); }
+  #choices.input textarea { background: var(--n-deep); color: var(--n-paper); border: 1px solid var(--n-brass2); border-radius: 4px; }
+  .bub { background: var(--n-panel); border: 1px solid var(--n-brass2); border-radius: 4px; }
+  .bub.me { background: #241c2c; border-color: #8a6aa0; }
+
+  /* ── 메뉴: 작은 놋쇠 테 단추 ── */
+  #menu { top: 10px; right: 12px; gap: 6px; }
+  #menu button { width: 36px; height: 36px; min-height: 0; padding: 0; display: grid; place-items: center;
+    background: #1d1a24d8; color: #e8d8a8; border: 1px solid var(--n-brass2); border-radius: 4px; transition: border-color .15s, color .15s, background .15s; }
+  #menu button svg { width: 18px; height: 18px; }
+  #menu button:hover { background: var(--n-panel2); color: #fff; border-color: var(--n-gold); }
+  #menu button.on { background: var(--n-wine); color: #fff; border-color: var(--n-gold); }
+
+  /* ── 공용 단추 ── */
+  .ep-btns button, .md button, .title-btns button, .db button {
+    background: #1d1a24d8; color: var(--n-paper); border: 1px solid var(--n-brass); border-radius: 5px; padding: 8px 16px; font-size: 14px;
+    transition: transform .15s, background .15s, border-color .15s; }
+  .ep-btns button:hover, .md button:hover, .title-btns button:hover, .db button:hover { background: #2a2432ee; color: var(--n-paper); border-color: var(--n-gold); transform: translateY(-2px); }
+  button.primary { background: linear-gradient(var(--n-wine2), var(--n-wine)) !important; color: #f4e4c0 !important; }
+  button.primary:hover { background: linear-gradient(#7e4a6a, #6a3a5a) !important; }
+
+  /* ── 장 시작 카드: 그림 위에 그늘 + 이중 액자, 금빛 제목 ── */
+  #card { background: radial-gradient(ellipse at 50% 45%, #0c0a1288, #0c0a12ee 75%); gap: 12px; animation: fade .6s; }
+  #card::before, #card::after { content: ""; position: absolute; pointer-events: none; border: 1px solid #b89a6a99; }
+  #card::before { inset: 26px; }
+  #card::after { inset: 32px; border-color: #b89a6a44; }
+  .c-no { font-size: 13px; letter-spacing: .5em; color: var(--n-lilac); animation: n-in .8s ease-out both; }
+  .c-title { font-size: 40px; color: var(--n-gold); letter-spacing: .12em;
+    text-shadow: 0 3px 0 #2a1e14, 0 0 24px #d9a44188, 0 0 60px #5a2e4a; animation: n-in 1.1s ease-out both; }
+  .c-date { color: var(--n-paper2); font-size: 15px; text-shadow: 0 2px 0 #000; animation: n-in 1.4s ease-out both; }
+
+  /* ── 휴대폰: 어두운 방의 화면 빛 ── */
+  #phone { background: #0f0d14; border: 0; border-radius: 30px; padding: 14px 12px 18px;
+    box-shadow: 0 0 0 6px #2a2630, 0 0 0 7px var(--n-brass2), 0 0 60px #c8a8e01f, 0 20px 50px #000c; animation: n-up .45s ease-out; }
+  .ph-top { color: var(--n-muted); }
+  .ph-msg { background: var(--n-panel2); border-radius: 12px 12px 12px 3px; animation: n-up .35s ease-out; }
+  .ph-from { color: var(--n-gold); }
+  .ph-t { color: var(--n-paper); }
+
+  /* ── 신호 …? : 금빛 낌새 ── */
+  #sig { color: var(--n-gold); background: none; font-size: 32px; text-shadow: 0 0 12px var(--n-glow), 0 2px 0 #1d1a24; }
+
+  /* ── 처음 화면: 제목 그림 위 그늘, 금빛 제목, 놋쇠 단추 목록 ── */
+  #screen { background: none; }
+  #screen.title { justify-content: center; padding: 30px 40px 40px;
+    background: radial-gradient(ellipse at 50% 30%, #0c0a1200 0%, #0c0a1255 45%, #0c0a12dd 100%), linear-gradient(#0c0a1288, #0c0a1200 35%, #0c0a12cc); }
+  .kicker { display: block; font-size: 13px; letter-spacing: .5em; color: var(--n-lilac); animation: n-in .8s ease-out both; }
+  #screen.title h1 { margin: 8px 0 4px; font-size: 64px; font-weight: 400; color: var(--n-gold); letter-spacing: .12em;
+    text-shadow: 0 3px 0 #2a1e14, 0 0 24px #d9a44188, 0 0 60px #5a2e4a; animation: n-in 1.1s ease-out both; }
+  .sub { font-size: 16px; color: var(--n-paper2); text-shadow: 0 2px 0 #000; margin: 0 0 30px; animation: n-in 1.4s ease-out both; }
+  .eps { grid-template-columns: 1fr; width: 520px; gap: 10px; animation: n-in 1.7s ease-out both; }
+  .ep { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 14px; row-gap: 2px; min-height: 0;
+    background: #1d1a24d8; border: 1px solid var(--n-brass); border-radius: 5px; padding: 11px 14px 11px 18px; }
+  .ep-label { grid-column: 1; font-size: 11px; color: var(--n-muted); letter-spacing: .1em; }
+  .ep-title { grid-column: 1; font-size: 17px; color: var(--n-paper); }
+  .ep-tag { display: none; }
+  .ep-end { grid-column: 1; font-size: 11px; color: var(--n-dim); }
+  .ep-btns { grid-column: 2; grid-row: 1 / span 3; flex-wrap: nowrap; }
+  .ep.off { opacity: 1; background: #1d1a2488; border-color: var(--n-brass2); }
+  .ep.off .ep-title { color: var(--n-dim); font-size: 15px; }
+  .title-btns { margin-top: 18px; animation: n-in 1.9s ease-out both; }
+
+  /* ── 해설: 해설 그림 위에 이중 액자 카드 (교단 카드와 같은 꼴) ── */
+  #screen.debrief { padding: 40px 0; background: linear-gradient(#0c0a12cc, #0c0a12ee); }
+  .db { background: #1d1a24f2; border: 2px solid var(--n-brass); border-radius: 4px; padding: 30px 40px 34px;
+    box-shadow: 0 0 0 6px #1d1a24f2, 0 0 0 7px #b89a6a77, 0 8px 30px #000; animation: n-in .6s ease-out both; }
+  .db-kind { color: var(--n-lilac); font-size: 13px; letter-spacing: .3em; text-align: center; }
+  .db h2 { color: var(--n-gold); font-weight: 400; font-size: 30px; letter-spacing: .08em; text-align: center; text-shadow: 0 0 18px #d9a44155; }
+  .db h3 { color: var(--n-gold); font-weight: 400; border-bottom: 1px solid #b89a6a55; }
+  .db-sum, .help { color: var(--n-paper2); }
+  .help.small { color: var(--n-muted); }
+  .db-score { justify-content: center; }
+  .sc { border: 1px solid; border-radius: 4px; background: var(--n-deep); }
+  .sc.got { color: var(--n-good); }
+  .sc.miss { color: var(--n-bad); }
+  .tac { background: var(--n-deep); border: 0; border-left: 2px solid var(--n-brass2); border-radius: 0; }
+  .tac.got { border-left-color: var(--n-good); }
+  .tac.miss { border-left-color: var(--n-bad); }
+  .code { background: var(--n-panel2); color: var(--n-gold); border-radius: 3px; }
+  .mark.got { color: var(--n-good); }
+  .mark.miss { color: var(--n-bad); }
+  .tac-sig { color: #e8d8a8; }
+  .say li { color: var(--n-paper); }
+  .lp { color: var(--n-dim); }
+  .ln { color: var(--n-lilac); }
+  .offpath { background: var(--n-deep); color: var(--n-muted); }
+  .offpath summary { color: var(--n-paper2); }
+  .helpbox { background: var(--n-deep); border: 1px solid var(--n-brass2); border-radius: 4px; }
+  .ep-btns.end { justify-content: center; }
+
+  /* ── 창: 교단 카드 꼴 ── */
+  #modal { background: #0c0a12cc; animation: fade .2s; }
+  .md { background: var(--n-panel); border: 2px solid var(--n-brass); border-radius: 6px; padding: 22px 26px; box-shadow: 0 8px 30px #000; }
+  .md h2 { color: var(--n-gold); font-weight: 400; text-align: center; letter-spacing: .1em; }
+  .md.log { height: 92%; }
+  .opts { border: 1px solid var(--n-brass2); }
+  .opts legend { color: var(--n-gold); }
+  .opts label { border: 1px solid var(--n-brass2); border-radius: 3px; }
+  .opts label:has(input:checked) { border-color: var(--n-gold); background: var(--n-panel2); }
+  .opts input { accent-color: var(--n-gold); }
+
+  /* 탭: 교단 만들기 단계 막대 꼴 */
+  .tabs { display: flex; gap: 3px; }
+  .tabs .tab { flex: 1; background: var(--n-panel2); color: #7a6e60; border: 0; border-radius: 3px; padding: 6px 0; font-size: 14px; }
+  .tabs .tab:hover { transform: none; color: var(--n-paper); background: var(--n-panel2); }
+  .tabs .tab[aria-selected="true"] { background: var(--n-wine); color: #fff; }
+  .tabpanel { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; background: var(--n-deep); border: 1px solid #3a3040; border-radius: 4px; padding: 4px 14px; }
+
+  /* 지난 대사: 말풍선 없이 기록처럼 (이름 금색, 내 말 연보라, 서술 흐리게) */
+  .bl { gap: 10px; padding: 10px 0; }
+  .bl-it, .bl-it.me, .bl-it.pick, .bl-it.narr { align-self: stretch; max-width: none; align-items: stretch; text-align: left; gap: 2px; }
+  .bl-who { color: var(--n-gold); font-size: 13px; font-weight: 400; padding: 0; }
+  .bl-t, .bl-it.me .bl-t, .bl-it.pick .bl-t, .bl-it.narr .bl-t, .bl-it.think .bl-t, .bl-it.phone .bl-t {
+    background: none; box-shadow: none; border-radius: 0; padding: 0; color: var(--n-paper); font-size: 15px; line-height: 1.6; font-style: normal; }
+  .bl-it.me .bl-who, .bl-it.pick .bl-who { color: var(--n-lilac); }
+  .bl-it.pick .bl-t::before { content: "→ "; color: var(--n-lilac); }
+  .bl-it.narr .bl-t { color: var(--n-muted); }
+  .bl-it.think .bl-t { color: #d8b8e8; font-style: italic; }
+  .bl-it.phone .bl-t { color: var(--n-paper2); border-left: 2px solid var(--n-brass2); padding-left: 10px; }
+}
+
+/* ════ 세로 판 (휴대폰) ════ */
+#stage.portrait[data-theme="night"] {
+  &::before { height: 110px; }
+  #box { left: 14px; right: 14px; bottom: 14px; min-height: 210px; padding: 22px 24px 28px; }
+  #name { font-size: 20px; margin-bottom: 8px; }
+  #text { font-size: 23px; }
+  #more { font-size: 15px; right: 20px; bottom: 12px; }
+  #menu { left: auto; right: 14px; top: 14px; gap: 10px; }
+  #menu button { width: 50px; height: 50px; }
+  #menu button svg { width: 24px; height: 24px; }
+  #phone { top: 92px; height: 600px; }
+  #choices { padding: 24px 18px 30px; justify-content: flex-end; }
+  #choices .q { font-size: 22px; line-height: 1.55; }
+  .opt { width: 100%; font-size: 20px; padding: 18px 20px; }
+  .opt .num { font-size: 19px; }
+  #sig { font-size: 42px; }
+  #card::before { inset: 20px; } #card::after { inset: 27px; }
+  .c-no { font-size: 17px; }
+  .c-title { font-size: 46px; letter-spacing: .08em; padding: 0 40px; line-height: 1.35; }
+  .c-date { font-size: 19px; }
+  #screen.title { padding: 40px 22px 40px; }
+  .kicker { font-size: 16px; letter-spacing: .35em; }
+  #screen.title h1 { font-size: 66px; letter-spacing: .08em; }
+  .sub { font-size: 19px; line-height: 1.6; }
+  .eps { width: 100%; gap: 12px; }
+  .ep { padding: 16px 16px 16px 20px; column-gap: 12px; }
+  .ep-label { font-size: 15px; }
+  .ep-title { font-size: 20px; }
+  .ep-end { font-size: 15px; }
+  .ep-btns { flex-direction: column; gap: 8px; }
+  .ep.off .ep-title { font-size: 18px; }
+  .ep-btns button, .title-btns button, .md button, .db button { font-size: 18px; min-height: 50px; padding: 10px 16px; }
+  #screen.debrief { padding: 24px 14px; }
+  .db { padding: 26px 22px 30px; }
+  .md.log { height: 94%; }
+  .tabs .tab { font-size: 18px; padding: 12px 0; }
+  .bl-who { font-size: 16px; }
+  .bl-t, .bl-it.me .bl-t, .bl-it.pick .bl-t, .bl-it.narr .bl-t, .bl-it.think .bl-t, .bl-it.phone .bl-t { font-size: 19px; }
+}
+
+/* 다른 화면 스타일에서는 처음 화면 윗줄을 숨김 */
+.kicker { display: none; }
+#stage[data-theme="night"] .kicker { display: block; }
+
+@keyframes n-in { from { opacity: 0; transform: translateY(.4em); } }
+@keyframes n-up { from { opacity: 0; transform: translateY(14px); } }
+#stage[data-theme="night"] .kick-alt { display: none; }
+
+/* 준비 중인 편: 박스 없이 흐린 한 줄 (같은 박스가 늘어서지 않게) */
+#stage[data-theme="night"] .ep.off { display: flex; flex-direction: row; align-items: baseline; gap: 12px; background: none; border: 0; padding: 2px 18px; }
+#stage[data-theme="night"] .ep.off .ep-label { font-size: 12px; color: var(--n-dim); }
+#stage[data-theme="night"] .ep.off .ep-title { font-size: 12px; color: #6a6058; }
+#stage[data-theme="night"] .eps { gap: 6px; }
+#stage[data-theme="night"] .ep:not(.off) { margin-bottom: 8px; }
+#stage.portrait[data-theme="night"] .ep.off .ep-label, #stage.portrait[data-theme="night"] .ep.off .ep-title { font-size: 16px; }
+#stage[data-theme="night"] #screen, #stage[data-theme="night"] .tabpanel { scrollbar-width: thin; scrollbar-color: #6a5a44 transparent; }
+#stage[data-theme="night"] #screen.title { overflow: hidden; }
+/* 준비 중 편: 그림이 밝은 곳에 걸려도 읽히게 (휴대폰 세로에서 그림 아래쪽 밝은 창과 겹침) */
+#stage[data-theme="night"] .ep.off .ep-label, #stage[data-theme="night"] .ep.off .ep-title { text-shadow: 0 1px 0 #0c0a12, 0 0 6px #0c0a12, 0 0 12px #0c0a12cc; }
+#stage[data-theme="night"] .ep.off .ep-title { color: #8a7e70; }

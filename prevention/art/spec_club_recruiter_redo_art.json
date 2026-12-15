@@ -1,0 +1,104 @@
+{
+ "version": 2,
+ "note": "다정한 덫 club_recruiter redo pixel (prevention/art/STYLE.md v1)",
+ "out_dir": "prevention_club_recruiter_redo",
+ "style": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, the floor or ground continues naturally across the lower part of the frame, no overlays, no user interface, no panels, no blank boards, no empty signs",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, generous plain negative space of wall, sky or table surface around the object, no panels, no blank boards, no frames, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  97
+ ],
+ "candidates": [
+  {
+   "id": "item_flyer",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a folded A5 recruitment flyer lying on a dark table, a cheerful group photo block of young volunteers at the top, three short gray bars below, one plain square pattern block at the bottom, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters"
+  },
+  {
+   "id": "item_signup",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a clipboard with a printed form sheet on a dark table, a column of empty rectangular fields with small gray label bars, two small tick boxes near the bottom, a ballpoint pen clipped on top, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters"
+  },
+  {
+   "id": "item_cert",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed certificate in a clear plastic file folder on a dark table, a simple table grid with gray bars, one round red seal stamp at the bottom right, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters"
+  },
+  {
+   "id": "item_schedule",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed timetable sheet on a dark table, a dense grid of small colored blocks from top to bottom with no empty cells, one small outlined box at the bottom, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters"
+  },
+  {
+   "id": "item_goal_sheet",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed pledge sheet on a low table, a few long blank lines, one empty pair of parentheses, a signature line, a pen lying across it, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters"
+  }
+ ]
+}

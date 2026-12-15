@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "note": "다정한 덫 club_recruiter expr pixel (prevention/art/STYLE.md v1)",
+ "out_dir": "prevention_club_recruiter",
+ "style": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, the floor or ground continues naturally across the lower part of the frame, no overlays, no user interface, no panels, no blank boards, no empty signs",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, generous plain negative space of wall, sky or table surface around the object, no panels, no blank boards, no frames, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41
+ ],
+ "candidates": [
+  {
+   "id": "doyun_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a calm neutral expression"
+  },
+  {
+   "id": "doyun_laugh",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a bright open laugh"
+  },
+  {
+   "id": "doyun_earnest",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a earnest serious expression, leaning in slightly"
+  },
+  {
+   "id": "doyun_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "doyun_cold",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a cold flat expression, the smile gone, eyes unreadable"
+  },
+  {
+   "id": "doyun_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "doyun_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "doyun_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a sad downcast eyes"
+  },
+  {
+   "id": "doyun_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "doyun_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "doyun_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a awkward uneasy smile"
+  },
+  {
+   "id": "doyun_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a happy relaxed smile"
+  },
+  {
+   "id": "doyun_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_club_recruiter_bgfix/doyun_smile/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, now with a hurt disappointed look"
+  }
+ ]
+}

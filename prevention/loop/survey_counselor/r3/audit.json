@@ -1,0 +1,666 @@
+{
+ "round": 3,
+ "script": "prevention/story/survey_counselor.json",
+ "auditor_note": "3회차(마지막) 검수. 대본 작성자와 별개 실행, 1·2회차와 같은 평가표. beat 번호는 장면 beats 배열의 1부터 센 순번(if 박자 포함). 근거는 cases_v1.json(333건) tactic·detail·line 대조. 길 평문 18개(paths.py --n 15, 고정 3 + 무작위 15) 생성 후 path_00·03·04·05·06·13 전체, path_07·14·16 결말부를 처음부터 끝까지 읽음. 작가 기록(r3/changes.md)은 판정 뒤에만 참고. 선택 어긋남은 2회차와 같은 기준(앞 선택·아는 사실과 부딪히는 문장, 플레이어가 건 조건이 안 채워졌는데 서술이 결정하는 경우)으로 세고, 플레이어가 미루거나 망설인 결정을 서술이 대신 정한 경우는 soft_override로 따로 적고 집계에서 뺌. 그림 묘사 어긋남은 asset_issues로 따로 적고 집계에서 뺌.",
+ "scenes": [
+  {
+   "id": "ch1_s1",
+   "grounded": "예",
+   "grounded_why": "c115(심야 카페·대학원생 사칭·심리검사) 거의 그대로, v011(옆자리에 미리 앉힌 응답자)이 도현의 거들기를 받침",
+   "realism": 4,
+   "realism_why": "혼자 앉은 사람만 고르는 동선·커피 쿠폰·바람잡이까지 실제 접근 순서와 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s2",
+   "grounded": "예",
+   "grounded_why": "c035(기프티콘 추첨+번호)·v146(동거 여부·번호 파악)이 마지막 화면에 그대로",
+   "realism": 4,
+   "realism_why": "번호 칸만 필수인 태블릿 설문, 손끝을 지켜보는 관찰이 사실적",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s3",
+   "grounded": "예",
+   "grounded_why": "c116(학회 로고 도용)·v089(홈페이지 없는 소속 설정)·c040(의심을 먼저 받아 주며 안심)이 갈래별 대사에 정확히 들어감",
+   "realism": 4,
+   "realism_why": "2회차 지적(묻지 않은 소속 설명·조건 없이 번호 적기)이 갈래별 대사로 풀림. asked_irb는 이름을 듣고 명함을 본 뒤 적어 조건이 채워짐",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s4",
+   "grounded": "예",
+   "grounded_why": "v020(서로 팔로우한 계정·칭찬 댓글)과 검색 결과가 일치, v101(인스타 링크만)",
+   "realism": 4,
+   "realism_why": "새벽 귀가한 룸메이트와 엇갈리는 장면이 자연스러움",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s5",
+   "grounded": "예",
+   "grounded_why": "c036(며칠 뒤 전화)·v012(교수가 결과를 보고 만남 제안)·w029와 맞음",
+   "realism": 4,
+   "realism_why": "'푹 자요 문자가 왔던 번호'로 고쳐 2회차 어긋남 해소",
+   "awkward": [
+    {
+     "beat": 2,
+     "text": "뒤에서 복사기 돌아가는 소리가 난다.",
+     "why": "정류장에 서 있는데 '뒤에서'라고 해 주변 소리인지 통화 너머 소리인지 모호함(연구실에서 건 전화라는 연출 의도가 전달되지 않음)",
+     "fix": "'수화기 너머로 복사기 돌아가는 소리가 들린다.'"
+    }
+   ],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s5b",
+   "grounded": "예",
+   "grounded_why": "w027(반응이 나쁘면 집 근처·학교·일터로 찾아감)·w022(연락이 끊기자 학교로 찾아옴)·c036으로 교체돼 설문 경로에서도 받쳐짐",
+   "realism": 4,
+   "realism_why": "결과지를 주되 해설만 비운 연출이 c036·v012 흐름과 맞음. 2회차의 봉투 연출보다 덜 꾸밈",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s6",
+   "grounded": "예",
+   "grounded_why": "c073(성실한 사람만 받는 프로그램)·v012·v134. ask_here·postpone_b 길의 직원 편 쪽지는 w027(자주 가는 곳으로 찾아옴)의 변형",
+   "realism": 4,
+   "realism_why": "갈래마다 연락 수단이 맞게 정리됨(문자·쪽지·카톡)",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch1_s7",
+   "grounded": "예",
+   "grounded_why": "w016('왜요? 뭐가 이상하세요?' 반복) 원문 그대로, v089",
+   "realism": 4,
+   "realism_why": "묻기만 하고 확인은 미루면 끌려간다는 구조가 실제 사례와 맞음",
+   "awkward": [
+    {
+     "beat": 1,
+     "text": "보낸 메시지 옆의 '1'이 금방 사라진다.",
+     "why": "no_number→ask_here 길은 카톡을 준 적이 없고 명함 번호로 문자를 보낸 것인데 카톡 읽음 표시('1')로 묘사됨",
+     "fix": "갈래 공통 문장으로 '보낸 메시지에 답장이 금방 온다.' 또는 no_number 길만 '문자'로 if 분리"
+    }
+   ],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch2_s1",
+   "grounded": "예",
+   "grounded_why": "v050(에니어그램·집나무사람 그림 관찰)·v051(가치 카드 세 장과 이유 캐묻기)·v053('너를 알려고 하는 거니까 잘 참여해')·v038 원문 수준",
+   "realism": 5,
+   "realism_why": "결과 설명은 짧고 질문은 길다는 실제 진행이 그대로. 갈래별 첫 박자(승인 번호 미룸·쪽지·위치 공유)도 정리됨",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [],
+   "soft_override": [
+    "ask_here·postpone_b 길: '카톡은 다음에요'라고 미뤘던 플레이어 대신 서술이 QR을 찍게 함(b10·b11). '다음에'가 열어 둔 말이라 어긋남으로 세지는 않음. 선택지 하나(찍는다/번호 대신 쪽지로만 하자)를 두면 더 깔끔"
+   ]
+  },
+  {
+   "id": "ch2_s2",
+   "grounded": "예",
+   "grounded_why": "w030('특별히 무료로 3주만 더', 매주 월요일 7시) 원문, v067(음식으로 친한 언니처럼)·c023",
+   "realism": 4,
+   "realism_why": "붕어빵·자기 휴학 이야기가 친밀해지는 속도를 잘 보여 줌",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch2_s3",
+   "grounded": "예",
+   "grounded_why": "w009(해석 담당 외 다른 사람을 소개해 따로 연락)·v013(한 사람을 위해 여럿이 연기)로 교체돼 맞음",
+   "realism": 4,
+   "realism_why": "한솔의 바넘 효과 농담과 '이따'가 오지 않는 흐름이 자연스러움",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch2_s4",
+   "grounded": "예",
+   "grounded_why": "v140(스터디룸, 상급병원 소속 전문가, 포교자 둘 동석)·v064(상담 내용 공유)·v090(우연 연출)·v141(불안이 만병의 근원)·c048(해석 담당이 눈물 나게)",
+   "realism": 5,
+   "realism_why": "사례 여러 개가 한 장면에 무리 없이 겹침. 상담자 수가 대상자보다 많은 구조(v037)도 화면에 보임",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch2_s5",
+   "grounded": "예",
+   "grounded_why": "v002(직함만 크고 자격·소속 없음)·v088·c073",
+   "realism": 4,
+   "realism_why": "엄마와의 3분 통화 뒤 하람 문자가 오는 대비가 자연스러움",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch2_s6",
+   "grounded": "예",
+   "grounded_why": "w027(쉬겠다고 하자 여럿이 번갈아 연락)·v088·v089",
+   "realism": 4,
+   "realism_why": "suspicion 7 이상에서 대화방 고정을 푸는 장면으로 빠른 탈출이 이어짐",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [],
+   "soft_override": [
+    "skip_week && suspicion<=6: 플레이어는 '이번 주는 쉬고 싶다'를 골랐는데 b14에서 서술이 '내일 갈게요'를 다시 보내게 함. w031(관계를 잃을까 봐 수락)을 보여 주려는 의도는 알겠으나 플레이어 결정을 서술이 뒤집음. 다시 보낼지 선택지로 두는 편이 맞음"
+   ]
+  },
+  {
+   "id": "ch3_s1",
+   "grounded": "예",
+   "grounded_why": "v068('보이지 않는 힘' 영상)·v055(월수금 7시 반~9시 고전 수업)·v099·w031·w032('원래 약 100만 원인데 무료', 2개월 과정) 원문",
+   "realism": 4,
+   "realism_why": "상담→고전 읽기 전환이 사례 순서 그대로. 다만 b2가 앞 장면과 부딪힘",
+   "awkward": [
+    {
+     "beat": 2,
+     "text": "지난 두 번은 비슷했다. 그림을 하나 더 그리고, 가치 카드를 다시 고르고, 끝나면 하람이 역까지 바래다줬다.",
+     "why": "'지난 두 번' 중 첫 월요일은 ch2_s4(서 교수 앞에서 크게 운 날)라 '비슷했다·그림을 하나 더'와 사실이 맞지 않음",
+     "fix": "'첫 월요일 뒤로 두 번은 조용했다. 그림을 하나 더 그리고…' 또는 '두 번째 월요일은…'로 한 회차만 요약"
+    }
+   ],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch3_s2",
+   "grounded": "예",
+   "grounded_why": "c120(자료 회수·녹음 금지)·v122(수강생끼리 번호 교환 금지)·c049(한패를 심어 둔 모임)·v155·v056(무기력·줏대 → 주체성) 원문",
+   "realism": 4,
+   "realism_why": "간판 없는 4층·깜빡이는 형광등·서로 '○○ 쌤'이 실제 묘사와 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [],
+   "soft_override": [
+    "decline_class: '상담만 계속하면 안 돼요?'라고 거절했는데 b4~b6에서 하람의 조건 제시 뒤 서술이 '한 번만이다'로 출석을 정해 버림. w031 재현 의도이나 갈지 말지 선택이 없음"
+   ]
+  },
+  {
+   "id": "ch3_s3",
+   "grounded": "예",
+   "grounded_why": "v070(기관을 말하지만 자료엔 정보 없음)·c043(친밀해진 뒤에야)·v146(사는 곳 파악)",
+   "realism": 4,
+   "realism_why": "'덧셈 모르고 미적분' 비유가 실제 '단계' 설명 말투와 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch3_s4",
+   "grounded": "예",
+   "grounded_why": "v121(씨는 말씀, 나무는 사람)·v057(구절 짝짓기)·v100(고전 문학으로 바꿔 부름)·c017(구원 인원 제한을 '열에 하나'로 순화)",
+   "realism": 5,
+   "realism_why": "성경임을 알아채는 순간이 장·절 번호라는 구체물로 옴",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [
+    "demand_name: 플레이어는 '단체 이름이랑 교재 원본을 못 보면 다음 주엔 안 갈게요'라고 조건을 걸었는데, 받은 것은 이름 없는 표지 사진 한 장뿐. 조건이 채워지지 않았는데 b3에서 서술이 '확인하러 한 번만 더 간다'로 출석을 정함(2회차 asked_irb와 같은 유형)"
+   ]
+  },
+  {
+   "id": "ch3_s5",
+   "grounded": "예",
+   "grounded_why": "v063(친구 약속보다 모임) 박자 추가로 받쳐짐, c014('이상한 곳들과는 다르다')",
+   "realism": 4,
+   "realism_why": "한솔의 무심한 듯한 걱정, 송년회 문자가 자연스러움",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch3_s6",
+   "grounded": "예",
+   "grounded_why": "v058(강의 뒤 선생님과 복습·적용)·v062(토요일 고궁 해설)·v041·c069",
+   "realism": 4,
+   "realism_why": "'휴학하고 아홉 달' 날짜 계산 맞음. 달력이 꽉 찬 장면이 구체적",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch4_s1",
+   "grounded": "예",
+   "grounded_why": "c074(1년 비밀) 원문, v150(가족 관계를 입막음에 씀), v103('건물 빌려 써서 말하면 쫓겨나') 원문, w022(부모는 이해 못 해)",
+   "realism": 5,
+   "realism_why": "털어놓은 가족 이야기가 입막음 근거로 돌아오는 연결이 날카롭고 사실적",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch4_s2",
+   "grounded": "예",
+   "grounded_why": "c015(요일별 거짓말 계획표)·w035('엄마한테는 힘들어서 아무도 만나기 싫다고 말해') 원문",
+   "realism": 4,
+   "realism_why": "refused_plan 셋째 선택이 생겨 2회차 어긋남 해소",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch4_s3",
+   "grounded": "예",
+   "grounded_why": "c009(도서관 간다고 거짓말)·v063·w018(부모를 속인 것이 가장 괴로움)",
+   "realism": 4,
+   "realism_why": "신발 한 짝을 든 채 기다리는 한솔이 좋음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [
+    "kept_secret && refused_plan: ch4_s2에서 핑계 쪽지를 '이런 건 필요 없어요' 하고 돌려줬는데 b1에서 그 쪽지의 핑계('도서관 스터디')를 그대로 쓰고 나왔고, b4 한솔도 '도서관 간다며'로 받음. 돌려준 핑계를 쓴 이유가 없음(path_02·path_04에서 확인)"
+   ]
+  },
+  {
+   "id": "ch4_s4",
+   "grounded": "예",
+   "grounded_why": "c018(어머니 걱정 녹음), v124(진리는 핍박을 받는다), v022(상담소 가자 하면 알리라), v123 원문",
+   "realism": 4,
+   "realism_why": "'시험'·'핍박' 프레임이 실제 교육 내용과 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch4_s5",
+   "grounded": "예",
+   "grounded_why": "v092(말실수하면 가까운 사람에게 해가 간다) 순화형, c083, w039",
+   "realism": 4,
+   "realism_why": "엄마·한솔·하람 메시지가 한 화면에 겹치는 구성이 효과적",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch4_s6",
+   "grounded": "예",
+   "grounded_why": "w033(이상해도 관계 때문에 계속 나감)·w023(교리보다 관계)",
+   "realism": 4,
+   "realism_why": "포스트잇과 '잘 자요'의 대비. 그러나 속마음 한 줄이 높은 의심 갈래와 충돌",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [
+    "b6 '가끔 이상하다는 생각이 들어도, 하람 씨 얼굴이 먼저 떠오른다'에 조건이 없어, suspicion 10·비밀 거절·한솔에게 사실대로 말함·상담센터 예약까지 한 길(path_05)에서도 그대로 나옴. 바로 뒤 결말이 구하는 사람인데 마음은 하람 쪽이라고 말하는 꼴"
+   ]
+  },
+  {
+   "id": "ch5_s1",
+   "grounded": "예",
+   "grounded_why": "c016(센터 공부와 전도로 잠도 못 자게)·v044(세상일과 겹칠 때 수강을 택하는지 점검표)·v045·v120(6개월 센터)",
+   "realism": 4,
+   "realism_why": "2월 심화 과정·설 연휴로 시간 압축(2회차 최대 감점)이 풀림. 단 주 6일·새벽 읽기는 v120(주 서너 번)보다 강함",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [
+    "ch4에서 비밀을 거절(refused_secret)하고 핑계 쪽지도 돌려준(refused_plan) 길, 성경이냐고 따진(called_bible) 길, 한솔에게 사실대로 말하고 '월요일에 같이 가자'는 답을 받은(truth_hansol, ties<8) 길이 모두 아무 반영 없이 이 장면으로 들어옴. 비밀을 거절한 사람에게 b11 '수료하고 나면 다 설명할 수 있어. 1년 뒤에.'와 b8 핑계 이름 '봉사'가 나오고, 한솔의 월요일 제안은 어떻게 됐는지 한 줄도 없음(path_03·path_06·path_13)"
+   ]
+  },
+  {
+   "id": "ch5_s2",
+   "grounded": "예",
+   "grounded_why": "c044(기한 정한 인원 목표)·c080(실적 경쟁)·v167(역할극 연습)·c061(학교 앞 상담 부스)·v163(새내기 표적)",
+   "realism": 4,
+   "realism_why": "부스 안쪽에 선 주인공, 같은 설문의 빨간 별표가 강함. 다만 1년 휴학이 끝나는 3월인데 복학·연장 언급이 없고, 휴학생이 자기 학교 정문 부스에 서는 부담도 다루지 않음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch5_s3",
+   "grounded": "예",
+   "grounded_why": "c088(승급 때마다 교재 세트)·v042(센터 단계를 마친 뒤 정체 공개·반응 점검)·v047. '감사 헌금'은 w035·w027(감사·건축·경비 헌금)에 있으나 이 장면 cases에는 빠져 있음. '30만 원'은 사례 원문 금액 아님",
+   "realism": 4,
+   "realism_why": "반년 만의 정체 공개는 v042 시점과 맞음. 금액은 사례의 금전 요구(교재 세트, 입문비 300만 원 c087, 천만 원대 c105)보다 낮은 쪽이라 과장은 아니고 그럴듯함",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch5_s4",
+   "grounded": "예",
+   "grounded_why": "w027(빠지면 전화가 쏟아짐)으로 교체돼 죄책감 근거가 맞음, v124",
+   "realism": 4,
+   "realism_why": "questioned 길에서 실제로 세 사람의 문자 4통이 와 2회차 불공정 신호 해소",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "ch5_s5",
+   "grounded": "예",
+   "grounded_why": "c029(열심인 신도에게 신입 리더 역할)·c107·v018",
+   "realism": 4,
+   "realism_why": "'반년 된 사람'으로 기간이 맞음. 첫 수업의 깜빡이는 형광등을 받아 상징이 자연스러워짐",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_early_s1",
+   "grounded": "예",
+   "grounded_why": "c116(로고 도용)·v034(검색으로 같은 후기 발견)·w016(검색 후 차단). 학회 공지 문구는 창작이나 로고 도용 사례에서 자연스럽게 나옴",
+   "realism": 4,
+   "realism_why": "'특이한 건 내가 아니었다'가 편 주제를 잘 닫음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_early_s1b",
+   "grounded": "예",
+   "grounded_why": "v034·w016·c116·v089",
+   "realism": 4,
+   "realism_why": "세 번 고쳐 쓰는 메시지, '왜요? 교수님이 얼마나 아끼시는데요'가 실제 반응과 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_early_s2",
+   "grounded": "예",
+   "grounded_why": "v011(옆자리 응답자)·v013·c068(재접촉)으로 교체돼 맞음",
+   "realism": 4,
+   "realism_why": "도현의 재등장이 '우연'이 아님을 플레이어가 직접 확인하게 함",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_early_s2b",
+   "grounded": "예",
+   "grounded_why": "c068·w041(연락을 끊자 거듭 연락)·v060(선생님이 줄줄이 붙음)",
+   "realism": 4,
+   "realism_why": "'매칭 담당' 모르는 번호가 실제 담당 교체와 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_early_s3",
+   "grounded": "예",
+   "grounded_why": "w019·w017(새내기 설문)·v034·w016",
+   "realism": 4,
+   "realism_why": "치킨·갈비 문자로 일상 복귀가 담백함",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": [
+    "searched_logo 길(ch1_s7에서 바로 빠짐): 한솔은 ch1_s4에서 '심리 설문 같은 거 했어'만 들었고 바넘 농담(ch2_s3)도 지나지 않았는데 b3 '와, 그거 진짜였어? 결과 특이하다던 그거?'라고 함. 한솔이 '특이' 얘기를 들은 적도, 의심한 적도 없음(path_00)"
+   ]
+  },
+  {
+   "id": "end_late_s1",
+   "grounded": "예",
+   "grounded_why": "c015·w035·w018로 받쳐짐",
+   "realism": 4,
+   "realism_why": "갈래별(지갑 쪽지·사진·옮겨 적기) 보여 주기가 정리됨. 신호 칸도 수법 신호로 바뀜",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_late_s1a",
+   "grounded": "예",
+   "grounded_why": "v057(구절 짝짓기)·v068(영상 보여 줬더니 친구들이 같은 단체라고 의심)·w024",
+   "realism": 4,
+   "realism_why": "기억나는 구절 한 줄을 검색하는 방식이 현실적",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_late_call",
+   "grounded": "예",
+   "grounded_why": "w035(어머니가 상담소에 도움을 청해 빠져나옴)·v022(상담소에 가자고 하면 가출하라)·c108",
+   "realism": 4,
+   "realism_why": "'혼내지 말고, 따지지 말고, 기다려 주라'가 실제 가족 대처 조언과 맞음",
+   "awkward": [
+    {
+     "beat": 11,
+     "text": "월요일에 한솔이랑 학교 상담센터 같이 가. 그리고 이번 주말엔 집에 와.",
+     "why": "다음 장면 순서는 월요일 상담센터(end_late_s2, 하람 문자 '주말 내내 연락이 안 되네요') → 토요일 고향 집(end_late_s3c). '이번 주말'이 월요일 전인지 뒤인지, 그 주말에 어디 있었는지 엉킴",
+     "fix": "'상담센터 다녀오고 나서 그 주말엔 집에 와.'처럼 순서를 못박거나 end_late_s2의 '주말 내내' 문자를 '이틀째 연락이 안 되네요'로"
+    }
+   ],
+   "unfair_signal": [],
+   "choice_mismatch": [
+    "paid && called_mom: ch5_s4 b8에서 30만 원 봉투는 아직 가방 안에 있고(건넨 건 ch5_s5 '어제'인데 이 길은 ch5_s5를 거치지 않음), b8 '엄마, 나 30만 원 냈어'·end_late_s3c b7 '30만 원 얘기는 이제 그만해'가 사실과 어긋남(path_06·path_13). '내려고 30만 원 찾아 놨어'로 바꾸거나 paid 선택 직후 건네는 박자 필요"
+   ]
+  },
+  {
+   "id": "end_late_s2",
+   "grounded": "예",
+   "grounded_why": "v123(상담소는 절대 못 가게)·c020(탈퇴 상담 받으면 죽는다고 교육)·w018·c011",
+   "realism": 4,
+   "realism_why": "상담 선생님의 세 가지 부탁이 실제 탈퇴 상담 조언과 맞음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_late_s3",
+   "grounded": "예",
+   "grounded_why": "c018·w035(어머니의 대처)·w041(선물 핑계 재연락)",
+   "realism": 4,
+   "realism_why": "고백 반복·봉투 문제를 글에서는 고침. 그림(배경)에는 봉투가 남음(asset_issues 1)",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_late_s3c",
+   "grounded": "예",
+   "grounded_why": "w035·w041·c108",
+   "realism": 4,
+   "realism_why": "고백을 반복하지 않고 '전화 안 끊어 줘서 고마워'로 받는 처리가 좋음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_rescuer_s1",
+   "grounded": "예",
+   "grounded_why": "v036('장소는 저희가 정할게요, 혼자 오시는 게 좋아요') 원문, w027, c020",
+   "realism": 4,
+   "realism_why": "차단과 그 건물 앞을 지나는 장면, 보온병 남자가 깔끔하게 닫음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_rescuer_s2",
+   "grounded": "예",
+   "grounded_why": "c061(학교 앞 상담 부스)·w017·w019(새내기 설문)·v163·v167(같은 대본)",
+   "realism": 4,
+   "realism_why": "'말은 조금 달라도 순서가 똑같다'는 알아봄이 근거 있게 연출됨",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_rescuer_s3",
+   "grounded": "부분",
+   "grounded_why": "신입생이 다시 설문을 겪는다는 상황과 커뮤니티 후기는 v034·w019로 받쳐지나, 탈출한 사람이 처음 보는 신입생에게 쪽지를 남기거나 말을 거는 '구하는 행동' 자체의 사례는 cases_v1에 없음",
+   "realism": 3,
+   "realism_why": "left_note 갈래는 쪽지를 받은 신입생이 그날 밤 커뮤니티에 글을 올리고 번호를 안 적었다는 결과까지 하루 안에 깔끔하게 맞아떨어져 교훈극처럼 보임",
+   "awkward": [
+    {
+     "beat": 15,
+     "text": "시간표 빈칸은, 이번엔 내가 고른 것으로 채운다.",
+     "why": "마지막 속마음이 교훈 문장으로 닫혀 2회차에서 지적한 설명조 속마음과 같은 유형",
+     "fix": "행동으로 닫기(예: 시간표 화요일 저녁 칸에 '토익'을 적어 넣는다)"
+    }
+   ],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_deep_s1",
+   "grounded": "예",
+   "grounded_why": "v021(축하식, 이끈 친구가 케이크) 원문, w035(강사 자격에 표를 사야), c029",
+   "realism": 4,
+   "realism_why": "어버이날 문자를 닫는 행동이 사실적",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_deep_s2",
+   "grounded": "예",
+   "grounded_why": "c044·v167·c061",
+   "realism": 4,
+   "realism_why": "같은 첫마디 '5분이면 돼요'로 수미상관. 배경 그림 계절이 안 맞음(asset_issues 4)",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  },
+  {
+   "id": "end_deep_s3",
+   "grounded": "예",
+   "grounded_why": "v045(사회와 단절했는지 점검)·v063·w027",
+   "realism": 4,
+   "realism_why": "열린 결말. 포스트잇이 아직 진하다는 마무리가 과하지 않음",
+   "awkward": [],
+   "unfair_signal": [],
+   "choice_mismatch": []
+  }
+ ],
+ "debrief_mismatch": [
+  "end_late summary는 길에 따라 걸러지지 않는데, ch3_s6에서 빠져나온 길(end_late_s1a, 12월)에도 '1년 비밀, 엄마에게 할 문장까지 적힌 핑계 표, 가까운 사람이 먼저 막는다, 상담소엔 따라가지 말라'와 '막혀 있던 바깥 상담의 도움'이 나옴. 이 길에서는 ch4를 하나도 보지 않음(path_07·11·12). 작가 기록의 '길과 상관없이 맞는 문장'은 이 결말에서는 지켜지지 않음",
+  "end_late 해설 '죄책감'(ch5_s4) what이 questioned 갈래('서운했다'·세 사람 연락)와 paid 갈래('빠지면 다 전화')를 합쳐 적어, 어느 길에서든 보지 않은 절반이 함께 나옴. tactic을 갈래별 둘로 나누거나 공통 문장으로",
+  "해설 화면은 scene 방문 여부로 걸러지므로(main.ts 357행) 2회차의 '안 본 장면이 해설에 나옴'은 tactics에서는 해소됨"
+ ],
+ "case_tag_issues": [
+  "ch5_s3: c105(돈 안 받는다더니 따로 상담하자며 천만 원대 요구)는 '수료 감사 헌금'과 결이 다름. 감사 헌금의 직접 근거인 w035(감사·건축 헌금)·w027(경비 헌금)을 장면 cases에 넣어야 함(현재 w035는 end_deep 해설에만)",
+  "end_rescuer_s3: 구하는 행동의 직접 사례 없음. v034·w019·c036은 상황 근거",
+  "ch5_s1: v120은 '주 서너 번'인데 장면은 주 6일·새벽 읽기. c016(잠도 거의 못 자게)로 받쳐지므로 신호는 c016이 맞고 지금도 그렇게 돼 있음. 문제 아님(확인만)"
+ ],
+ "asset_issues": [
+  "bg.hometown_kitchen 'a white money envelope near a rice bowl': 봉투는 end_late_s3c(called_mom, 4월, 세뱃돈)에만 나오는데 같은 배경을 쓰는 end_late_s3에도 그려짐. end_late_s1a 길은 12월이라 설(2월) 전이어서 세뱃돈 봉투가 존재할 수 없고, 이 게임에서 흰 돈봉투는 '헌금 봉투'로 읽힐 수 있음. 배경에서 빼고 item(세뱃돈 봉투)으로 end_late_s3c에서만 띄우기",
+  "bg.shared_flat 'white fridge door with a yellow sticky note': 노란 포스트잇은 한솔이 ch4_s6(1월)·end_late_s1a(12월, 화면에서 직접 붙임)에 처음 붙이는 물건인데 배경에 박혀 있어 ch1_s4(10월)부터 계속 보임. 결말 제목 '냉장고에 붙은 번호'의 받침이 미리 새어 나감. 배경에서 빼고 포스트잇 붙은 변형 배경 또는 item으로",
+  "item.item_result 'typed paragraphs': 장면(ch1_s5b b8)은 '해설 칸은 비어 있다, 해석은 상담 시 제공 한 줄뿐'. 그림 묘사를 'empty interpretation box with a single printed line'으로",
+  "bg.campus_booth 'cold afternoon, bare ginkgo trees, young people in long padded coats': ch5_s2·end_rescuer_s2(3월)에는 맞지만 end_deep_s2(5월 축제)는 첫 박자 cg_booth 뒤로 겨울 배경이 그대로 깔림. 봄 변형 배경 필요",
+  "cast.newbie look 'just finished the college entrance exam… school tracksuit': 등장은 모두 3월 대학 신입생(ch5_s2·end_rescuer_s2·s3). 'university freshman in March, padded coat over a hoodie, freshman orientation booklet'로",
+  "가벼움: bg.cafe_night 'autumn rain'이 1월(ch4_s2)·3월(end_rescuer_s3)에도 쓰임, bg.station_cafe 'late October'인데 장면은 11월 첫째 주, item 6개로 SCHEMA 권장(2~5) 1개 초과"
+ ],
+ "number_check": {
+  "30만 원(수료 감사 헌금, ch5_s3·ch5_s4·end_late_call·end_late_s3c·해설)": "사례 원문 금액 없음. 사례 속 금전 요구는 승급 교재 세트(c088), 감사·건축 헌금(w035), 경비 헌금·CD 구매(w027), 입문비 300만 원(c087), 천만 원대(c105). 30만 원은 이 범위의 아래쪽이라 과장은 아니고 '반년 무료 뒤 첫 돈 요구'로 그럴듯함. 다만 상담 위장 경로의 '수료 헌금'은 w035(합숙·강사 단계)를 옮겨 온 것이고, 해설 what에 '다들 30만 원쯤'이 사실처럼 두 번 반복됨 → 해설은 금액 대신 '정해진 금액을 말했다'로 쓰거나, 장면 cases에 w035·w027을 넣어 근거를 분명히",
+  "원래 두 달에 100만 원(ch3_s1)": "w032 원문(2개월 강의, 원래 약 100만 원인데 무료)과 일치",
+  "3주·매주 월요일 저녁 7시(ch2_s2)": "w030 원문 일치",
+  "월수금 저녁 7시 반~9시(ch3_s1)": "v055 원문 일치",
+  "1년 비밀(ch4_s1)": "c074 원문 일치",
+  "반년 뒤 정체 공개(ch5_s3)": "v120(6개월 센터)·v042(센터 단계 뒤 공개)와 맞음",
+  "주 6일·새벽 6시 반·잠 네 시간(ch5_s1)": "v120(주 서너 번)보다 강하나 c016(잠도 거의 못 자게)로 허용 범위",
+  "끝까지 가는 사람은 열에 하나(ch3_s4)": "c017(구원 인원 제한)을 종교 색을 빼고 순화한 창작. 무리 없음",
+  "조 목표 두 명·1조 3명(ch5_s2)": "c044·c080에 수치는 없으나 창작 범위로 무리 없음",
+  "시간 흐름": "10월 넷째 주 → 11월 첫째 주 → 11월 둘째~넷째 주 월요일 → 12월 셋째 주 → 1월 둘째 주 → 2월 → 3월 첫째 주 → 4월 첫째 주 → 4월 마지막 주 → 5월 둘째 주. 요일·'사흘 뒤'·'세 번째 수업' 계산 모두 맞음. 남은 시간 문제: ch3_s1 b2 '지난 두 번', end_late_call→s2→s3c 주말 순서, 3월 휴학 종료(아래 remaining)"
+ },
+ "rescuer_ending_basis": "진입 조건(booked_center && suspicion>=4 && ties>=6)과 end_rescuer_s1은 근거가 강함: 금지된 바깥 상담을 찾아감(v123·c020·w035), 혼자 오라는 마지막 만남 요구(v036 원문). end_rescuer_s2의 부스·새내기·같은 대본도 c061·w017·w019·v163·v167로 받쳐짐. 그러나 결말의 핵심인 '탈출한 사람이 처음 보는 신입생을 구한다'는 행동(쪽지·말 걸기)은 직접 사례가 없고, v034·w016은 '검색해 보니 같은 후기가 있었다'까지만. 그럴듯하고 해롭지 않은 창작이나 근거 '부분'. 또 늦은 탈출과 갈리는 기준이 ties 한 칸(6)뿐이라 플레이 중에 '왜 이 길은 구하는 사람이 되는지'가 보이지 않음",
+ "title_review": {
+  "title": "결과는 만나서 알려 드릴게요",
+  "ok": true,
+  "note": "'1편' 표기 삭제됨. c036·v012의 핵심 수법이 제목에 드러나고 빠른 탈출 결말 '결과는 문자로 주세요'와 짝. 문구는 사례 원문이 아닌 요약어지만 대사(ch1_s5 b7, ch1_s5b b10)로 본문에 실제 나옴"
+ },
+ "chapter_titles": [
+  {
+   "id": "ch1",
+   "title": "5분이면 돼요",
+   "ok": true,
+   "note": "포교자 첫마디. 수미상관(end_deep_s2)으로 받침"
+  },
+  {
+   "id": "ch2",
+   "title": "특별히 무료로",
+   "ok": true,
+   "note": "w030 원문"
+  },
+  {
+   "id": "ch3",
+   "title": "월수금 저녁 7시 반",
+   "ok": true,
+   "note": "v055 원문"
+  },
+  {
+   "id": "ch4",
+   "title": "엄마한테는 이렇게 말해요",
+   "ok": true,
+   "note": "w035 원문 변형"
+  },
+  {
+   "id": "ch5",
+   "title": "이번 달 목표는 두 명",
+   "ok": true,
+   "note": "c044·c080. date '2월부터 4월까지'로 기간 표시도 맞음"
+  }
+ ],
+ "ending_titles": [
+  {
+   "id": "end_early",
+   "title": "결과는 문자로 주세요",
+   "ok": true,
+   "note": "실제 거절 행동, 편 제목과 짝"
+  },
+  {
+   "id": "end_late",
+   "title": "냉장고에 붙은 번호",
+   "ok": true,
+   "note": "작중 물건. 단 배경 그림에 포스트잇이 처음부터 있어 받침이 약해짐(asset_issues 2)"
+  },
+  {
+   "id": "end_rescuer",
+   "title": "연락처 칸은 비워 두세요",
+   "ok": true,
+   "note": "쪽지 문구로 본문에 실제 나옴(left_note). spoke_up 갈래에서는 '번호 적지 마요'로 비슷하게 나옴"
+  },
+  {
+   "id": "end_deep",
+   "title": "수료식 케이크",
+   "ok": true,
+   "note": "v021 원문 물건"
+  }
+ ],
+ "coverage": {
+  "basis": "1·2회차와 같은 16개 persona_codes",
+  "in_script": 16,
+  "missing": [],
+  "note": "해설 코드로는 사회적증거까지 17개. 소속감은 해설 코드로는 없고 장면(조 단톡방·수료식)에만 있음"
+ },
+ "paths_read": {
+  "generated": "prevention/loop/survey_counselor/paths_r3/ (18길: 빠른 5·늦은 6·구하는 2·깊은 5)",
+  "read_full": [
+   "path_00_first_end_early",
+   "path_03_rand0_end_deep",
+   "path_04_rand1_end_late",
+   "path_05_rand2_end_rescuer",
+   "path_06_rand3_end_late",
+   "path_13_rand10_end_late"
+  ],
+  "read_endings": [
+   "path_07_rand4_end_late",
+   "path_14_rand11_end_early",
+   "path_16_rand13_end_deep",
+   "path_09_rand6_end_deep",
+   "path_10_rand7_end_early"
+  ],
+  "note": "paths_r3 폴더는 .gitignore의 'prevention/loop/*/paths/' 규칙에 걸리지 않아 현재 untracked 상태(git 제외 아님)"
+ },
+ "structural": [
+  "ch4_s6 분기 문턱: suspicion 9·성경이냐고 따짐·비밀 거절·핑계 쪽지 거절·한솔에게 털어놓음까지 한 길(path_13)도 ch4_s5에서 엄마에게 '괜찮아'를 고르면 suspicion이 9로 내려가 ch5로 들어가고, 부스에서 대본을 그대로 말하고 30만 원을 내는 데까지 감. ch5 안에는 이런 플래그에 반응하는 문장도, called_mom 말고는 나갈 길도 없음",
+  "truth_hansol && ties<8: 한솔이 '월요일 오전에 같이 가자'고 한 약속이 이후 한 줄도 다뤄지지 않음(path_03)"
+ ]
+}

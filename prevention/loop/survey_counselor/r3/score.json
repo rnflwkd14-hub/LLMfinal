@@ -1,0 +1,66 @@
+{
+ "round": 3,
+ "beats": 639,
+ "scenes": 48,
+ "grounded_yes_pct": 97.9,
+ "grounded_partial": 1,
+ "grounded_no": 0,
+ "realism_avg": 4.06,
+ "awkward_count": 5,
+ "awkward_per_100_beats": 0.78,
+ "coverage_pct": 100.0,
+ "unfair_signals": 0,
+ "choice_mismatch": 6,
+ "soft_override": 3,
+ "asset_issues": 5,
+ "delta_vs_r1": {
+  "grounded_yes_pct": 42.6,
+  "realism_avg": 0.24,
+  "awkward_count": -38,
+  "awkward_per_100_beats": -10.16,
+  "coverage_pct": 6.2,
+  "unfair_signals": -3,
+  "choice_mismatch": -11,
+  "beats": 246,
+  "scenes": 10
+ },
+ "delta_vs_r2": {
+  "grounded_yes_pct": 21.8,
+  "realism_avg": 0.15,
+  "awkward_count": -16,
+  "awkward_per_100_beats": -2.73,
+  "coverage_pct": 0.0,
+  "unfair_signals": -1,
+  "choice_mismatch": -5,
+  "beats": 41,
+  "scenes": 2
+ },
+ "pass": {
+  "grounded_yes_pct>=90": true,
+  "realism_avg>=4.3": false,
+  "awkward_per_100_beats<=2": true,
+  "coverage_pct>=85": true,
+  "unfair_signals==0": true,
+  "choice_mismatch==0": false
+ },
+ "pass_count": "4/6",
+ "counting_note": "선택 어긋남은 2회차와 같은 기준(앞 선택·아는 사실과 부딪힘, 플레이어가 건 조건 미충족인데 서술이 결정). 미루거나 망설인 결정을 서술이 대신 정한 3건(ch2_s1 QR, ch2_s6 skip_week 재전송, ch3_s2 decline_class 출석)은 soft_override로 따로 셈. 그림 묘사 어긋남 5건(asset_issues)은 집계 제외",
+ "stop_rule": "LOOP.md상 3회차가 마지막. 6개 중 4개 통과(근거·어색·수법 덮기·불공정 신호). 사실감 4.06(목표 4.3)·선택 어긋남 6(목표 0) 미달. 근거 +21.8%p, 어색 −16건으로 2회차보다 크게 나아졌고 남은 문제는 대부분 국소 수정(문장 if 추가·그림 묘사)이라 순환을 멈추고 아래 remaining을 손질 목록으로 넘김",
+ "remaining": [
+  "1. 선택 어긋남 6건(문장 수정으로 끝남): ch3_s4 demand_name 조건 미충족인데 출석 / ch4_s3 kept_secret+refused_plan이 돌려준 '도서관 스터디' 핑계 사용 / ch4_s6 b6 속마음 조건 없음(의심 10·센터 예약 길에도 '하람 얼굴이 먼저') / ch5_s1 refused_secret·refused_plan·truth_hansol 무반영('1년 뒤에', '봉사', 한솔의 월요일 약속 증발) / end_early_s3 searched_logo 길 한솔 '결과 특이하다던 그거?' / end_late_call paid 길 봉투가 가방에 있는데 '30만 원 냈어'",
+  "2. 분기 구조: ch4_s6 문턱이 suspicion>=10 또는 booked_center뿐이라 비밀·핑계·성경을 모두 거절하고 한솔에게 털어놓은 길(의심 9)도 ch5로 들어가 부스 대본·헌금까지 감(path_13). ch5에 높은 의심 갈래 문장 또는 ch5_s1/ch5_s2에 나갈 선택(예: refused_secret && suspicion>=8 → end_late) 필요",
+  "3. 그림 묘사 5건(그림 생성 전에 고칠 것): hometown_kitchen 흰 봉투(end_late_s3·12월 길에 세뱃돈 없음, 헌금 봉투로 오독) / shared_flat 노란 포스트잇이 10월부터 보임 / item_result 'typed paragraphs' vs 해설 칸 비어 있음 / campus_booth 겨울 배경이 5월 end_deep_s2에 / newbie 'school tracksuit·수능 직후' vs 3월 대학 신입생",
+  "4. 해설: end_late summary가 12월 탈출 길(end_late_s1a)에도 ch4 사건을 말함 → 모든 길에서 참인 문장으로. end_late '죄책감' tactic은 questioned/paid 두 갈래를 합쳐 씀 → 나누기",
+  "5. 30만 원: 사례 범위(교재 세트·감사 헌금·입문비 300만 원·천만 원대) 안에서 그럴듯하나 원문 금액 아님. ch5_s3 cases에 w035·w027 추가, c105는 빼거나 보조로. 해설 what의 '다들 30만 원쯤'은 금액 없이",
+  "6. 구하는 사람 결말: 구하는 행동의 직접 사례 없음(근거 부분), left_note 갈래가 하루 만에 깔끔히 해결돼 교훈극 느낌(사실감 3). 늦은 탈출과의 차이가 ties 한 칸이라 의미가 안 보임 → 진입 조건에 truth_hansol 또는 searched 계열 플래그를 넣고, 결과를 열어 두기(신입생이 번호를 적었는지 모름 등)",
+  "7. 사실감 4.3 미달 원인: 1년 휴학이 끝나는 3월(ch5_s2)에 복학·연장 언급 없음, ch3_s1 b2 '지난 두 번은 비슷했다'가 ch2_s4와 충돌, end_late_call→s2→s3c 주말 순서 엉킴, soft_override 3건(서술이 결정을 뒤집음)",
+  "8. 관리: paths_r3/ 폴더가 .gitignore('prevention/loop/*/paths/')에 안 걸려 untracked 상태 — 'paths*/'로 넓히거나 폴더명 통일"
+ ],
+ "lessons": [
+  "선택마다 '이후 장면 반영표'를 먼저 만든다: 거절·되돌려줌·조건 걸기 선택 뒤에는 서술이 '그래도 간다'로 정하지 말고 다음 선택지를 둔다. 조건 없는 속마음 한 줄이 높은 의심 길을 깨므로 장 끝 속마음은 if로 갈라 쓴다",
+  "분기는 수치 하나가 아니라 핵심 거절 플래그 조합으로 건다. '항상 경계' 고정 길과 '경계 후 한 번 동조' 길을 paths.py에 넣어 높은 의심이 깊은 곳으로 흘러가지 않는지 장마다 시험한다",
+  "쓰기 전에 달력(날짜·요일·명절·학기)과 주인공 신분 변화(휴학 종료 등)를 고정하고, 장 날짜를 사례 기간(복음방·센터 몇 달 등)에 맞춰 먼저 박는다",
+  "그림 묘사에는 모든 길·모든 시점에 참인 것만 넣는다. 이야기 중 생기는 물건(포스트잇·봉투·결과지 해설 칸)은 item이나 변형 배경으로 빼고, 계절이 바뀌는 장소는 변형을 미리 계획한다",
+  "숫자·금액·기간은 사례 원문 값을 쓰고, 창작 값이면 장면 cases에 가장 가까운 근거를 달고 해설에서 사실처럼 반복하지 않는다. 결말 summary는 길별로 걸러지지 않으므로 모든 길에서 참인 문장만 쓴다"
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "version": 2,
+ "note": "다정한 덫 survey_counselor expr pixel (prevention/art/STYLE.md v1)",
+ "out_dir": "prevention_survey_counselor",
+ "style": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, the floor or ground continues naturally across the lower part of the frame, no overlays, no user interface, no panels, no blank boards, no empty signs",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, generous plain negative space of wall, sky or table surface around the object, no panels, no blank boards, no frames, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41
+ ],
+ "candidates": [
+  {
+   "id": "haram_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a warm gentle smile"
+  },
+  {
+   "id": "haram_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "haram_earnest",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a earnest serious expression, leaning in slightly"
+  },
+  {
+   "id": "haram_teary",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a eyes glistening with held-back tears, soft sympathetic face"
+  },
+  {
+   "id": "haram_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "haram_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "haram_cold",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a cold flat expression, the smile gone, eyes unreadable"
+  },
+  {
+   "id": "haram_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "haram_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "haram_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a sad downcast eyes"
+  },
+  {
+   "id": "haram_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a awkward uneasy smile"
+  },
+  {
+   "id": "haram_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a happy relaxed smile"
+  },
+  {
+   "id": "haram_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a hurt disappointed look"
+  },
+  {
+   "id": "haram_whisper",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a leaning close, voice lowered, secretive look"
+  },
+  {
+   "id": "haram_pleading",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a pleading eyes, hands slightly raised"
+  },
+  {
+   "id": "haram_proud",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/haram_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, now with a proud satisfied expression"
+  },
+  {
+   "id": "hansol_laugh",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a bright open laugh"
+  },
+  {
+   "id": "hansol_worried",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a worried frown, eyes looking aside"
+  },
+  {
+   "id": "hansol_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "hansol_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a warm gentle smile"
+  },
+  {
+   "id": "hansol_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "hansol_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "hansol_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "hansol_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a sad downcast eyes"
+  },
+  {
+   "id": "hansol_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "hansol_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a awkward uneasy smile"
+  },
+  {
+   "id": "hansol_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a happy relaxed smile"
+  },
+  {
+   "id": "hansol_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a hurt disappointed look"
+  },
+  {
+   "id": "hansol_angry",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a irritated frowning expression"
+  },
+  {
+   "id": "hansol_firm",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/hansol_neutral/s11.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, now with a firm resolute expression"
+  },
+  {
+   "id": "mom_worried",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a worried frown, eyes looking aside"
+  },
+  {
+   "id": "mom_relieved",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a relieved exhale, shoulders loosened, small smile"
+  },
+  {
+   "id": "mom_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a warm gentle smile"
+  },
+  {
+   "id": "mom_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "mom_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "mom_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "mom_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a sad downcast eyes"
+  },
+  {
+   "id": "mom_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "mom_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "mom_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a awkward uneasy smile"
+  },
+  {
+   "id": "mom_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a happy relaxed smile"
+  },
+  {
+   "id": "mom_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a hurt disappointed look"
+  },
+  {
+   "id": "mom_teary",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a eyes glistening with held-back tears, soft sympathetic face"
+  },
+  {
+   "id": "mom_angry",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/mom_neutral/s37.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, now with a irritated frowning expression"
+  },
+  {
+   "id": "seo_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a warm gentle smile"
+  },
+  {
+   "id": "seo_earnest",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a earnest serious expression, leaning in slightly"
+  },
+  {
+   "id": "seo_stern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a stern composed expression, lips pressed, steady gaze"
+  },
+  {
+   "id": "seo_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "seo_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "seo_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "seo_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a sad downcast eyes"
+  },
+  {
+   "id": "seo_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "seo_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "seo_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a awkward uneasy smile"
+  },
+  {
+   "id": "seo_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a happy relaxed smile"
+  },
+  {
+   "id": "seo_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a hurt disappointed look"
+  },
+  {
+   "id": "seo_cold",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a cold flat expression, the smile gone, eyes unreadable"
+  },
+  {
+   "id": "seo_proud",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a proud satisfied expression"
+  },
+  {
+   "id": "seo_firm",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/seo_neutral/s23.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, now with a firm resolute expression"
+  },
+  {
+   "id": "dohyun_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a warm gentle smile"
+  },
+  {
+   "id": "dohyun_earnest",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a earnest serious expression, leaning in slightly"
+  },
+  {
+   "id": "dohyun_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "dohyun_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "dohyun_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "dohyun_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a sad downcast eyes"
+  },
+  {
+   "id": "dohyun_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "dohyun_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "dohyun_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a awkward uneasy smile"
+  },
+  {
+   "id": "dohyun_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a happy relaxed smile"
+  },
+  {
+   "id": "dohyun_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a hurt disappointed look"
+  },
+  {
+   "id": "dohyun_cold",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a cold flat expression, the smile gone, eyes unreadable"
+  },
+  {
+   "id": "dohyun_laugh",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/dohyun_neutral/s97.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, now with a bright open laugh"
+  },
+  {
+   "id": "newbie_nervous",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a nervous tense face, eyes darting, shoulders raised"
+  },
+  {
+   "id": "newbie_relieved",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a relieved exhale, shoulders loosened, small smile"
+  },
+  {
+   "id": "newbie_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a warm gentle smile"
+  },
+  {
+   "id": "newbie_concern",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a worried caring expression, brows slightly raised"
+  },
+  {
+   "id": "newbie_flustered",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a flustered for a moment, smile frozen, eyes briefly looking away"
+  },
+  {
+   "id": "newbie_surprised",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a surprised wide eyes, mouth slightly open"
+  },
+  {
+   "id": "newbie_sad",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a sad downcast eyes"
+  },
+  {
+   "id": "newbie_tired",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a tired expression, slight dark circles"
+  },
+  {
+   "id": "newbie_thinking",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a thoughtful look, hand near chin"
+  },
+  {
+   "id": "newbie_awkward",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a awkward uneasy smile"
+  },
+  {
+   "id": "newbie_happy",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a happy relaxed smile"
+  },
+  {
+   "id": "newbie_hurt",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a hurt disappointed look"
+  },
+  {
+   "id": "newbie_teary",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "ref": "/data/20221293/projects/LLM/assets/prevention_survey_counselor/newbie_neutral/s53.png",
+   "full_prompt": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame, visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background, same person, same face, same hairstyle and same clothes as the reference image, Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, now with a eyes glistening with held-back tears, soft sympathetic face"
+  }
+ ]
+}

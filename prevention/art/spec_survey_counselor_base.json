@@ -1,0 +1,689 @@
+{
+ "version": 2,
+ "note": "다정한 덫 survey_counselor base pixel (prevention/art/STYLE.md v1)",
+ "out_dir": "prevention_survey_counselor",
+ "style": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, bottom quarter kept simple and calm for a dialogue box",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, large calm empty area in the center for a title, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  97
+ ],
+ "candidates": [
+  {
+   "id": "cafe_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Second floor of a 24-hour franchise cafe in a modern Korean university district at 11:40 pm, window counter seats with power outlets, autumn rain streaking the big glass window, warm pendant lights, laptops and open textbooks, blurred neon shop signs outside, lighting: warm amber pendant light inside, cold blue rain outside, one cold cyan glow from a phone screen on the counter"
+  },
+  {
+   "id": "shared_flat",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small two-room rental apartment living room near a Korean university at night, folding low table with instant ramen cups, clothes drying rack, plain white fridge door, digital door lock entrance with sneakers, dim ceiling light, lighting: dim warm ceiling light, cool blue night from the small window, lived-in and safe"
+  },
+  {
+   "id": "campus_booth",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "White canopy booth across the street from a modern Korean university main gate in the afternoon, a few balloons, a standing sign for a free career and personality test, young people passing by, season-neutral framing with street trees mostly out of frame and no snow, no autumn leaves, no blossoms, lighting: bright neutral afternoon daylight, the white canopy a little too clean and too cheerful"
+  },
+  {
+   "id": "bus_stop_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Covered city bus stop at night in cold rain, glowing LED arrival board, wet asphalt reflecting car lights and traffic signals, a lone transparent umbrella, modern Korean metropolitan street with apartment towers, lighting: cold blue night rain, orange traffic light reflections, the LED board the only steady light"
+  },
+  {
+   "id": "haram_study_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small rented counseling room on the 4th floor of an older commercial building near a subway station, two soft armchairs and a third folding chair, tissue box and reed diffuser on a low table, a small potted plant, half-closed blinds, a printed A4 sign on the door, lighting: soft warm lamp light, blinds half closed so the outside time of day cannot be told, cozy but a little too arranged, symmetrical chairs"
+  },
+  {
+   "id": "riverside_park",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Riverside park in a big Korean city at dusk in late autumn, lit bike path, dry reeds swaying, a street vendor cart selling fish-shaped pastries with steam, long bridges glowing in the distance, lighting: golden dusk light, warm steam from the cart, long cool shadows"
+  },
+  {
+   "id": "center_classroom",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small classroom on the 4th floor above a fried chicken shop, blinds always pulled down over the windows, rows of folding desks, a whiteboard with faint marker traces, water dispenser and humidifier, one slightly flickering fluorescent tube, plain glass door with a paper sign, lighting: flat greenish white fluorescent light, blinds fully down, no sense of time outside, one tube slightly dimmer than the others"
+  },
+  {
+   "id": "alley_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Narrow alley lined with student studio buildings on a cold wet night, warm convenience store light at the far end, recycling bags by the wall, wet footprints, orange streetlights, lighting: orange sodium streetlights, warm convenience store glow at the far end, cold wet blue shadows"
+  },
+  {
+   "id": "counseling_center",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "University student counseling center waiting room on a weekday morning, worn fabric sofa, water purifier, a poster about confidential counseling, soft daylight through frosted glass, calm and ordinary, lighting: clean neutral morning daylight, balanced natural colors, calm and safe"
+  },
+  {
+   "id": "hometown_kitchen",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Family apartment kitchen in a Korean provincial city at dinner time, doenjang stew steaming on the stove, TV murmuring in the living room behind, small side dishes on the table, lighting: warm natural evening kitchen light, steam, balanced homely colors, safe"
+  },
+  {
+   "id": "station_cafe",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Daytime chain cafe right by a subway station exit in Seoul in late October, small two-person table by the window, paper cups, colored pencils and A4 sheets on the table, office workers queuing at the counter, gray afternoon light, lighting: gray overcast afternoon light, muted neutral colors, ordinary"
+  },
+  {
+   "id": "cg_survey",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Late night in a university district cafe, a gentle woman in a beige cardigan and round glasses turns a tablet toward a tired student at the window seat, the tablet screen shows a long survey form, a young man with a steel thermos at the next table glances over, rain on the window, warm lamp light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_tears",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small counseling room, a student in a hoodie crying with face half hidden, an older woman with gold-rim glasses holding out a tissue, a younger woman in a beige cardigan gently resting a hand on the student's back, a young man with a thermos sitting quietly by the door, soft diffused light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_lecture",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small classroom at night with blinds down, a woman in a charcoal coat writing paired lines of old verses joined by arrows on a whiteboard, words like seed and tree circled, five or six attendees at folding desks taking notes, one flickering fluorescent light, the student at the back looking uncertain, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_exit",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Night street in front of an older commercial building, a thin line of light through the blinds of the fourth floor window, light sleet falling, across the road under an orange streetlight a young person in a black long padded jacket waves, the student walking away from the building toward them, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_booth",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Bright May morning during a spring campus festival in front of a Korean university gate, a white canopy booth, the former student now inside the booth holding a tablet survey and smiling politely at a hesitant freshman in a hoodie, slightly hollow eyes, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_cake",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small rented classroom decorated with a paper garland for a completion ceremony, a young woman in a beige cardigan walks in holding a cake with lit candles, the student in front of her in tears, a dozen people clapping under fluorescent light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "item_survey",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a tablet in a gray felt case lying on a cafe table, the screen shows a long survey form made of rows of small round answer bubbles and blank grey bars instead of words, the last part of the form has five empty input boxes, one box outlined in red, a paper coffee cup at the edge"
+  },
+  {
+   "id": "item_card",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a minimalist white business card on a dark wooden table, only thin gray bars where text would be, a small plain round emblem made of two concentric circles in one corner, slightly glossy cheap paper, no readable text"
+  },
+  {
+   "id": "item_result",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed personality result sheet on a table, a large nine-point circle diagram with lines between the points, one line stretched unusually long, an empty box below with a single gray bar, a small red pen circle drawn in the corner, no readable text"
+  },
+  {
+   "id": "item_tests",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a cafe table seen from above, an A4 sheet with a simple pencil drawing of a house, a tree and a person, the house drawn without a door, three small blank value cards picked out from a spread deck, colored pencils, no readable text"
+  },
+  {
+   "id": "item_handout",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a stack of numbered photocopied handouts on a folding desk, short paired lines shown as gray bars joined by hand-drawn arrows, no title, no emblem, no readable text, a hand reaching in from the edge to collect them back"
+  },
+  {
+   "id": "item_lie_plan",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a torn notebook page on a desk with a neat hand-drawn weekly table of seven columns, the cells filled with short scribbled pencil lines that cannot be read, one line at the bottom underlined twice, a tiny smiley face doodle in the corner, no readable text"
+  },
+  {
+   "id": "item_postit",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a single yellow sticky note on a plain white fridge door, a few short scribbled black ballpoint lines that cannot be read, pressed hard into the paper, a small fridge magnet beside it, no readable text"
+  },
+  {
+   "id": "cafe_night_late",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "the same second floor 24-hour cafe in a Korean university district at 3 am, almost empty, chairs stacked in a corner, one laptop left open glowing, rain on the big window, lighting: tired dim amber light, the cold cyan screen glow now larger"
+  },
+  {
+   "id": "cafe_day",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "second floor of a franchise cafe in a Korean university district on a bright weekday morning, window counter seats, students with iced coffee, lighting: clean neutral daylight, safe and ordinary"
+  },
+  {
+   "id": "shared_flat_day",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "small two-room rental apartment living room near a Korean university on a weekend morning, folding low table, clothes drying rack, sunlight on the floor, sneakers at the door, lighting: soft warm morning sun, safe"
+  },
+  {
+   "id": "shared_flat_cold",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "the same small two-room rental apartment living room late at night, a closed roommate's door with light under it, an unwashed cup on the folding table, a phone charging on the floor, lighting: cold blue night, only a small cold lamp on, lonely"
+  },
+  {
+   "id": "haram_study_room_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "the same small rented counseling room with two armchairs and a folding chair at night, blinds fully closed, a warm desk lamp, two mugs of tea, lighting: very warm lamp light but blinds shut, too cozy, time cannot be told"
+  },
+  {
+   "id": "center_classroom_empty",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "the same small classroom above a fried chicken shop after a session, folding desks pushed back, whiteboard wiped with faint traces, a stack of folding chairs, lighting: one flickering greenish fluorescent tube, empty and hollow"
+  },
+  {
+   "id": "center_hallway",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "narrow stairwell hallway of an older commercial building, the 4th floor landing, a plain glass door with a blank paper sign, a shoe rack with many pairs of sneakers, lighting: flat greenish fluorescent, slightly too quiet"
+  },
+  {
+   "id": "campus_gate_day",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "the main gate area of a modern Korean university on a weekday afternoon, wide plaza, students walking, a bus stop, generic modern buildings, no signage text, lighting: bright neutral daylight"
+  },
+  {
+   "id": "lecture_corridor",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "long corridor of a university lecture building between classes, lockers, a vending machine, big windows, a bulletin board with blank papers, lighting: gray afternoon daylight, ordinary"
+  },
+  {
+   "id": "library_reading_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "university library reading room at night, rows of partitioned desks with small lamps, a few empty seats with bags, big dark windows, lighting: warm desk lamps, quiet and safe"
+  },
+  {
+   "id": "convenience_store_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "inside a small Korean convenience store at night, the counter area with a cash register and a hot snack warmer, shelves of instant noodles, glass door to the dark street, lighting: bright white store light, warm and familiar"
+  },
+  {
+   "id": "subway_car_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "inside a mostly empty Seoul subway car late at night, long side seats, hanging handles, dark windows reflecting the lights, lighting: flat white subway light, tired"
+  },
+  {
+   "id": "phone_bedroom_dark",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a small dark bedroom at night seen from the bed, a desk with a closed laptop, curtains closed, a phone screen lighting the ceiling a little, lighting: very dark blue room, one cold glow"
+  },
+  {
+   "id": "hometown_living_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "family apartment living room in a Korean provincial city in the evening, an old sofa, family photos as blank frames on the wall, a TV cabinet, folded laundry, lighting: warm natural lamp light, safe and homely"
+  },
+  {
+   "id": "riverside_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "riverside park in a big Korean city at night in winter, an empty bench, lit bike path, bridge lights reflected on dark water, lighting: cold blue night with warm bridge lights, open air, calm"
+  },
+  {
+   "id": "station_exit_rain",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a subway station exit in a Korean city on a rainy evening, people with umbrellas, wet stairs, a street food stall with steam, lighting: wet orange streetlights and cold blue rain"
+  },
+  {
+   "id": "cg_riverside_walk",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "dusk at a riverside park, a gentle woman in a beige cardigan and round glasses walking beside the student, both holding warm fish-shaped pastries in paper bags, she is laughing kindly, dry reeds, long bridge lights, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_phone_hide",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "night in a small rental apartment, the student sitting on the floor turning the phone face down as a roommate in a black long padded jacket opens the door, a slightly guilty look, cold blue light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_mom_call",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "the student standing at a bus stop at night in the rain, talking on the phone with a forced small smile, eyes looking down, a transparent umbrella, cold blue light with orange reflections, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_refuse",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a quiet late night cafe, the student politely pushing a tablet back across the table to a gentle woman in a beige cardigan, a calm firm face, rain on the window, warm lamp light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_hug_kitchen",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a warm family apartment kitchen in the evening, a woman in her early 50s in a burgundy cardigan hugging the student tightly, stew steaming on the stove, soft homely light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_counselor_talk",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a university counseling center room in the morning, a calm middle-aged counselor listening across a small table, the student talking with hands around a paper cup, soft neutral daylight, safe, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_newbie_meet",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "bright spring campus, the student in a hoodie gently stopping a nervous freshman in an oversized beige padded coat away from a white canopy booth in the distance, a protective gesture, clean daylight, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "cg_group_dinner",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a small group of six friendly young people eating together at a cheap Korean restaurant table, the student in the middle laughing, a gentle woman in a beige cardigan pouring water for everyone, warm but slightly too perfect light, the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes"
+  },
+  {
+   "id": "item_flyer",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a simple pastel flyer for a free personality test on a cafe table, only blank gray bars where text would be, a cute simple illustration of a smiling cloud, a tear-off coupon edge, no readable text"
+  },
+  {
+   "id": "item_coupon",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a small paper coffee coupon and a paper cup sleeve on a table, only gray bars instead of text, a small stamp mark, no readable text"
+  },
+  {
+   "id": "item_calendar",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a desk wall calendar page with blank squares, three evenings each week circled in red pen, more and more circles toward the end of the month, no readable numbers"
+  },
+  {
+   "id": "item_gift_box",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a small handmade gift box of cookies tied with a ribbon on a low table, a blank folded card tucked under the ribbon, warm light, no readable text"
+  },
+  {
+   "id": "item_certificate",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a blank completion certificate in a cheap gold-edged paper frame on a folding desk, ornamental border, gray bars instead of text, no emblem, no readable text"
+  },
+  {
+   "id": "item_notebook_verses",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of an open spiral notebook with neat pencil notes as scribbled lines, little arrows connecting short lines, a few lines highlighted in yellow, no readable text"
+  },
+  {
+   "id": "item_umbrella",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a transparent plastic umbrella leaning on a door frame, rain drops on it, a small hand-tied ribbon on the handle, cold night light"
+  },
+  {
+   "id": "item_phone_down",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a smartphone lying face down on a wooden floor at night, a thin cold glow from the edges, a tangled charging cable"
+  },
+  {
+   "id": "card_ch1",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life seen through a rain streaked cafe window at night, a lone tablet glowing cold blue on the counter, warm blurred lights behind, no people"
+  },
+  {
+   "id": "card_ch2",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life on a small cafe table, two paper cups side by side, a spread of colored pencils and a blank sheet of paper, gray afternoon light, no people"
+  },
+  {
+   "id": "card_ch3",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of closed window blinds with flat fluorescent light leaking between the slats, a row of empty folding chairs in front, no people"
+  },
+  {
+   "id": "card_ch4",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a smartphone lying face down on a low table at night, a cold glow leaking from under it, a wall calendar with blank squares behind, no people"
+  },
+  {
+   "id": "card_ch5",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a white canopy booth seen from far away across a bright street, tiny balloons, empty sidewalk, too bright and too clean, no people"
+  },
+  {
+   "id": "card_ending",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of an open notebook and a pen on a desk by a window in the early morning, soft clean daylight, a cup of tea, calm, no people"
+  },
+  {
+   "id": "explain_bg",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "calm empty study desk by a large window in soft early morning daylight, a few sticky notes and a notebook, a plant, neutral balanced colors, quiet and safe, no people, wide empty space on the right half for text"
+  },
+  {
+   "id": "title_key",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a lone 24-hour cafe glowing warmly on a rainy night street in a Korean university district, seen from across the road, one small figure in a gray hoodie at the window seat, a gentle figure in a beige cardigan approaching the table with a tablet, warm inside and cold outside, wide empty dark sky area at the top"
+  },
+  {
+   "id": "haram_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, calm neutral expression"
+  },
+  {
+   "id": "hansol_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean young adult around 23, high school friend and roommate, short messy black hair, black long padded jacket over a gray hoodie, convenience store night-shift worker, slightly tired eyes, blunt but kind expressive face, calm neutral expression"
+  },
+  {
+   "id": "mom_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her early 50s, short permed black hair with a few gray strands, burgundy cardigan, reading glasses hanging on a cord, warm but tired face, often seen holding a phone, calm neutral expression"
+  },
+  {
+   "id": "seo_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her mid 40s, neat low bun, thin gold-rim glasses, charcoal gray long wool coat over a cream blouse, small pearl stud earrings, slow deliberate gestures, quiet authoritative presence, calm neutral expression"
+  },
+  {
+   "id": "dohyun_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean man around 26, gentle round face, short neat black hair, navy fleece zip-up jacket, always holding a steel thermos, eager friendly smile, looks like a harmless office worker, calm neutral expression"
+  },
+  {
+   "id": "newbie_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean university freshman around 19 in early March, oversized beige long padded coat over a gray hoodie, messy ponytail, red-rimmed tired eyes, a freshman orientation booklet under one arm, hesitant shy posture, calm neutral expression"
+  }
+ ]
+}

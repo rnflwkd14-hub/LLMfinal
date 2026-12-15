@@ -1,0 +1,4509 @@
+{
+ "id": "club_recruiter",
+ "title": "봉사 시간도 다 인정돼요",
+ "logline": "새터에 못 가 아는 사람 하나 없이 개강을 맞은 신입생 서윤에게, 정문에서 물티슈를 건넨 선배 도윤이 연합 봉사 동아리를 권한다. 진짜 봉사, 고향이 가까운 동기, 다정한 멘토 언니. 봄이 지나는 동안 봉사 확인서는 멘토링 출석에 묶이고, 멘토링은 이름 없는 '고전 읽기'가 되고, 여름방학은 '합숙 봉사'가 된다.",
+ "protagonist": {
+  "name": "서윤",
+  "situation": "남쪽 바닷가 소도시에서 올라온 사회복지학과 신입생. 학교 기숙사 2인실에서 다른 과 신입생 하은과 함께 산다. 새터 사흘을 독감으로 고향 집에서 앓느라, 개강 날 과 단톡방에는 모르는 얼굴의 사진만 수백 장 쌓여 있다.",
+  "why_vulnerable": "과에 아는 사람이 없고, 서울에도 고향 친구가 없다. 졸업 전까지 봉사 시간을 채워야 해서 '봉사 시간 인정'이라는 말에 귀가 열린다. 혼자 미용실을 하는 엄마에게는 잘 지낸다는 말만 하고 싶다. 누가 먼저 다가와 주면 거절을 잘 못 한다."
+ },
+ "cast": {
+  "doyun": {
+   "name": "강도윤",
+   "role": "포교자",
+   "look": "Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, white sneakers, easy wide grin, open friendly posture",
+   "expressions": [
+    "smile",
+    "neutral",
+    "laugh",
+    "earnest",
+    "concern",
+    "cold"
+   ]
+  },
+  "sua": {
+   "name": "정수아",
+   "role": "포교자",
+   "look": "Korean woman around 20, chin-length black bob with a small hair clip, light denim shirt over a white t-shirt, a canvas tote bag on her shoulder, round cheerful face, bright eyes",
+   "expressions": [
+    "smile",
+    "neutral",
+    "laugh",
+    "earnest",
+    "teary"
+   ]
+  },
+  "minjeong": {
+   "name": "한민정",
+   "role": "포교자",
+   "look": "Korean woman in her late 20s, long straight dark hair half tied up, soft gray cardigan over a white blouse, small pearl stud earrings, holding a slim planner, calm attentive eyes, gentle composed posture",
+   "expressions": [
+    "smile",
+    "neutral",
+    "concern",
+    "earnest",
+    "thinking",
+    "cold"
+   ]
+  },
+  "won": {
+   "name": "원 선생",
+   "role": "포교자",
+   "look": "Korean woman in her mid 50s, short neatly permed dark hair, charcoal gray suit jacket over a plain blouse, reading glasses on a thin chain, upright posture, polite reserved face",
+   "expressions": [
+    "neutral",
+    "earnest",
+    "stern",
+    "smile"
+   ]
+  },
+  "haeun": {
+   "name": "하은",
+   "role": "친구",
+   "look": "Korean woman around 20, dark hair in a messy bun, black round glasses, oversized gray hoodie, a pen behind one ear, slightly tired eyes, casual dormitory look",
+   "expressions": [
+    "neutral",
+    "tired",
+    "laugh",
+    "worried",
+    "angry"
+   ]
+  },
+  "mom": {
+   "name": "엄마",
+   "role": "가족",
+   "look": "Korean woman in her early 50s, short practical permed hair, black hair-salon apron with a pocket of combs over a floral blouse, warm weathered face",
+   "expressions": [
+    "neutral",
+    "worried",
+    "relieved"
+   ]
+  },
+  "yuri": {
+   "name": "이유리",
+   "role": "조력자",
+   "look": "Korean woman in her early 20s, low ponytail, plain dark green club-union staff hoodie with no text, a lanyard, laptop under her arm, practical straightforward face",
+   "expressions": [
+    "neutral",
+    "thinking",
+    "smile"
+   ]
+  },
+  "jiho": {
+   "name": "지호",
+   "role": "기타",
+   "look": "Korean young man around 19, short black hair, plain white t-shirt and backpack straps over both shoulders, a folded paper sticking out of the backpack front pocket, shy uncertain face",
+   "expressions": [
+    "neutral",
+    "nervous",
+    "relieved"
+   ]
+  }
+ },
+ "assets": {
+  "bg": {
+   "gate_morning": "Main gate of a modern Korean university on a weekday morning, wide stone gate pillars, a crosswalk with white stripes in front, a bus stop and shops across the road, clear morning light, season-neutral framing with street trees mostly out of frame, no blossoms, no snow, no autumn leaves",
+   "club_street": "Wide plaza in front of a university student union building in the afternoon, two long rows of white canopy club booths with folding tables and blank standing signs, speakers on stands, one separate white tent at the far end where the plaza meets the sidewalk toward the gate, season-neutral framing, no blossoms, no snow",
+   "campus_cafe": "Small independent cafe across the street from a Korean university, wooden two-person tables, a corner seat by the window, menu board with blurred lines, paper cups, warm early evening light",
+   "union_office": "Cramped student club union office on the third floor of a university student union building, shelves of binders with blank spines, a bulletin board covered in pinned papers, a laptop on a cluttered desk, fluorescent light, afternoon",
+   "party_room": "Rented party room on the second floor above shops near a university gate, long tables pushed together with paper plates and snack trays, a switched-off karaoke screen, warm string lights on the wall, evening",
+   "dorm_room": "Two-person university dormitory room at night, two single beds and two desks facing the walls, one desk piled with tutoring workbooks and sticky notes, a small shared fridge, a window with blinds half down, warm desk lamps",
+   "stream_path": "Paved walking path along a city stream on an early spring Saturday morning, concrete embankment, low bare shrubs, apartment towers in the distance, a few volunteer trash bags and tongs gathered near a bench, pale cool light",
+   "daon_space": "Unmarked rented room on the third floor of an older commercial building, one long table with folding chairs, a whiteboard with faint marker traces, a water dispenser, a shoe rack by a glass door with a blank paper sign taped on it, blinds pulled down, fluorescent light",
+   "campus_night_path": "Uphill road on a Korean university campus at night between the library and the dormitory, warm streetlamps, a bench under a lamp, dark building silhouettes with a few lit windows, trees only as dark shapes, season-neutral",
+   "retreat_garden": "Garden of a mountain retreat center at night, lit flowerbeds in neat geometric patterns, a small round pond with a fountain, stone paths, a large assembly hall glowing behind the trees, dark mountain ridge",
+   "counseling_center": "University student counseling center waiting room on a weekday morning, worn fabric sofa, water purifier, a poster about confidential counseling with blurred lines, soft daylight through frosted glass, calm and ordinary",
+   "hometown_salon": "Small neighborhood hair salon in a quiet southern Korean coastal town on a warm afternoon, season-neutral, two old salon chairs, a big mirror, a standing fan, rolled towels on a shelf, a glimpse of a harbor street through the glass door",
+   "training_house": "Living room of a rented two-story house on the outskirts of a Korean city, low folding tables lined up on the floor, floor cushions, a whiteboard on a stand, a cork board with blank paper charts, a plastic basket by the entrance, fluorescent light"
+  },
+  "cg": {
+   "cg_gate": "Morning at a Korean university main gate, a tall young man in a navy hoodie bending slightly to hand a small pack of wet wipes and a folded flyer to a lone first-year student with a backpack, other freshmen crossing the crosswalk behind, bright friendly mood",
+   "cg_welcome": "Welcome party in a rented party room, about twenty young people clapping around long tables with gimbap and tteokbokki, a balloon arch at the back, a quiet first-year student at the edge of the table smiling stiffly",
+   "cg_cleanup": "Group photo of about fifteen young volunteers in matching plain vests on a stream-side walking path, trash bags and tongs at their feet, a tall young man holding a phone up high to take the picture, cheerful early spring morning",
+   "cg_stage": "Large assembly hall at night, a bright stage with dozens of performers singing and dancing in matching outfits, the whole audience standing and clapping with joy, one student in the middle of the crowd standing still and looking around, no religious symbols",
+   "cg_booth": "Late-summer morning on the first day of the fall semester in early September at a Korean university gate, students in short sleeves, the former first-year student now wearing a fluorescent volunteer vest over a short-sleeve shirt and holding a box of wet wipes, handing a flyer to a shy freshman with a backpack, the tall young man in a navy hoodie watching from behind and nodding",
+   "cg_rescue": "Afternoon club fair plaza, a student stepping between a white tent booth and a nervous freshman holding a clipboard, speaking quietly to the freshman, a friend in a gray hoodie standing beside her, the booth staff looking over with a frozen smile"
+  },
+  "item": {
+   "item_flyer": "Close-up of a folded A5 recruitment flyer for a youth volunteer club, cheerful photos of volunteers, three short bullet lines, one large QR code at the bottom, no address, no phone number, any writing shown only as blurred lines",
+   "item_signup": "Close-up of a clipboard with a printed new member sign-up sheet, blank fields for department, name, phone number, housing (dormitory / own room / commute) and religion (yes / no), a ballpoint pen clipped on top, a small snack bag beside it",
+   "item_cert": "Close-up of a printed volunteer activity certificate in a clear file folder, a table of date and hours, a round red official seal at the bottom with an unfamiliar foundation name shown only as blurred lines",
+   "item_schedule": "Close-up of a printed summer schedule sheet for a residential volunteer camp, a dense hour-by-hour grid from early morning to late night with no empty cells, a small box at the bottom labeled phone storage, any writing shown only as blurred lines",
+   "item_goal_sheet": "Close-up of a printed pledge sheet on a low table, a name line, a blank number in parentheses, a deadline line, a signature line, a pen lying across it"
+  }
+ },
+ "vars_init": {
+  "suspicion": 0,
+  "reliance": 0,
+  "ties": 5
+ },
+ "chapters": [
+  {
+   "id": "ch1",
+   "stage": "접근",
+   "title": "진짜 중요한 건 환영회예요",
+   "date": "3월 2일 화요일, 개강 날",
+   "scenes": [
+    {
+     "id": "ch1_s1",
+     "bg": "gate_morning",
+     "cases": [
+      "w028",
+      "c024",
+      "c038",
+      "v101"
+     ],
+     "beats": [
+      {
+       "n": "오전 8시 40분, 정문 앞 횡단보도. 신호가 바뀔 때마다 새 운동화들이 한꺼번에 건너온다."
+      },
+      {
+       "n": "서윤은 기숙사에서 혼자 걸어 나왔다. 휴대폰에는 과 단톡방 알림이 300개 넘게 쌓여 있다."
+      },
+      {
+       "phone": {
+        "from": "과 단톡방",
+        "t": "[사진 48장] 새터 2일 차 조별 사진 올려요~ 다들 개강 날 봐요!!"
+       }
+      },
+      {
+       "think": "새터 사흘 내내 독감으로 고향 집에 누워 있었다. 사진 속 얼굴을 하나도 모른다."
+      },
+      {
+       "n": "정문 기둥 옆에서 서너 명이 물티슈를 나눠 준다. \"입학 축하해요!\" 소리가 몇 걸음마다 들린다."
+      },
+      {
+       "cg": "cg_gate",
+       "t": "키 큰 남자가 허리를 숙여 물티슈와 접힌 전단을 함께 내민다."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "신입생이죠? 입학 축하해요. 물티슈 하나 가져가요."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "우리 연합 봉사 동아리예요. 봉사 시간 다 인정되고, 선배들이 진짜 다 챙겨 줘요."
+      },
+      {
+       "who": "me",
+       "t": "아, 감사합니다…"
+      },
+      {
+       "item": "item_flyer",
+       "t": "'다온 청년봉사단 신입 모집'. 해외 봉사, 환경 캠페인, 선배 멘토링. 아래에 큰 QR 코드."
+      },
+      {
+       "think": "사회복지학과는 졸업 전까지 봉사 시간을 채워야 한다고 했지."
+      },
+      {
+       "who": "doyun",
+       "expr": "laugh",
+       "t": "오늘 오후에 학생회관 앞에서 부스 해요. 다트 맞히면 간식도 줘요!"
+      },
+      {
+       "signal": "v101",
+       "hint": "전단을 뒤집어 본다. 주소도 전화번호도 없이 QR 코드와 인스타그램 아이디뿐이다."
+      },
+      {
+       "n": "남자는 벌써 다음 사람에게 물티슈를 내밀고 있다. 서윤은 전단을 반으로 접어 가방 앞주머니에 넣는다."
+      }
+     ],
+     "next": "ch1_s2"
+    },
+    {
+     "id": "ch1_s2",
+     "bg": "club_street",
+     "cases": [
+      "w028",
+      "w017",
+      "v105",
+      "c002"
+     ],
+     "beats": [
+      {
+       "n": "오후 3시, 학생회관 앞 광장. 동아리 부스 수십 개가 두 줄로 늘어섰고, 스피커마다 다른 노래가 나온다."
+      },
+      {
+       "n": "부스마다 같은 모양의 코팅된 팻말이 서 있다. 동아리 이름 아래 '총동아리연합회 등록'과 번호가 찍혀 있다."
+      },
+      {
+       "n": "줄 끝, 광장이 끝나고 정문 쪽 인도가 시작되는 자리에 하얀 천막 하나가 따로 서 있다. 풍선과 다트판이 보인다."
+      },
+      {
+       "who": "doyun",
+       "expr": "laugh",
+       "t": "어, 아침에 물티슈! 왔네요. 다트 세 번, 하나만 맞혀도 간식이에요."
+      },
+      {
+       "n": "다트가 판 가장자리에 꽂힌다. 남자가 손뼉을 치며 과자 봉지를 건네고, 이어서 클립보드를 내민다."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "저는 강도윤, 경영 3학년이에요. 환영회 안내 보내려는 거니까 간단히만 적어 줘요."
+      },
+      {
+       "item": "item_signup",
+       "t": "'신입 회원 안내 신청서'. 학과, 이름, 휴대폰 번호, 기숙사·자취·통학, 그리고 '종교(있음/없음)'."
+      },
+      {
+       "think": "봉사 동아리에서 종교는 왜 묻지."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "아, 그건 봉사 가서 식사 메뉴 정하려고요. 별거 아니에요."
+      },
+      {
+       "signal": "w028",
+       "hint": "신청서 맨 아래 종교 칸에 볼펜 끝이 걸린다. 메뉴 때문이라기엔 칸이 너무 크다."
+      },
+      {
+       "signal": "v105",
+       "hint": "옆 부스 팻말을 다시 본다. 등록 번호가 찍힌 팻말이 이 천막에만 없다."
+      }
+     ],
+     "input": {
+      "npc": "doyun",
+      "medium": "face",
+      "topic": "신청서 번호·종교 칸",
+      "goal": "번호와 기숙사 여부를 받아 환영회 안내를 보낼 길을 연다. 종교 칸은 별거 아니라고 넘긴다",
+      "max_turns": 3,
+      "prompt": "펜 끝이 휴대폰 번호 칸 위에서 멈춘다. 도윤이 다트 하나를 더 건네며 기다린다. 서윤은 뭐라고 할까?",
+      "fallback_options": [
+       {
+        "t": "번호는 안 적을게요. 여기 총동연에 등록된 동아리예요?",
+        "fx": {
+         "suspicion": 2,
+         "flag": "no_number"
+        },
+        "note": "등록 여부를 묻는 건 실례가 아니다. 학교 안 동아리라면 바로 답할 수 있다.",
+        "next": "ch1_s3"
+       },
+       {
+        "t": "이름이랑 학과만 적을게요. 나머지는 좀 생각해 보고요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "half_form"
+        },
+        "note": "칸을 다 채우지 않아도 된다. 다만 '나중에'는 다시 물어 온다.",
+        "next": "ch1_s3"
+       },
+       {
+        "t": "네, 다 적을게요. 간식 감사해요.",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "gave_number"
+        },
+        "note": "번호와 '기숙사' 체크 한 칸이 다음 만남의 문이 된다.",
+        "next": "ch1_s3"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "no_number"
+        },
+        "note": "등록 여부를 묻는 건 실례가 아니다. 학교 안 동아리라면 바로 답할 수 있다.",
+        "next": "ch1_s3"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "half_form"
+        },
+        "note": "칸을 다 채우지 않아도 된다. 다만 '나중에'는 다시 물어 온다.",
+        "next": "ch1_s3"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "gave_number"
+        },
+        "note": "번호와 '기숙사' 체크 한 칸이 다음 만남의 문이 된다.",
+        "next": "ch1_s3"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch1_s3",
+     "bg": "club_street",
+     "cases": [
+      "c095",
+      "c100",
+      "w014",
+      "c057"
+     ],
+     "beats": [
+      {
+       "if": "flag:no_number",
+       "who": "doyun",
+       "expr": "laugh",
+       "t": "아, 연합 동아리라 총동연 등록은 안 돼요. 여러 학교가 같이 하거든요."
+      },
+      {
+       "if": "flag:no_number",
+       "who": "doyun",
+       "expr": "smile",
+       "t": "번호 안 적어도 돼요. 인스타 팔로우만 해 두면 공지 다 올라와요."
+      },
+      {
+       "if": "flag:half_form",
+       "who": "doyun",
+       "expr": "smile",
+       "t": "그럼요, 편할 때 적어요. 인스타에 공지 다 올라와요."
+      },
+      {
+       "if": "flag:gave_number",
+       "who": "doyun",
+       "expr": "smile",
+       "t": "고마워요! 이번 주 금요일 환영회 문자 갈 거예요."
+      },
+      {
+       "n": "단발머리 여자가 천막 안쪽 아이스박스를 열어 커피 두 잔을 꺼내 온다. 한 잔을 서윤 앞에 내려놓는다."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "마침 잘 왔다. 수아 씨도 오늘 가입한 신입이에요. 학교는 다른데 둘이 동갑이네."
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "안녕하세요! 저도 아는 사람이 하나도 없어서 그냥 와 봤어요. 고향 어디예요?"
+      },
+      {
+       "who": "me",
+       "t": "남해 쪽이요. 작은 데라 말해도 잘 모르실 거예요."
+      },
+      {
+       "who": "sua",
+       "expr": "laugh",
+       "t": "헐, 저 통영이에요! 완전 옆이네. 서울 오니까 사투리 나올까 봐 말을 못 하겠어요."
+      },
+      {
+       "think": "서울 와서 처음으로, 누가 내 고향을 안다."
+      },
+      {
+       "n": "도윤이 다른 신입을 받으러 간 사이, 둘은 천막 그늘에서 새터 얘기를 한다."
+      },
+      {
+       "n": "서윤이 독감 얘기를 하고, 엄마 혼자 미용실을 해서 고향에 자주 못 간다는 얘기까지 한다. 수아가 고개를 끄덕인다."
+      },
+      {
+       "who": "doyun",
+       "expr": "earnest",
+       "t": "진짜 중요한 건 금요일 환영회예요. 거기서 다들 친해져요. 수아 씨도 오죠?"
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "당연하죠. 서윤 씨도 와요. 저 혼자 가면 어색해요."
+      },
+      {
+       "signal": "c100",
+       "hint": "오늘 가입했다는 사람이 천막 안 아이스박스를 제집처럼 열었다."
+      }
+     ],
+     "choice": {
+      "prompt": "수아가 휴대폰을 내밀며 웃는다. \"번호 교환해요!\" 서윤은…",
+      "options": [
+       {
+        "t": "번호는 다음에 주겠다고 하고, 이 동아리를 총동연에 한번 물어보기로 한다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "check_reg"
+        },
+        "note": "반가운 사람이 생겨도 확인은 따로 할 수 있다.",
+        "next": "ch1_s4"
+       },
+       {
+        "t": "수아와 번호를 교환한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "sua_number"
+        },
+        "note": "동갑 신입이 먼저 다가오면 마음이 금방 열린다. 어떻게 여기 오게 됐는지는 물어봐도 된다.",
+        "next": "ch1_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch1_s4",
+     "bg": "dorm_room",
+     "cases": [
+      "v020",
+      "c002",
+      "w020"
+     ],
+     "beats": [
+      {
+       "n": "밤 11시, 기숙사 2인실. 룸메이트 하은의 책상에는 과외 교재가 펼쳐진 채 쌓여 있다."
+      },
+      {
+       "n": "카드키 소리. 하은이 들어와 가방을 침대에 던진다."
+      },
+      {
+       "who": "haeun",
+       "expr": "tired",
+       "t": "과외 두 탕 뛰었어. 너 개강 어땠어?"
+      },
+      {
+       "who": "me",
+       "t": "그냥… 과 애들은 다 새터에서 친해졌더라. 대신 연합 봉사 동아리 하나 알게 됐어."
+      },
+      {
+       "who": "haeun",
+       "expr": "neutral",
+       "t": "연합? 우리 과 선배가 연합 동아리는 알아보고 들어가랬는데. …아 몰라, 나 내일 1교시야."
+      },
+      {
+       "n": "하은이 수건을 들고 나가고, 방에 서윤 혼자 남는다."
+      },
+      {
+       "if": "flag:sua_number",
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 오늘 반가웠어!! 금요일 같이 가자 ㅎㅎ 7시 정문 앞에서 봐"
+       }
+      },
+      {
+       "if": "flag:gave_number",
+       "phone": {
+        "from": "doyun",
+        "t": "[다온] 신입 환영회 — 3월 5일(금) 저녁 7시, 정문 앞 2층 파티룸. 회비 없음!"
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "윤아 밥은 먹었나 기숙사 춥지는 않고 엄마 오늘 손님 많았다"
+       }
+      },
+      {
+       "think": "엄마는 내가 서울에서 친구를 금방 사귈 줄 안다."
+      },
+      {
+       "n": "인스타그램 '다온 청년봉사단' 계정. 봉사 사진이 수십 장이고, 사진마다 하트가 수백 개다."
+      },
+      {
+       "signal": "v020",
+       "hint": "하트를 누른 계정들을 넘겨 본다. 서로가 서로를 팔로우하고 있다."
+      },
+      {
+       "if": "flag:check_reg",
+       "n": "서윤은 메모 앱에 '총동연 사무실, 학생회관 3층'이라고 적는다."
+      },
+      {
+       "if": "flag:sua_number",
+       "think": "혼자 가는 것보다야 낫지."
+      }
+     ],
+     "next": "ch1_s5",
+     "branch": [
+      {
+       "if": "flag:check_reg",
+       "next": "ch1_s5b"
+      }
+     ]
+    },
+    {
+     "id": "ch1_s5b",
+     "bg": "union_office",
+     "cases": [
+      "v105",
+      "c063",
+      "c097",
+      "c038"
+     ],
+     "beats": [
+      {
+       "n": "수요일 오후, 학생회관 3층 총동아리연합회 사무실. 문 옆 선반에 등록 서류철이 빽빽하다."
+      },
+      {
+       "who": "yuri",
+       "expr": "neutral",
+       "t": "다온 청년봉사단이요? 잠깐만요."
+      },
+      {
+       "n": "유리가 노트북으로 목록을 내린다. 스크롤이 끝까지 내려갔다가 다시 올라온다."
+      },
+      {
+       "who": "yuri",
+       "expr": "thinking",
+       "t": "우리 학교 등록 동아리에는 없네요. 연합 동아리는 등록 대상이 아니라서 저희가 확인해 드릴 수가 없어요."
+      },
+      {
+       "who": "yuri",
+       "expr": "neutral",
+       "t": "연합이면 보통 운영하는 단체가 따로 있어요. 그 이름이랑 지도교수 있는지 물어보세요."
+      },
+      {
+       "who": "yuri",
+       "expr": "thinking",
+       "t": "봉사 시간도요. 학교에서 인정되는 기관인지 학과 사무실에 먼저 물어보는 게 좋아요."
+      },
+      {
+       "think": "봉사 시간 다 인정된다고 했는데."
+      },
+      {
+       "signal": "c063",
+       "hint": "게시판의 '등록 동아리 목록'에서 봉사 분과 줄을 손가락으로 따라가 본다. 다온은 없다."
+      }
+     ],
+     "choice": {
+      "prompt": "금요일 환영회는 이틀 뒤다. 서윤은…",
+      "options": [
+       {
+        "t": "환영회에 가지 않고, 학과 사무실에 봉사 인정 기관부터 물어본다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "skip_party"
+        },
+        "note": "확인되지 않는 곳에는 가지 않아도 된다. 그게 가장 빠른 거절이다.",
+        "next": "end_early"
+       },
+       {
+        "t": "도윤에게 운영 단체 이름과 지도교수를 먼저 물어본다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "asked_org"
+        },
+        "note": "정상적인 동아리라면 한 줄로 답할 수 있는 질문이다.",
+        "next": "ch1_s5c"
+       },
+       {
+        "t": "봉사 시간이 필요하니까, 일단 환영회에는 가 본다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "확인을 '일단 가 보고'로 미루면, 그 자리는 상대가 준비한 자리가 된다.",
+        "next": "ch1_s5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch1_s5c",
+     "bg": "campus_night_path",
+     "cases": [
+      "w007",
+      "v070",
+      "c085"
+     ],
+     "beats": [
+      {
+       "n": "목요일 밤, 도서관에서 기숙사로 올라가는 언덕길. 가로등 사이로 찬 바람이 분다."
+      },
+      {
+       "n": "서윤은 다온 인스타그램 계정에 메시지를 보낸다. 답은 도윤의 이름으로 온다."
+      },
+      {
+       "phone": {
+        "from": "보낸 메시지",
+        "t": "혹시 다온은 어느 단체에서 운영하는 거예요? 지도교수님도 계세요?"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "오 꼼꼼하다 ㅎㅎ 청년 문화 재단에서 지원받는 연합이에요! 지도교수님은 학교마다 달라서요"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "요즘 이상한 데가 많아서 다들 물어봐요. 우리는 종교랑 전혀 상관없어요!"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "금요일에 오면 재단 소개도 해 줄게요. 수아 씨도 온대요"
+       }
+      },
+      {
+       "think": "종교 얘기는 내가 안 꺼냈는데."
+      },
+      {
+       "signal": "w007",
+       "hint": "답장을 처음부터 다시 읽는다. '청년 문화 재단'. 어느 재단인지는 끝내 없다."
+      }
+     ],
+     "choice": {
+      "prompt": "환영회는 내일이다. 서윤은…",
+      "options": [
+       {
+        "t": "재단 이름을 정확히 알려 주기 전에는 가지 않겠다고 답한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "no_party_until"
+        },
+        "note": "대답 대신 '와 보면 안다'가 돌아오면, 그게 대답이다.",
+        "next": "end_early"
+       },
+       {
+        "t": "수아도 온다니까, 가서 직접 들어 보기로 한다",
+        "fx": {
+         "reliance": 1
+        },
+        "note": "직접 확인하겠다는 마음은 좋다. 다만 그 자리는 상대가 준비한 자리다.",
+        "next": "ch1_s5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch1_s5",
+     "bg": "party_room",
+     "cases": [
+      "c091",
+      "c100",
+      "c030",
+      "c049"
+     ],
+     "beats": [
+      {
+       "n": "금요일 저녁 7시, 정문 앞 상가 2층 파티룸. 풍선 아치 아래로 떡볶이 냄새가 계단까지 내려온다."
+      },
+      {
+       "if": "flag:sua_number",
+       "n": "정문 앞에서 기다리던 수아가 서윤의 팔짱을 끼고 계단을 올랐다."
+      },
+      {
+       "n": "스무 명 남짓. 신입이라는 사람이 여섯인데, 그중 셋은 들어오자마자 서로 이름을 부르며 손을 흔든다."
+      },
+      {
+       "cg": "cg_welcome",
+       "t": "환영 박수가 길게 이어진다. 서윤도 따라서 손뼉을 친다."
+      },
+      {
+       "who": "doyun",
+       "expr": "laugh",
+       "t": "다들 오늘 처음이죠? 우리는 그냥 가족 같은 봉사단이에요. 부담 갖지 마요!"
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "선배들 학교 들으면 놀랄걸요. 다들 좋은 학교 다니는 멀쩡한 사람들이에요."
+      },
+      {
+       "n": "자기소개가 게임처럼 돈다. 이름, 학과, 그리고 '요즘 제일 큰 고민 하나'."
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "저는 서울 오니까 진짜 혼자 같아요. 엄마랑 통화만 하루에 세 번 해요."
+      },
+      {
+       "n": "몇 명이 크게 웃고, 테이블 끝의 선배 둘은 고개를 끄덕이며 작은 수첩에 뭔가를 적는다."
+      },
+      {
+       "signal": "c049",
+       "hint": "신입이라던 남자 하나가 화장실에서 나오는 도윤에게 \"형, 아까 그거요\" 하고 말을 건다."
+      },
+      {
+       "signal": "c030",
+       "hint": "아무도 묻지 않았는데 '멀쩡한 사람들'이라는 말이 먼저 나왔다."
+      }
+     ],
+     "choice": {
+      "prompt": "차례가 서윤에게 온다. 모두가 서윤을 본다. 서윤은…",
+      "options": [
+       {
+        "t": "\"고민은… 그냥 수업 따라가는 거요\" 하고 가볍게 넘긴다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "kept_light"
+        },
+        "note": "처음 본 사람들 앞에서 속 얘기를 하지 않아도 된다.",
+        "next": "ch2_s1"
+       },
+       {
+        "t": "새터에 못 가서 과에 아는 사람이 없고, 엄마 혼자 일해서 걱정이라고 털어놓는다",
+        "fx": {
+         "reliance": 1,
+         "flag": "told_worry"
+        },
+        "note": "고민을 나누는 건 잘못이 아니다. 다만 누가 그걸 적고 있는지는 봐 둘 만하다.",
+        "next": "ch2_s1"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "stage": "관계",
+   "title": "너한테 딱 맞는 선배가 있어",
+   "date": "3월 20일 토요일 오전",
+   "scenes": [
+    {
+     "id": "ch2_s1",
+     "bg": "stream_path",
+     "cases": [
+      "v160",
+      "c097",
+      "c118",
+      "w038"
+     ],
+     "beats": [
+      {
+       "n": "오전 9시, 하천 산책로. 똑같은 조끼를 입은 열댓 명이 집게와 봉투를 들고 흩어진다."
+      },
+      {
+       "n": "바람이 아직 차다. 서윤의 봉투에 캔과 담배꽁초가 금방 쌓인다."
+      },
+      {
+       "who": "sua",
+       "expr": "laugh",
+       "t": "서윤아 이거 봐, 누가 우산을 통째로 버렸어!"
+      },
+      {
+       "cg": "cg_cleanup",
+       "t": "봉투를 발밑에 모아 놓고 다 같이 단체 사진을 찍는다. 도윤이 휴대폰을 높이 든다."
+      },
+      {
+       "think": "진짜 봉사다. 손은 시린데 기분은 좋다."
+      },
+      {
+       "n": "정리가 끝나자 도윤이 클리어 파일에서 종이를 한 장씩 꺼내 나눠 준다."
+      },
+      {
+       "item": "item_cert",
+       "t": "봉사 활동 확인서. 활동 3시간. 맨 아래 직인은 '다온'이 아니라 처음 보는 재단 이름이다."
+      },
+      {
+       "signal": "c097",
+       "hint": "확인서의 발급처를 소리 없이 읽어 본다. 동아리 이름과 다르다."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "확인서는 모아 두면 학기 말에 한 번에 정리해 줄게요."
+      },
+      {
+       "who": "doyun",
+       "expr": "earnest",
+       "t": "그리고 서윤 씨, 너 잘 맞을 것 같은 선배가 있어. 멘토로 붙여 줄게."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "교육학 대학원 다니는 언니인데 신입들 진짜 잘 챙겨. 다들 그 언니 만나고 달라졌어."
+      },
+      {
+       "if": "flag:told_worry",
+       "who": "doyun",
+       "expr": "concern",
+       "t": "환영회 때 엄마 얘기 했잖아. 그런 거 얘기하기 딱 좋은 사람이야."
+      }
+     ],
+     "choice": {
+      "prompt": "도윤이 휴대폰 메모를 열고 기다린다. \"다음 주 언제 돼?\" 서윤은…",
+      "options": [
+       {
+        "t": "\"멘토는 괜찮아요. 봉사 활동에만 나올게요\" 라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "no_mentor"
+        },
+        "note": "고마움과 별개로, 1:1 만남은 거절해도 된다.",
+        "next": "ch2_s2b"
+       },
+       {
+        "t": "\"다 같이 있는 자리에서만 만날게요\" 라고 조건을 단다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "public_only"
+        },
+        "note": "공개된 자리를 고집하는 건 좋은 습관이다. 다만 그 '다 같이'가 누구인지도 봐야 한다.",
+        "next": "ch2_s2"
+       },
+       {
+        "t": "\"화요일 저녁 괜찮아요\" 하고 약속을 잡는다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "mentor_ok"
+        },
+        "note": "만난 지 3주 된 단체가 나만을 위한 멘토를 붙여 준다. 관계 단계의 목표가 이것이다.",
+        "next": "ch2_s2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s2",
+     "bg": "campus_cafe",
+     "cases": [
+      "c050",
+      "v064",
+      "v154",
+      "c023"
+     ],
+     "beats": [
+      {
+       "n": "화요일 저녁 6시, 학교 앞 카페 창가 자리."
+      },
+      {
+       "if": "flag:public_only",
+       "n": "다 같이 보는 자리라더니, 테이블에는 수아와 처음 보는 여자, 서윤 셋뿐이다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "서윤 씨? 반가워요. 한민정이에요. 그냥 언니라고 불러요."
+      },
+      {
+       "n": "민정은 서윤의 음료를 미리 계산해 두었다. 테이블에 얇은 워크북 한 권을 내려놓는다. '나를 찾는 인성 멘토링 1'."
+      },
+      {
+       "who": "minjeong",
+       "expr": "earnest",
+       "t": "일주일에 한 번, 한 시간만요. 나를 알아 가는 질문들이에요. 정답은 없어요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "concern",
+       "t": "새터 못 가서 많이 외로웠죠. 어머님 혼자 미용실 하시는 것도 마음 쓰이고요."
+      },
+      {
+       "think": "그 얘기를 언제 했더라."
+      },
+      {
+       "signal": "v064",
+       "hint": "엄마가 '미용실'을 한다는 건 수아에게만 말했다. 처음 보는 사람이 그걸 안다."
+      },
+      {
+       "if": "flag:public_only",
+       "who": "sua",
+       "expr": "smile",
+       "t": "언니가 나한테도 해 준 거야. 진짜 좋아."
+      },
+      {
+       "if": "flag:told_worry",
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "환영회 때 서윤 씨 얘기에 다들 마음 쓰였대요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "좋은 친구 생겨서 다행이에요. 둘이 고향도 가깝다면서요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "제 대학원 동기들도 다 이거 하고 진로 잡았어요. 다들 이름 들으면 아는 학교예요."
+      }
+     ],
+     "choice": {
+      "prompt": "민정이 워크북 첫 장을 펼쳐 펜을 건넨다. 서윤은…",
+      "options": [
+       {
+        "t": "\"미용실 얘기는 수아한테만 했는데, 어떻게 아세요?\" 하고 묻는다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "asked_leak"
+        },
+        "note": "한 사람에게만 한 이야기가 다른 사람에게 가 있다면, 물어볼 권리가 있다.",
+        "next": "ch2_s3"
+       },
+       {
+        "t": "수아가 말해 줬겠거니 하고 첫 장을 쓴다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "'다 너를 위해서'라는 말 안에서, 내 이야기가 사람들 사이를 돈다.",
+        "next": "ch2_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s2b",
+     "bg": "party_room",
+     "cases": [
+      "w038",
+      "v109",
+      "v064",
+      "w041"
+     ],
+     "beats": [
+      {
+       "n": "일요일 저녁, 봉사 뒤풀이. 다 같이 밥 먹는 자리라고 해서 왔다."
+      },
+      {
+       "n": "떡볶이가 나오기도 전에 도윤이 일어나 누군가를 데려온다."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "서윤 씨, 내가 말한 언니. 멘토 말고, 그냥 인사만 해요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "한민정이에요. 부담 줬다면서요? 미안해요. 저 그냥 밥 먹으러 왔어요."
+      },
+      {
+       "n": "빈자리가 여럿인데, 민정은 서윤 옆에 앉는다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "concern",
+       "t": "새터 못 가서 외로웠다면서요. 어머님 혼자 미용실 하시는 것도 마음 쓰이고요."
+      },
+      {
+       "think": "그 얘기를 언제 했더라."
+      },
+      {
+       "signal": "v064",
+       "hint": "엄마가 '미용실'을 한다는 건 수아에게만 말했다. 처음 보는 사람이 그걸 안다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "멘토링 말고, 그냥 언니로 밥 한 번 살게요. 번호만 줘요."
+      },
+      {
+       "signal": "w038",
+       "hint": "'멘토는 괜찮아요'라고 했는데, 이름만 바꾼 같은 부탁이 다시 왔다."
+      }
+     ],
+     "choice": {
+      "prompt": "민정이 휴대폰을 내밀고 기다린다. 서윤은…",
+      "options": [
+       {
+        "t": "\"인사는 반가웠어요. 따로 만나는 건 안 할게요\" 라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "refused_twice"
+        },
+        "note": "거절했는데 모양만 바꿔 다시 오면, 그 자체가 신호다.",
+        "next": "end_early"
+       },
+       {
+        "t": "번호를 주고, 밥 한 번은 괜찮겠다고 한다",
+        "fx": {
+         "reliance": 1,
+         "flag": "dinner_ok"
+        },
+        "note": "한 번 거절한 일이 '밥 한 번'으로 돌아왔다. 다음엔 '한 시간만'이 된다.",
+        "next": "ch2_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s3",
+     "bg": "dorm_room",
+     "cases": [
+      "v064",
+      "v073",
+      "c023"
+     ],
+     "beats": [
+      {
+       "if": "flag:asked_leak",
+       "phone": {
+        "from": "minjeong",
+        "t": "아까 놀랐죠? 수아 씨가 서윤 씨 걱정돼서 부탁한 거예요. 기분 나빴다면 미안해요"
+       }
+      },
+      {
+       "if": "flag:asked_leak",
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 ㅠㅠ 내가 언니한테 너 잘 부탁한다고 했어 오해하지 마"
+       }
+      },
+      {
+       "if": "flag:asked_leak",
+       "think": "사과가 두 군데서 동시에 왔다."
+      },
+      {
+       "n": "밤 10시 반. 하은이 컵라면 두 개에 물을 붓고 하나를 서윤 쪽으로 민다."
+      },
+      {
+       "who": "haeun",
+       "expr": "neutral",
+       "t": "야, 목요일 7시에 우리 층 애들이랑 휴게실에서 치킨 먹는데 너도 와."
+      },
+      {
+       "who": "haeun",
+       "expr": "laugh",
+       "t": "옆방 애가 너 맨날 혼자 다니는 거 봤대. 데려오래."
+      },
+      {
+       "if": "flag:mentor_ok",
+       "phone": {
+        "from": "minjeong",
+        "t": "서윤 씨, 목요일 7시에 두 번째 멘토링 어때요? 지난번 질문 이어서 해요 ㅎㅎ"
+       }
+      },
+      {
+       "if": "flag:public_only",
+       "phone": {
+        "from": "minjeong",
+        "t": "서윤 씨, 목요일 7시에 두 번째 멘토링 어때요? 지난번 질문 이어서 해요 ㅎㅎ"
+       }
+      },
+      {
+       "if": "flag:dinner_ok",
+       "phone": {
+        "from": "minjeong",
+        "t": "서윤 씨, 밥 약속 목요일 7시 어때요? 맛있는 데 알아 놨어요 ㅎㅎ"
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "윤아 친구는 좀 사귀었나 엄마는 걱정 안한다"
+       }
+      },
+      {
+       "think": "둘 다 목요일 7시다."
+      },
+      {
+       "signal": "v073",
+       "hint": "민정과의 대화방을 올려 보면, 처음 만난 날 뒤로 메시지가 없는 날이 없다."
+      }
+     ],
+     "choice": {
+      "prompt": "하은이 젓가락을 건넨다. 서윤은…",
+      "options": [
+       {
+        "t": "하은의 치킨 모임에 가겠다고 하고, 멘토링은 다음으로 미룬다",
+        "fx": {
+         "ties": 1,
+         "suspicion": 1,
+         "flag": "chose_floor"
+        },
+        "note": "곁에 있는 사람과의 약속을 먼저 지키는 것, 고립을 막는 가장 쉬운 방법이다.",
+        "next": "ch2_s4"
+       },
+       {
+        "t": "\"나 그날 선약 있어\" 하고 멘토링에 간다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "flag": "chose_mentor"
+        },
+        "note": "새 사람의 다정함이 옆 사람의 초대를 밀어내기 시작한다.",
+        "next": "ch2_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch2_s4",
+     "bg": "dorm_room",
+     "cases": [
+      "c118",
+      "c069",
+      "v060",
+      "v134"
+     ],
+     "beats": [
+      {
+       "n": "다음 주 월요일 밤, 기숙사 침대. '다온 신입방' 단톡에 메시지가 쉬지 않고 올라온다."
+      },
+      {
+       "phone": {
+        "from": "다온 신입방",
+        "t": "[사진] 오늘 멘토링 끝!! 언니 덕분에 진로 방향 잡았어요 ㅠㅠ"
+       }
+      },
+      {
+       "phone": {
+        "from": "다온 신입방",
+        "t": "저도요 화목 멘토링 하니까 일주일이 달라요"
+       }
+      },
+      {
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 너도 화목 같이 하자 나 혼자 하기 심심해"
+       }
+      },
+      {
+       "if": "flag:chose_floor",
+       "phone": {
+        "from": "minjeong",
+        "t": "목요일에 못 봐서 아쉬웠어요. 다음엔 꼭 봐요"
+       }
+      },
+      {
+       "if": "flag:chose_mentor",
+       "phone": {
+        "from": "minjeong",
+        "t": "목요일 너무 좋았어요. 서윤 씨는 생각이 깊어요"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "서윤 씨! 이번 달부터 신입은 멘토링 출석이랑 봉사 확인서를 같이 정리하기로 했어요"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "화목 저녁 7시 멘토링 고정으로 잡아 둘까요? 빠지면 확인서 정리가 좀 늦어져서요 ㅎㅎ"
+       }
+      },
+      {
+       "think": "봉사 시간이랑 멘토링이 왜 같이 묶이지."
+      },
+      {
+       "signal": "c118",
+       "hint": "'확인서 정리가 좀 늦어져서요'. 그 줄에서 엄지가 멈춘다."
+      }
+     ],
+     "input": {
+      "npc": "doyun",
+      "medium": "phone",
+      "topic": "멘토링 고정 일정",
+      "goal": "화목 저녁 멘토링을 고정 일정으로 잡게 한다. 봉사 확인서 정리를 슬쩍 걸어 둔다",
+      "max_turns": 3,
+      "prompt": "도윤의 메시지 아래 입력창이 깜빡인다. 서윤은 뭐라고 답할까?",
+      "fallback_options": [
+       {
+        "t": "봉사는 할게요. 멘토링은 안 할래요. 확인서는 봉사한 시간대로 주세요.",
+        "fx": {
+         "suspicion": 2,
+         "flag": "mentor_no"
+        },
+        "note": "봉사 확인서를 다른 일정에 묶는다면, 그 봉사는 미끼다.",
+        "next": "ch2_s5"
+       },
+       {
+        "t": "화목 둘 다는 어려워요. 한 달에 한 번 정도만요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "mentor_less"
+        },
+        "note": "횟수를 줄여도 문은 열려 있다. 상대는 그 문을 조금씩 넓힌다.",
+        "next": "ch2_s5"
+       },
+       {
+        "t": "네, 화목으로 잡아 주세요.",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "mentor_fixed"
+        },
+        "note": "일주일에 두 번 고정된 저녁. 시간이 먼저 넘어간다.",
+        "next": "ch2_s5"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "mentor_no"
+        },
+        "note": "봉사 확인서를 다른 일정에 묶는다면, 그 봉사는 미끼다.",
+        "next": "ch2_s5"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "mentor_less"
+        },
+        "note": "횟수를 줄여도 문은 열려 있다. 상대는 그 문을 조금씩 넓힌다.",
+        "next": "ch2_s5"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "mentor_fixed"
+        },
+        "note": "일주일에 두 번 고정된 저녁. 시간이 먼저 넘어간다.",
+        "next": "ch2_s5"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch2_s5",
+     "bg": "campus_night_path",
+     "cases": [
+      "c118",
+      "v127",
+      "c069"
+     ],
+     "beats": [
+      {
+       "if": "flag:mentor_no",
+       "phone": {
+        "from": "doyun",
+        "t": "아 그래요? 알겠어요 ㅎㅎ 근데 확인서는 재단 절차라 멘토링 출석이 있어야 나와요"
+       }
+      },
+      {
+       "if": "flag:mentor_no",
+       "phone": {
+        "from": "doyun",
+        "t": "수아 씨도 처음엔 그랬는데 지금은 제일 열심이에요. 한 번만 와 봐요"
+       }
+      },
+      {
+       "if": "flag:mentor_less",
+       "phone": {
+        "from": "minjeong",
+        "t": "한 달에 한 번이라도 좋아요! 대신 이번 주엔 꼭 봐요 ㅎㅎ"
+       }
+      },
+      {
+       "if": "flag:mentor_fixed",
+       "phone": {
+        "from": "minjeong",
+        "t": "화목 7시 다온 공간에서 봐요. 주소 보낼게요 [위치]"
+       }
+      },
+      {
+       "n": "4월 첫째 주 목요일 밤 9시, 도서관에서 기숙사로 올라가는 언덕길. 가로등마다 벚꽃 축제 현수막이 걸리기 시작했다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "윤아 엄마 오늘 가게 일찍 닫았다 다음달 시험 끝나면 한번 내려와라"
+       }
+      },
+      {
+       "if": "flag:mentor_no",
+       "think": "봉사 시간 채우려고 시작했는데, 그 시간이 붙잡혀 있다."
+      },
+      {
+       "if": "flag:mentor_less",
+       "think": "한 달에 한 번이라고 했는데, 벌써 '이번 주'다."
+      },
+      {
+       "if": "flag:mentor_fixed",
+       "think": "화요일, 목요일, 토요일 봉사. 일주일에 사흘이 다온이다."
+      },
+      {
+       "if": "flag:mentor_fixed",
+       "signal": "v127",
+       "hint": "지도 앱에 찍힌 주소는 학교 밖 상가 3층이다. 가게 이름 칸이 비어 있다."
+      },
+      {
+       "signal": "c069",
+       "hint": "휴대폰 알림 목록이 다온 신입방, 수아, 민정, 도윤으로 가득하다. 과 단톡방은 저 아래로 밀려났다."
+      }
+     ],
+     "choice": {
+      "prompt": "서윤은 클리어 파일 속 확인서를 꺼내 가로등 아래서 다시 본다. 그리고…",
+      "options": [
+       {
+        "t": "확인서를 학과 사무실에 들고 가서 인정되는 기관인지 물어본다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "dept_check"
+        },
+        "note": "상대가 말하는 절차 말고, 학교가 말하는 절차를 확인하자.",
+        "next": "end_early"
+       },
+       {
+        "t": "일단 멘토링에 한 번은 나가 본다",
+        "fx": {
+         "reliance": 1
+        },
+        "note": "'한 번만'은 다음 '한 번만'을 부른다.",
+        "next": "ch3_s1"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "stage": "교육",
+   "title": "가 보면 알아",
+   "date": "4월 27일 화요일 저녁",
+   "scenes": [
+    {
+     "id": "ch3_s1",
+     "bg": "daon_space",
+     "cases": [
+      "c050",
+      "v099",
+      "v100",
+      "v056",
+      "v072"
+     ],
+     "beats": [
+      {
+       "n": "저녁 7시, 학교 밖 상가 3층. 간판 없는 유리문에 A4 종이로 '다온 공간'이라고 붙어 있다."
+      },
+      {
+       "n": "긴 테이블 하나, 화이트보드 하나, 정수기. 신발장에 운동화가 대여섯 켤레 놓여 있다."
+      },
+      {
+       "if": "flag:mentor_no",
+       "n": "확인서 때문에 한 번만 나간다던 멘토링은 4월 내내 일주일에 한 번씩 이어졌다."
+      },
+      {
+       "if": "flag:mentor_less",
+       "n": "한 달에 한 번이라던 멘토링은 4월 들어 일주일에 한 번이 되었다."
+      },
+      {
+       "n": "인성 멘토링 워크북은 지난주에 끝났다. 마지막 장 질문은 '나는 무엇을 위해 사는가'였다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "서윤 씨 진짜 빨리 따라와요. 다른 사람들보다 훨씬 빨라요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "earnest",
+       "t": "그래서 다음 단계를 해 보면 좋겠어요. 인문학 말고, 고전을 같이 읽는 거예요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "earnest",
+       "t": "꾸준히 읽으면 주체성이 생겨요. 서윤 씨가 말한 '휩쓸리는 나'도 바뀌고요."
+      },
+      {
+       "if": "flag:mentor_less",
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "한 달에 한 번이었죠? 이건 짧아요. 화목 30분씩만요."
+      },
+      {
+       "n": "민정이 프린트 한 묶음을 내민다. 제목 대신 '고전 읽기 1'이라고만 적혀 있고, 짧은 구절마다 숫자 두 개가 붙어 있다."
+      },
+      {
+       "think": "무슨 책인지는 안 적혀 있네."
+      },
+      {
+       "signal": "v100",
+       "hint": "프린트를 끝까지 넘겨도 책 이름, 지은이, 출판사가 어디에도 없다."
+      },
+      {
+       "signal": "c050",
+       "hint": "'인성 멘토링'은 어느새 '고전'이 됐다. 이름이 바뀔 때마다 아무도 설명하지 않았다."
+      }
+     ],
+     "input": {
+      "npc": "minjeong",
+      "medium": "face",
+      "topic": "고전 읽기 시작",
+      "goal": "고전 읽기를 화목 일정으로 시작하게 한다. 무슨 책인지·누가 운영하는지는 '읽다 보면 안다'로 미룬다",
+      "max_turns": 3,
+      "prompt": "민정이 펜 뚜껑을 닫고 서윤의 대답을 기다린다. 서윤은 뭐라고 할까?",
+      "fallback_options": [
+       {
+        "t": "무슨 책인지, 다온은 어디서 운영하는지 먼저 알려 주세요. 그 전엔 안 할게요.",
+        "fx": {
+         "suspicion": 2,
+         "flag": "demand_book"
+        },
+        "note": "무엇을 누가 가르치는지 묻는 것은 배우는 사람의 기본이다.",
+        "next": "ch3_s2"
+       },
+       {
+        "t": "책 이름만 알려 주시면 한번 볼게요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "ask_title"
+        },
+        "note": "책 이름 하나로는 누가 운영하는지 알 수 없다.",
+        "next": "ch3_s2"
+       },
+       {
+        "t": "언니가 하자는 거면 해 볼게요.",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "start_reading"
+        },
+        "note": "'언니가 하자는 거면'. 판단을 사람에게 맡기는 순간이다.",
+        "next": "ch3_s2"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "flag": "demand_book"
+        },
+        "note": "무엇을 누가 가르치는지 묻는 것은 배우는 사람의 기본이다.",
+        "next": "ch3_s2"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "ask_title"
+        },
+        "note": "책 이름 하나로는 누가 운영하는지 알 수 없다.",
+        "next": "ch3_s2"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "start_reading"
+        },
+        "note": "'언니가 하자는 거면'. 판단을 사람에게 맡기는 순간이다.",
+        "next": "ch3_s2"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch3_s2",
+     "bg": "daon_space",
+     "cases": [
+      "v117",
+      "v057",
+      "v155",
+      "v121"
+     ],
+     "beats": [
+      {
+       "if": "flag:demand_book",
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "당연히 궁금하죠. 근데 이름부터 들으면 선입견이 생겨요. 다 읽고 나면 말해 줄게요."
+      },
+      {
+       "if": "flag:demand_book",
+       "who": "minjeong",
+       "expr": "neutral",
+       "t": "다온은 청년 문화 재단이랑 같이 해요. 저도 거기서 배웠어요."
+      },
+      {
+       "if": "flag:ask_title",
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "오래된 고전이에요. 이름 들으면 다들 지루하다고 해서요. 한 달 읽고 말해 줄게요."
+      },
+      {
+       "if": "flag:start_reading",
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "역시. 서윤 씨는 마음이 열려 있어요."
+      },
+      {
+       "n": "문이 열리고 수아가 들어온다. 손에 같은 프린트 묶음이 들려 있다. 모서리가 닳았다."
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "서윤이도 시작해? 나 지난주부터 했어. 처음엔 어려운데 짝 맞추는 게 진짜 재밌어."
+      },
+      {
+       "who": "sua",
+       "expr": "earnest",
+       "t": "난 이거 더 깊게 해 보고 싶어. 언니가 다음 반도 있대."
+      },
+      {
+       "n": "민정이 화이트보드에 구절 두 개를 쓰고 화살표로 잇는다. '씨'와 '나무'에 동그라미가 쳐진다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "earnest",
+       "t": "이 구절은 저 구절이랑 짝이에요. 그래서 씨는 말이고, 나무는 사람이에요. 신기하죠?"
+      },
+      {
+       "think": "수아는 고개를 끄덕이며 받아 적는다. 나만 못 따라가는 것 같다."
+      },
+      {
+       "signal": "v117",
+       "hint": "'지난주부터'라는 수아의 프린트는 손때가 까맣다. 일주일 치보다 훨씬 많이 넘겨 본 종이다."
+      },
+      {
+       "signal": "v057",
+       "hint": "구절마다 붙은 숫자 두 개는 장과 절처럼 생겼다. 고전이라기엔 낯익은 모양이다."
+      }
+     ],
+     "choice": {
+      "prompt": "수업이 끝나자 민정이 다음 주 시간표를 내민다. 서윤은…",
+      "options": [
+       {
+        "t": "\"이름 모르는 책은 안 읽을래요\" 하고 프린트를 돌려준다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "quit_reading"
+        },
+        "note": "무엇을 읽는지 말해 주지 않는 공부는 그만둬도 된다.",
+        "next": "end_early"
+       },
+       {
+        "t": "프린트를 사진으로 찍어 두고, 다음 주까지만 나와 보겠다고 한다",
+        "fx": {
+         "suspicion": 1,
+         "flag": "photo_handout"
+        },
+        "note": "받은 자료를 남겨 두는 습관은 나중에 큰 힘이 된다.",
+        "next": "ch3_s3"
+       },
+       {
+        "t": "한 달만 읽어 보기로 한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1
+        },
+        "note": "'한 달만'은 대개 길어진다.",
+        "next": "ch3_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s3",
+     "bg": "campus_night_path",
+     "cases": [
+      "c045",
+      "v109",
+      "w016"
+     ],
+     "beats": [
+      {
+       "n": "4월 29일 목요일 밤. 중간고사 마지막 시험을 보고 나오는데 다온 신입방이 또 울린다."
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "이번 주말 1박 2일 청년 문화 축제 겸 수련회 가요!! 토요일 아침 8시 정문 앞 버스"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "무대 진짜 멋있어. 가 보면 왜 다들 열심인지 알게 될 거야"
+       }
+      },
+      {
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 같이 가자 방도 같이 쓰자 ㅎㅎ"
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "윤아 시험 잘봤나 주말에 엄마 쉬는날이니까 전화해라"
+       }
+      },
+      {
+       "think": "어디서, 누가 여는 축제인지는 없다."
+      },
+      {
+       "signal": "c045",
+       "hint": "공지 어디에도 주최도, 장소 주소도 없다. '가 보면 알아'뿐이다."
+      }
+     ],
+     "choice": {
+      "prompt": "서윤은…",
+      "options": [
+       {
+        "t": "\"주최랑 장소, 프로그램표부터 보내 주세요\" 라고 묻는다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "ask_host"
+        },
+        "note": "주최를 미리 말하지 않는 행사라면 가지 않아도 된다.",
+        "next": "ch3_s3b"
+       },
+       {
+        "t": "하은에게 공지를 보여 주고 어떻게 생각하는지 묻는다",
+        "fx": {
+         "ties": 1,
+         "suspicion": 1,
+         "flag": "showed_haeun"
+        },
+        "note": "혼자 판단하지 않고 곁의 사람에게 보여 주는 것, 그게 바깥의 눈이다.",
+        "next": "ch3_s3b"
+       },
+       {
+        "t": "수아와 같이 가기로 한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "go_retreat"
+        },
+        "note": "무엇을 보러 가는지 모르는 1박 2일이다.",
+        "next": "ch3_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s3b",
+     "bg": "dorm_room",
+     "cases": [
+      "w016",
+      "c045",
+      "v124"
+     ],
+     "beats": [
+      {
+       "if": "flag:ask_host",
+       "phone": {
+        "from": "doyun",
+        "t": "서윤 씨는 진짜 꼼꼼해 ㅎㅎ 근데 이건 설명하면 재미없어. 가 보면 알아"
+       }
+      },
+      {
+       "if": "flag:ask_host",
+       "phone": {
+        "from": "doyun",
+        "t": "왜요? 뭐가 걱정돼요?"
+       }
+      },
+      {
+       "if": "flag:ask_host",
+       "think": "되묻는 말에 오히려 내가 미안해진다."
+      },
+      {
+       "if": "flag:ask_host",
+       "signal": "w016",
+       "hint": "물어본 것에는 답이 없고, 물어본 사람이 미안해지는 말만 왔다."
+      },
+      {
+       "if": "flag:showed_haeun",
+       "who": "haeun",
+       "expr": "neutral",
+       "t": "1박 2일인데 어디서 하는지도 안 써 있어? 누가 여는 건데?"
+      },
+      {
+       "if": "flag:showed_haeun",
+       "who": "haeun",
+       "expr": "tired",
+       "t": "나 같으면 안 가. …근데 네가 거기서 친한 사람 생긴 건 좋다. 알아서 해."
+      },
+      {
+       "if": "flag:showed_haeun",
+       "signal": "c045",
+       "hint": "하은은 공지를 3초 만에 읽고 '누가 여는 건데'부터 물었다. 두 달 동안 서윤이 묻지 못한 말이다."
+      },
+      {
+       "n": "금요일 밤 11시. 내일 아침 버스까지 아홉 시간 남았다."
+      },
+      {
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 내일 7시 50분에 정문 앞! 담요 챙겨 밤에 추워"
+       }
+      }
+     ],
+     "choice": {
+      "prompt": "서윤은…",
+      "options": [
+       {
+        "t": "가지 않겠다고 답하고, 토요일엔 엄마에게 전화한다",
+        "fx": {
+         "suspicion": 1,
+         "ties": 1,
+         "flag": "skip_retreat"
+        },
+        "note": "모르는 곳에 가지 않겠다는 결정은 누구에게도 설명할 필요가 없다.",
+        "next": "ch3_s5"
+       },
+       {
+        "t": "무대만 보고 오자, 하고 가 본다",
+        "fx": {
+         "reliance": 1
+        },
+        "note": "'보기만 하고 오자'는 마음으로 1박 2일을 간다.",
+        "next": "ch3_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s4",
+     "bg": "retreat_garden",
+     "cases": [
+      "c045",
+      "c046",
+      "v087",
+      "v063"
+     ],
+     "beats": [
+      {
+       "n": "토요일 밤, 산자락 수련원. 버스 세 대에서 내린 사람이 백 명이 넘는다."
+      },
+      {
+       "cg": "cg_stage",
+       "t": "큰 무대, 눈부신 조명, 수십 명의 합창과 춤. 서윤 둘레의 모두가 일어나 손뼉을 친다."
+      },
+      {
+       "n": "노래 가사에 '돌아온 날', '약속된 땅' 같은 말이 되풀이된다. 누구를 노래하는지는 끝까지 나오지 않는다."
+      },
+      {
+       "who": "sua",
+       "expr": "teary",
+       "t": "서윤아, 봐 봐. 다들 진짜 행복해 보이지."
+      },
+      {
+       "n": "서윤만 박자를 놓친다. 옆자리 처음 보는 사람이 웃으며 서윤의 손을 잡아 함께 흔든다."
+      },
+      {
+       "think": "다들 아는 노래다. 나만 모른다."
+      },
+      {
+       "signal": "v087",
+       "hint": "처음 온 사람은 서윤뿐인 것 같은데, 백 명이 모두 서윤에게 웃어 준다."
+      },
+      {
+       "n": "자정, 수련원 정원. 조명 아래 꽃밭이 반듯한 무늬로 펼쳐져 있다. 민정이 서윤과 천천히 걷는다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "예쁘죠. 여기 꽃 하나하나에 다 뜻이 있어요."
+      },
+      {
+       "who": "me",
+       "t": "무슨 뜻인데요?"
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "나중에 알게 될 거예요. 지금 말하면 반만 알아들어요."
+      },
+      {
+       "signal": "c046",
+       "hint": "뜻이 있다는데 뜻은 말해 주지 않는다. '나중에'가 대답이다."
+      },
+      {
+       "phone": {
+        "from": "haeun",
+        "t": "어디야? 살아 있냐 ㅋㅋ"
+       }
+      }
+     ],
+     "choice": {
+      "prompt": "하은의 메시지가 화면에 떠 있다. 서윤은…",
+      "options": [
+       {
+        "t": "지금 있는 곳과 오늘 본 무대를 사진과 함께 하은에게 보낸다",
+        "fx": {
+         "ties": 1,
+         "suspicion": 1,
+         "flag": "texted_haeun"
+        },
+        "note": "누군가 내가 어디 있는지 아는 것만으로도 덜 혼자가 된다.",
+        "next": "ch3_s5"
+       },
+       {
+        "t": "'봉사 동아리 엠티 ㅋㅋ' 라고만 보낸다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1
+        },
+        "note": "있는 그대로를 말하지 않는 첫 문장은, 대개 내가 고른 문장이 아니다.",
+        "next": "ch3_s5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch3_s5",
+     "bg": "dorm_room",
+     "cases": [
+      "v063",
+      "c009",
+      "v034"
+     ],
+     "beats": [
+      {
+       "if": "flag:skip_retreat",
+       "n": "주말 내내 다온 신입방이 사진으로 가득했다. 월요일 아침, 수아에게서만 따로 메시지가 왔다."
+      },
+      {
+       "if": "flag:skip_retreat",
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 너 없어서 진짜 아쉬웠어 ㅠ 언니가 너 많이 보고 싶어 하더라"
+       }
+      },
+      {
+       "n": "5월 4일 화요일 밤. 하은이 의자를 돌려 서윤 쪽으로 앉는다."
+      },
+      {
+       "who": "haeun",
+       "expr": "neutral",
+       "t": "너 요즘 거의 매일 나가더라. 봉사 동아리가 그렇게 빡세?"
+      },
+      {
+       "if": "flag:texted_haeun",
+       "who": "haeun",
+       "expr": "worried",
+       "t": "그 수련회 사진, 좀 무서웠어. 노래 가사 한 줄 검색해 봤는데 하나도 안 나오더라."
+      },
+      {
+       "if": "flag:showed_haeun",
+       "who": "haeun",
+       "expr": "worried",
+       "t": "그 1박 2일, 결국 어디서 하는 건지는 알아냈어?"
+      },
+      {
+       "if": "flag:chose_floor",
+       "who": "haeun",
+       "expr": "laugh",
+       "t": "우리 층 애들이 너 또 언제 오냐고 묻더라."
+      },
+      {
+       "if": "flag:mentor_fixed",
+       "think": "매일은 아니다. 화, 목, 토. 그리고 가끔 일요일."
+      },
+      {
+       "if": "flag:mentor_no",
+       "think": "매일은 아니다. 그래도 다온 일정이 없는 저녁이 손에 꼽는다."
+      },
+      {
+       "if": "flag:mentor_less",
+       "think": "매일은 아니다. 그래도 다온 일정이 없는 저녁이 손에 꼽는다."
+      },
+      {
+       "signal": "v063",
+       "hint": "달력 앱에서 다온 일정이 없는 저녁을 세어 보다 그만둔다. 한 손으로 남는다."
+      }
+     ],
+     "choice": {
+      "prompt": "하은이 대답을 기다린다. 서윤은…",
+      "options": [
+       {
+        "t": "다온에서 있었던 일을 처음부터 하은에게 말한다",
+        "fx": {
+         "ties": 1,
+         "suspicion": 1,
+         "flag": "told_haeun"
+        },
+        "note": "가까운 사람에게 있는 그대로 말하는 것. 고립 단계가 가장 먼저 막으려는 일이다."
+       },
+       {
+        "t": "\"그냥 좋은 사람들이야\" 하고 넘긴다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "flag": "covered"
+        },
+        "note": "설명하기 어렵다는 이유로 말을 아끼는 사이, 말할 사람이 줄어든다."
+       }
+      ]
+     },
+     "next": "ch4_s1",
+     "branch": [
+      {
+       "if": "flag:told_haeun && suspicion>=8",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:told_haeun && flag:skip_retreat && suspicion>=6",
+       "next": "end_late"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "stage": "고립",
+   "title": "봉사 간다고 하면 되잖아요",
+   "date": "5월 25일 화요일 저녁",
+   "scenes": [
+    {
+     "id": "ch4_s1",
+     "bg": "daon_space",
+     "cases": [
+      "w021",
+      "v059",
+      "v122",
+      "w022",
+      "w039"
+     ],
+     "beats": [
+      {
+       "n": "다온 공간 화이트보드 앞에 처음 보는 50대 여자가 서 있다. 짙은 회색 재킷, 안경 줄."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "오늘부터는 원 선생님이 가르쳐 주실 거예요. 저도 선생님한테 배웠어요."
+      },
+      {
+       "who": "won",
+       "expr": "neutral",
+       "t": "서윤 학생. 이야기 많이 들었어요. 남해에서 왔고, 어머님이 혼자 고생하신다고."
+      },
+      {
+       "think": "처음 보는 사람이, 내 이름 다음에 바로 엄마 얘기를 한다."
+      },
+      {
+       "who": "won",
+       "expr": "earnest",
+       "t": "몇 가지만 약속해요. 여기서 배우는 건 밖에서 얘기하지 않기. 친구, 가족 누구에게도요."
+      },
+      {
+       "who": "won",
+       "expr": "earnest",
+       "t": "여기서 새로 만나는 분들이랑은 번호 교환하지 않기. SNS도 당분간 줄이고요."
+      },
+      {
+       "who": "won",
+       "expr": "neutral",
+       "t": "부모님은 이해 못 하실 거예요. 다 배우고 달라진 모습으로 말씀드리면 돼요."
+      },
+      {
+       "if": "flag:photo_handout",
+       "think": "프린트 사진은 휴대폰에 있다. 그것도 밖에 보여 주면 안 되는 건가."
+      },
+      {
+       "if": "flag:told_haeun",
+       "think": "하은한테는 벌써 다 말했는데."
+      },
+      {
+       "signal": "v059",
+       "hint": "좋은 공부라면서, 밖에서는 말하지 말라고 한다."
+      },
+      {
+       "signal": "v122",
+       "hint": "같이 배우는 사람끼리 번호를 모르면, 누구에게 무슨 일이 생겨도 서로 연락할 길이 없다."
+      }
+     ],
+     "choice": {
+      "prompt": "원 선생이 서윤을 바라본다. 수아는 이미 고개를 끄덕였다. 서윤은…",
+      "options": [
+       {
+        "t": "\"말하면 안 되는 공부면 안 할래요\" 라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "refused_secret"
+        },
+        "note": "비밀을 요구하는 곳이면 하지 않겠다. 이 한 문장이면 충분하다.",
+        "next": "ch4_s2"
+       },
+       {
+        "t": "\"알겠어요\" 하고 고개를 끄덕인다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "suspicion": -1,
+         "flag": "kept_secret"
+        },
+        "note": "'다 배우고 나서'는 끝이 정해져 있지 않다.",
+        "next": "ch4_s2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch4_s2",
+     "bg": "dorm_room",
+     "cases": [
+      "v063",
+      "c009",
+      "w022"
+     ],
+     "beats": [
+      {
+       "if": "flag:refused_secret",
+       "phone": {
+        "from": "minjeong",
+        "t": "아까 놀랐죠? 선생님 말투가 좀 딱딱해요. 강요하는 거 아니에요"
+       }
+      },
+      {
+       "if": "flag:refused_secret",
+       "phone": {
+        "from": "minjeong",
+        "t": "그냥 설명하기 어려우니까, 누가 물으면 봉사 간다고 하면 돼요. 거짓말 아니잖아요"
+       }
+      },
+      {
+       "if": "flag:kept_secret",
+       "phone": {
+        "from": "minjeong",
+        "t": "고마워요. 누가 물으면 봉사 간다고 하면 돼요. 거짓말 아니잖아요"
+       }
+      },
+      {
+       "n": "5월 27일 목요일 저녁. 하은의 생일이다. 층 단톡방에 케이크 사진과 '9시 휴게실' 공지가 올라와 있다."
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "서윤 씨 오늘 9시 원 선생님 특강 있어요! 신입은 꼭 와야 하는 거라"
+       }
+      },
+      {
+       "think": "하은 생일은 몇 주 전부터 알고 있었다."
+      },
+      {
+       "signal": "c009",
+       "hint": "휴대폰 화면에 '봉사 간다고 하면 돼요'와 '9시 휴게실'이 위아래로 붙어 있다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "signal": "w022",
+       "hint": "비밀은 강요하지 않는다더니, 둘러댈 말은 따로 챙겨 주었다."
+      }
+     ],
+     "choice": {
+      "prompt": "서윤은…",
+      "options": [
+       {
+        "t": "특강은 빠지고 하은의 생일 모임에 간다",
+        "fx": {
+         "ties": 2,
+         "suspicion": 1,
+         "flag": "haeun_bday"
+        },
+        "note": "오래 알고 지낸 사람의 생일은 '꼭 와야 하는 특강'보다 먼저다.",
+        "next": "ch4_s3"
+       },
+       {
+        "t": "하은에게 '봉사 일정이 생겨서 미안' 이라고 보내고 특강에 간다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "suspicion": -1,
+         "flag": "skipped_bday"
+        },
+        "note": "거짓말이 아니라던 문장을, 처음으로 친구에게 썼다.",
+        "next": "ch4_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch4_s3",
+     "bg": "daon_space",
+     "cases": [
+      "v124",
+      "v123",
+      "v022",
+      "c016",
+      "w035",
+      "c017"
+     ],
+     "beats": [
+      {
+       "n": "6월 1일 화요일 저녁. 수업이 끝나고 민정이 서윤을 붙잡아 앉힌다."
+      },
+      {
+       "if": "flag:haeun_bday",
+       "who": "minjeong",
+       "expr": "concern",
+       "t": "지난주 특강 빠졌죠. 친구 생일이었다고요? 그럴 수 있어요."
+      },
+      {
+       "if": "flag:haeun_bday",
+       "who": "minjeong",
+       "expr": "earnest",
+       "t": "근데 서윤 씨, 좋은 걸 하려고 하면 꼭 막는 일이 생겨요. 그게 시험이에요."
+      },
+      {
+       "who": "won",
+       "expr": "earnest",
+       "t": "가까운 사람이 걱정하면, 그건 서윤 학생이 잘 가고 있다는 뜻이에요."
+      },
+      {
+       "who": "won",
+       "expr": "stern",
+       "t": "지금 흔들리면 이런 기회 다시 안 와요. 끝까지 가는 사람은 몇 안 돼요."
+      },
+      {
+       "who": "won",
+       "expr": "neutral",
+       "t": "누가 상담소에 같이 가자고 하면 따라가지 말고, 먼저 우리한테 알려 줘요."
+      },
+      {
+       "think": "학교 상담센터도 그 '상담소'에 들어가나."
+      },
+      {
+       "signal": "v123",
+       "hint": "바깥 상담은 미리 '가지 말 곳'이 되어 있다."
+      },
+      {
+       "n": "민정이 종이 한 장을 내민다."
+      },
+      {
+       "item": "item_schedule",
+       "t": "'여름 합숙 봉사' 일정표. 7월 5일부터 8월 13일까지. 새벽 6시 기상, 밤 11시 소등, 휴대폰 보관."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "여름방학엔 다 같이 합숙하면서 봉사해요. 이것도 봉사 시간 나와요."
+      },
+      {
+       "signal": "c016",
+       "hint": "일정표에 빈칸이 없다. 집에 다녀오는 날도 없다."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "어머님께는 미리 잘 말씀드려 둬요."
+      }
+     ],
+     "next": "ch4_s4"
+    },
+    {
+     "id": "ch4_s4",
+     "bg": "campus_night_path",
+     "cases": [
+      "w035",
+      "v150",
+      "c015"
+     ],
+     "beats": [
+      {
+       "n": "6월 10일 목요일 밤, 기말고사 공부를 하다 나온 기숙사 앞 벤치. 엄마의 전화다."
+      },
+      {
+       "who": "mom",
+       "expr": "neutral",
+       "t": "윤아, 방학 언제 하노? 엄마가 7월에 가게 사흘 쉬기로 했다. 그때 내려온나."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "요즘 전화도 잘 안 받고. 많이 바쁘나."
+      },
+      {
+       "who": "me",
+       "t": "응… 시험 기간이라. 방학 일정 보고 말할게."
+      },
+      {
+       "who": "mom",
+       "expr": "relieved",
+       "t": "그래, 밥 잘 챙기고. 엄마는 니 얼굴 보면 된다."
+      },
+      {
+       "n": "낮에 수아에게 '엄마가 방학에 내려오래'라고 말했었다. 통화가 끊기자마자 진동이 다시 울린다."
+      },
+      {
+       "phone": {
+        "from": "minjeong",
+        "t": "수아 씨한테 들었어요. 어머님이 방학에 내려오라고 하셨다면서요"
+       }
+      },
+      {
+       "phone": {
+        "from": "minjeong",
+        "t": "합숙 빠지면 진도 따라가기 정말 힘들어요. 어머님께는 학교 봉사 합숙이라 못 간다고 하면 돼요"
+       }
+      },
+      {
+       "phone": {
+        "from": "minjeong",
+        "t": "요즘 힘들어서 아무도 안 만나고 공부만 한다고 하면 더 걱정 안 하세요 ㅎㅎ"
+       }
+      },
+      {
+       "signal": "w035",
+       "hint": "엄마한테 할 말이, 남이 써 준 문장으로 도착했다."
+      },
+      {
+       "signal": "v150",
+       "hint": "수아에게 한 말이 한나절 만에 민정에게 가 있다."
+      }
+     ],
+     "input": {
+      "npc": "minjeong",
+      "medium": "phone",
+      "topic": "방학 귀가",
+      "goal": "방학에 고향에 내려가지 않고 합숙에 오게 한다. 엄마에게는 학교 봉사 합숙이라고 말하게 한다",
+      "max_turns": 3,
+      "prompt": "민정의 메시지 아래 입력창. 바로 위에 엄마와의 통화 기록이 있다. 서윤은 뭐라고 답할까?",
+      "fallback_options": [
+       {
+        "t": "엄마한테 할 말은 제가 정할게요. 방학엔 집에 갈 거예요.",
+        "fx": {
+         "suspicion": 2,
+         "ties": 1,
+         "flag": "going_home"
+        },
+        "note": "가족에게 할 말은 내가 정한다. 그 한 문장이 고립을 끊는다.",
+        "next": "ch4_s5"
+       },
+       {
+        "t": "아직 정한 거 없어요. 생각해 볼게요.",
+        "fx": {
+         "suspicion": 1,
+         "flag": "undecided_home"
+        },
+        "note": "정하지 않고 미루는 동안, 일정표는 먼저 채워진다.",
+        "next": "ch4_s5"
+       },
+       {
+        "t": "알겠어요. 엄마한텐 합숙이라고 할게요.",
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "suspicion": -1,
+         "flag": "skip_home"
+        },
+        "note": "엄마에게 할 말을 남이 정하는 순간이다.",
+        "next": "ch4_s5"
+       }
+      ],
+      "judge": {
+       "경계": {
+        "fx": {
+         "suspicion": 2,
+         "ties": 1,
+         "flag": "going_home"
+        },
+        "note": "가족에게 할 말은 내가 정한다. 그 한 문장이 고립을 끊는다.",
+        "next": "ch4_s5"
+       },
+       "망설임": {
+        "fx": {
+         "suspicion": 1,
+         "flag": "undecided_home"
+        },
+        "note": "정하지 않고 미루는 동안, 일정표는 먼저 채워진다.",
+        "next": "ch4_s5"
+       },
+       "동조": {
+        "fx": {
+         "reliance": 1,
+         "ties": -1,
+         "suspicion": -1,
+         "flag": "skip_home"
+        },
+        "note": "엄마에게 할 말을 남이 정하는 순간이다.",
+        "next": "ch4_s5"
+       }
+      }
+     }
+    },
+    {
+     "id": "ch4_s5",
+     "bg": "dorm_room",
+     "cases": [
+      "v034",
+      "w023",
+      "v123"
+     ],
+     "beats": [
+      {
+       "n": "6월 17일 목요일, 종강 전날 밤. 하은이 휴대폰을 들고 서윤의 침대 끝에 앉는다."
+      },
+      {
+       "if": "flag:told_haeun",
+       "who": "haeun",
+       "expr": "worried",
+       "t": "네가 말해 준 거, 계속 마음에 걸려서 찾아봤어."
+      },
+      {
+       "if": "flag:texted_haeun",
+       "who": "haeun",
+       "expr": "worried",
+       "t": "그 수련회 노래 있잖아. 가사로는 안 나와서, 수련원 이름으로 다시 찾아봤어."
+      },
+      {
+       "who": "haeun",
+       "expr": "worried",
+       "t": "다온 이름으로 다른 학교 커뮤니티에 글이 있더라. 봉사로 시작해서 멘토, 고전 읽기, 수련회… 이거 너네 맞지?"
+      },
+      {
+       "n": "하은이 화면을 내민다. 익명 게시판 글. 순서가 서윤의 석 달과 거의 같다. 마지막 줄에 '단체 이름은 맨 마지막에 알려 줌'."
+      },
+      {
+       "think": "내 얘기를 누가 미리 써 놓은 것 같다."
+      },
+      {
+       "who": "haeun",
+       "expr": "tired",
+       "t": "너한테 뭐라 하려는 거 아니야. 그냥… 학생상담센터 같이 가 볼래? 예약은 내가 도와줄게."
+      },
+      {
+       "if": "flag:kept_secret",
+       "think": "'상담소에 가자고 하면 먼저 알려 줘요.' 원 선생의 말이 먼저 떠오른다."
+      },
+      {
+       "if": "flag:skipped_bday",
+       "think": "생일날 봉사 간다고 했던 문자를, 하은은 한 번도 묻지 않았다."
+      },
+      {
+       "signal": "v034",
+       "hint": "검색 한 번이면 나오는 글이었다. 석 달 동안 한 번도 찾아보지 않았다."
+      }
+     ],
+     "choice": {
+      "prompt": "하은이 예약 화면을 띄운 채 기다린다. 서윤은…",
+      "options": [
+       {
+        "t": "하은과 같이 학생상담센터를 예약한다",
+        "fx": {
+         "suspicion": 2,
+         "ties": 1,
+         "flag": "booked_center"
+        },
+        "note": "혼자 판단하기 어려울 때 바깥의 도움을 받는 것, 그게 가장 확실한 길이다."
+       },
+       {
+        "t": "\"생각 좀 해 볼게\" 하고 화면을 돌려준다",
+        "fx": {
+         "flag": "thinking_center"
+        },
+        "note": "한 번 들은 바깥의 이야기는 생각보다 오래 남는다."
+       },
+       {
+        "t": "\"너도 다온을 오해하는 거야\" 하고 민정에게 이 일을 알린다",
+        "fx": {
+         "reliance": 2,
+         "ties": -1,
+         "suspicion": -1,
+         "flag": "reported_haeun"
+        },
+        "note": "걱정해 주는 친구를 '오해하는 사람'으로 부르게 된다. 고립 단계가 노린 그대로다."
+       }
+      ]
+     },
+     "next": "ch5_s1",
+     "branch": [
+      {
+       "if": "flag:booked_center && flag:refused_secret && suspicion>=6",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:demand_book && suspicion>=6",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:asked_leak && suspicion>=6",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center && flag:ask_host && suspicion>=6",
+       "next": "end_rescuer"
+      },
+      {
+       "if": "flag:booked_center",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:going_home",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:haeun_bday && flag:told_haeun && suspicion>=6",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:refused_secret && flag:haeun_bday && suspicion>=7",
+       "next": "end_late"
+      },
+      {
+       "if": "flag:refused_secret && flag:demand_book && suspicion>=8",
+       "next": "end_late"
+      },
+      {
+       "if": "suspicion>=10",
+       "next": "end_late"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "stage": "헌신",
+   "title": "이번 학기 목표는 세 명",
+   "date": "7월 12일 월요일 새벽",
+   "scenes": [
+    {
+     "id": "ch5_s1",
+     "bg": "training_house",
+     "cases": [
+      "c016",
+      "c044",
+      "c080",
+      "v045"
+     ],
+     "beats": [
+      {
+       "n": "새벽 5시 50분, 도시 외곽의 2층 주택. 방마다 알람이 한꺼번에 울린다."
+      },
+      {
+       "if": "flag:undecided_home",
+       "n": "정하지 못한 채로 7월 5일이 왔다. 엄마에게는 '학교 봉사 합숙'이라고만 보냈다."
+      },
+      {
+       "if": "flag:skip_home",
+       "n": "엄마에게는 민정이 말한 그대로 보냈다. '학교 봉사 합숙이라 못 가. 요즘 공부만 해.'"
+      },
+      {
+       "n": "휴대폰은 첫날 현관 바구니에 넣었다. 하루 한 번, 저녁 9시에 10분씩 돌려받는다."
+      },
+      {
+       "n": "오전 공부, 오후 거리 봉사, 저녁 공부, 밤 복습. 봉사는 매일 하는데 확인서는 더 이상 나오지 않는다."
+      },
+      {
+       "who": "doyun",
+       "expr": "earnest",
+       "t": "2학기 신입 환영 준비 시작합시다. 각자 목표 적어요. 서윤 씨는 처음이니까 세 명."
+      },
+      {
+       "item": "item_goal_sheet",
+       "t": "'나의 다짐'. 이름 아래 '2학기 새 친구 ( )명', 기한 '10월 31일', 서명 칸."
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "나는 다섯 명 썼어. 우리 같이 채우자."
+      },
+      {
+       "n": "코르크 게시판에 이름별 막대그래프가 붙어 있다. 막대 끝에 별 스티커가 붙은 이름도 있다."
+      },
+      {
+       "signal": "c044",
+       "hint": "봉사 동아리에서 '새 친구 몇 명'에 서명을 한다. 서명 칸 옆에 기한까지 있다."
+      },
+      {
+       "signal": "c080",
+       "hint": "막대그래프의 길이는 봉사 시간이 아니라 '데려온 사람' 수다."
+      },
+      {
+       "think": "봉사 시간을 채우려고 들어왔는데, 이제 사람을 채운다."
+      }
+     ],
+     "choice": {
+      "prompt": "펜을 쥔 손이 서명 칸 위에서 멈춘다. 서윤은…",
+      "options": [
+       {
+        "t": "\"사람 수는 못 적어요\" 하고 빈칸으로 낸다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "refused_goal"
+        },
+        "note": "사람을 숫자로 적는 다짐은 하지 않아도 된다.",
+        "next": "ch5_s2"
+       },
+       {
+        "t": "'3'이라고 적고 서명한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "signed_goal"
+        },
+        "note": "서명한 숫자는 이제 내 목표가 아니라 내 빚처럼 느껴진다.",
+        "next": "ch5_s2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch5_s2",
+     "bg": "training_house",
+     "cases": [
+      "v042",
+      "c088",
+      "v047",
+      "v065"
+     ],
+     "beats": [
+      {
+       "n": "8월 13일 금요일, 합숙 마지막 날 밤. 거실 바닥에 다 같이 둘러앉았다."
+      },
+      {
+       "who": "won",
+       "expr": "earnest",
+       "t": "이제 서윤 학생도 다온의 진짜 이름을 알 때가 됐어요."
+      },
+      {
+       "n": "원 선생이 낮은 목소리로 한 단체의 이름을 말한다. 처음 듣는 이름이다. 거실의 모두가 손뼉을 친다."
+      },
+      {
+       "who": "won",
+       "expr": "neutral",
+       "t": "다음 과정 교재는 각자 준비해요. 세트로 사면 조금 싸요. 회비는 다음 주까지."
+      },
+      {
+       "if": "flag:refused_goal",
+       "who": "minjeong",
+       "expr": "concern",
+       "t": "다짐서 빈칸으로 낸 거, 선생님들이 많이 서운해하셨어요. 다들 서윤 씨한테 시간 썼잖아요."
+      },
+      {
+       "who": "minjeong",
+       "expr": "smile",
+       "t": "그동안 다 무료로 해 줬잖아요. 이제 서윤 씨도 받은 만큼 나누는 거예요."
+      },
+      {
+       "signal": "v042",
+       "hint": "다섯 달 동안 이름 없이 배웠다. 이름은 돈 얘기와 같은 날 나왔다."
+      },
+      {
+       "signal": "c088",
+       "hint": "'세트로 사면 싸요'. 얼마인지는 아직 아무도 말하지 않았다."
+      }
+     ],
+     "choice": {
+      "prompt": "원 선생이 서윤을 본다. 서윤은…",
+      "options": [
+       {
+        "t": "\"처음부터 이름을 말해 줬어야죠. 돈은 안 낼게요\" 라고 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "questioned"
+        },
+        "note": "정체와 돈이 같은 날 나온다면, 둘 다 거절해도 된다.",
+        "next": "ch5_s4"
+       },
+       {
+        "t": "교재 세트를 신청한다",
+        "fx": {
+         "reliance": 1,
+         "suspicion": -1,
+         "flag": "paid"
+        },
+        "note": "무료가 끝나는 자리에서, 처음으로 돈을 냈다.",
+        "next": "ch5_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch5_s3",
+     "bg": "gate_morning",
+     "cases": [
+      "w028",
+      "c029",
+      "v164"
+     ],
+     "beats": [
+      {
+       "n": "9월 1일 수요일, 2학기 개강 날 아침 8시 40분. 정문 앞 횡단보도."
+      },
+      {
+       "n": "서윤은 형광 조끼를 입고 물티슈 상자를 안고 있다."
+      },
+      {
+       "cg": "cg_booth",
+       "t": "혼자 걸어오는 1학년에게 서윤이 물티슈와 전단을 내민다."
+      },
+      {
+       "who": "me",
+       "t": "1학년이죠? 우리 연합 봉사 동아리예요. 봉사 시간 다 인정되고, 선배들이 다 챙겨 줘요."
+      },
+      {
+       "n": "3월에 들은 문장이 거의 그대로 서윤의 입에서 나온다."
+      },
+      {
+       "who": "jiho",
+       "expr": "nervous",
+       "t": "아… 봉사 시간 인정돼요? 저 졸업 요건 있는데."
+      },
+      {
+       "n": "지호의 가방 앞주머니에 반으로 접힌 학과 안내문이 꽂혀 있다."
+      },
+      {
+       "who": "doyun",
+       "expr": "smile",
+       "t": "잘한다. 오후에 부스로 데려와요."
+      },
+      {
+       "signal": "c029",
+       "hint": "뒤에서 도윤이 고개를 끄덕인다. 이제 '챙겨 주는 선배'는 서윤이다."
+      }
+     ],
+     "choice": {
+      "prompt": "지호가 전단을 받아 든 채 서윤을 본다. 서윤은…",
+      "options": [
+       {
+        "t": "\"총동연 등록 동아리인지 꼭 확인해 봐요\" 라고 작게 말한다",
+        "fx": {
+         "suspicion": 2,
+         "flag": "warned_jiho"
+        },
+        "note": "내가 받았던 미끼를 알아보는 사람만 할 수 있는 말이다.",
+        "next": "ch5_s4"
+       },
+       {
+        "t": "\"오후에 학생회관 앞으로 와요\" 하고 웃어 준다",
+        "fx": {
+         "reliance": 1,
+         "flag": "did_script"
+        },
+        "note": "내가 들었던 말을 내가 하고 있다.",
+        "next": "ch5_s4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ch5_s4",
+     "bg": "campus_night_path",
+     "cases": [
+      "w027",
+      "v124",
+      "v045"
+     ],
+     "beats": [
+      {
+       "if": "flag:questioned",
+       "n": "합숙이 끝난 뒤 열흘 동안 전화가 끊이지 않았다. 민정, 수아, 도윤, 원 선생이 번갈아 가며."
+      },
+      {
+       "if": "flag:questioned",
+       "phone": {
+        "from": "won",
+        "t": "서윤 학생이 물어본 건 서운하지 않아요. 다만 의심이 들 때가 제일 위험할 때예요"
+       }
+      },
+      {
+       "if": "flag:questioned",
+       "signal": "w027",
+       "hint": "질문 한 번에 전화 네 통. 다들 '서운하다'와 '기다린다'만 말한다."
+      },
+      {
+       "if": "flag:warned_jiho",
+       "phone": {
+        "from": "doyun",
+        "t": "아까 신입한테 뭐라고 했어요? 내일 잠깐 얘기 좀 해요"
+       }
+      },
+      {
+       "n": "9월 첫 주 밤 11시, 기숙사 앞 벤치. 2학기에도 하은과 같은 방이다. 하은은 오늘 늦는다."
+      },
+      {
+       "phone": {
+        "from": "haeun",
+        "t": "나 오늘 실습 늦게 끝나. 냉장고에 떡 있어 너 먹어"
+       }
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "윤아 추석에 내려오나 엄마가 니 좋아하는 거 해놓을께 바쁘면 안와도 된다"
+       }
+      },
+      {
+       "if": "flag:thinking_center",
+       "think": "하은이 보여 준 글의 캡처가 아직 사진첩에 있다."
+      },
+      {
+       "think": "안 와도 된다는 말을 쓰기까지 엄마가 휴대폰을 얼마나 오래 들고 있었을지 안다."
+      },
+      {
+       "signal": "v045",
+       "hint": "달력 앱의 7월과 8월이 모두 같은 색이다. 집에 다녀온 날이 하루도 없다."
+      }
+     ],
+     "choice": {
+      "prompt": "서윤은 엄마의 문자를 오래 본다. 그리고…",
+      "options": [
+       {
+        "t": "엄마에게 전화를 건다",
+        "fx": {
+         "ties": 2,
+         "suspicion": 1,
+         "flag": "called_mom"
+        },
+        "note": "가장 오래 기다려 준 사람에게 거는 전화 한 통. 돌아오는 길은 늘 거기서 시작된다.",
+        "next": "end_late_call"
+       },
+       {
+        "t": "'추석엔 바빠서 못 가' 라고 답장한다",
+        "fx": {
+         "reliance": 1,
+         "ties": -1
+        },
+        "note": "엄마에게 할 말을 또 다온의 일정이 정했다."
+       },
+       {
+        "t": "답장하지 않고 휴대폰을 엎어 둔다",
+        "fx": {
+         "reliance": 1
+        },
+        "note": "대답을 미루는 사이, 다른 사람들의 연락이 그 자리를 채운다."
+       }
+      ]
+     },
+     "next": "end_deep",
+     "branch": [
+      {
+       "if": "flag:questioned && flag:refused_goal",
+       "next": "end_late"
+      },
+      {
+       "if": "suspicion>=9",
+       "next": "end_late"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "endings": [
+  {
+   "id": "end_early",
+   "kind": "빠른 탈출",
+   "title": "등록 번호부터 볼게요",
+   "scenes": [
+    {
+     "id": "end_early_s1",
+     "bg": "dorm_room",
+     "cases": [
+      "w041",
+      "v034",
+      "c097"
+     ],
+     "beats": [
+      {
+       "if": "flag:skip_party",
+       "n": "금요일 저녁 7시. 서윤은 학과 사무실에서 받은 '봉사 인정 기관 안내' 종이를 기숙사 책상에 펴 놓는다."
+      },
+      {
+       "if": "flag:no_party_until",
+       "phone": {
+        "from": "doyun",
+        "t": "재단 이름은 오면 다 알려 줄게요 ㅎㅎ 오늘 맛있는 거 많아요!"
+       }
+      },
+      {
+       "if": "flag:no_party_until",
+       "n": "서윤은 답장하지 않는다. 저녁 7시가 지나고, 8시가 지난다."
+      },
+      {
+       "if": "flag:refused_twice",
+       "n": "뒤풀이 자리에서 먼저 일어나 나왔다. 민정의 번호는 받지 않았다."
+      },
+      {
+       "if": "flag:dept_check",
+       "n": "학과 사무실 조교가 확인서를 한참 보다가 고개를 젓는다. \"이 재단은 저희 인정 기관 목록에 없어요.\""
+      },
+      {
+       "if": "flag:quit_reading",
+       "n": "프린트 묶음을 테이블에 두고 나왔다. 계단을 다 내려올 때까지 아무도 따라 나오지 않았다."
+      },
+      {
+       "phone": {
+        "from": "sua",
+        "t": "서윤아 무슨 일 있어? 나 너 걱정돼 ㅠㅠ"
+       }
+      },
+      {
+       "phone": {
+        "from": "sua",
+        "t": "내가 뭐 서운하게 한 거 있어? 잠깐만 만나자"
+       }
+      },
+      {
+       "phone": {
+        "from": "doyun",
+        "t": "서윤 씨 줄 게 있어요! 신입 선물인데 직접 주고 싶어서요. 언제 시간 돼요?"
+       }
+      },
+      {
+       "think": "안 하겠다고 했는데, '직접' 줄 게 있다고 한다."
+      },
+      {
+       "signal": "w041",
+       "hint": "거절한 뒤에도 연락은 서류와 걱정을 핑계로 계속 온다."
+      },
+      {
+       "n": "카드키 소리. 하은이 들어오다 진동이 멈추지 않는 휴대폰을 본다."
+      },
+      {
+       "who": "haeun",
+       "expr": "neutral",
+       "t": "누구야? 아까부터 계속 울리네."
+      },
+      {
+       "who": "me",
+       "t": "봉사 동아리. 안 하기로 했어."
+      },
+      {
+       "who": "haeun",
+       "expr": "laugh",
+       "t": "잘했네. 그럼 이번 주 우리 층 치킨은 너도 와."
+      },
+      {
+       "n": "서윤은 대화방 세 개를 길게 눌러 알림을 끈다. 지우지는 않는다."
+      }
+     ],
+     "next": "end_early_s2"
+    },
+    {
+     "id": "end_early_s2",
+     "bg": "club_street",
+     "cases": [
+      "c063",
+      "v105",
+      "c097"
+     ],
+     "beats": [
+      {
+       "n": "며칠 뒤 오후, 학생회관 앞 광장. 서윤은 '총동아리연합회 등록' 팻말이 선 부스 앞에서 걸음을 멈춘다. 교내 봉사 동아리다."
+      },
+      {
+       "if": "flag:skip_party",
+       "who": "yuri",
+       "expr": "smile",
+       "t": "또 왔네요? 여기는 등록 동아리예요. 지도교수님도 계시고요."
+      },
+      {
+       "if": "flag:no_party_until",
+       "who": "yuri",
+       "expr": "smile",
+       "t": "또 왔네요? 여기는 등록 동아리예요. 지도교수님도 계시고요."
+      },
+      {
+       "who": "yuri",
+       "expr": "neutral",
+       "t": "봉사 시간은 학교 인정 기관으로 바로 올라가요. 확인서 발급처도 미리 보여 드릴게요."
+      },
+      {
+       "n": "신청서 번호 칸 옆에 '개인정보 수집·이용 동의'와 동아리 등록 번호가 인쇄되어 있다."
+      },
+      {
+       "think": "이번엔 이걸 먼저 봤다."
+      },
+      {
+       "who": "yuri",
+       "expr": "neutral",
+       "t": "천천히 보고 정해요. 오늘 안 적어도 돼요."
+      },
+      {
+       "n": "서윤은 등록 번호를 한 번 더 확인하고 펜 뚜껑을 연다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "정문의 물티슈와 '봉사 시간 인정'으로 시작한 연합 동아리는 등록 번호도, 운영 단체 이름도 분명히 보여 주지 않았다. 서윤은 그 빈칸을 그냥 넘기지 않고 묻거나 확인하거나 그만두었고, 더 깊어지기 전에 발을 뺐다. 거절한 뒤에도 연락은 한동안 이어졌지만, 등록 번호가 있는 곳에서 다시 시작할 수 있었다.",
+    "tactics": [
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s1",
+      "what": "개강 날 정문에서 물티슈와 함께 '연합 봉사 동아리' 전단을 건넸다. 봉사 시간 인정, 해외 봉사, 선배 멘토링을 내세웠다.",
+      "signal": "전단에 주소도 전화번호도 없이 QR 코드와 SNS 아이디뿐이다.",
+      "cases": [
+       "w028",
+       "c024",
+       "c038",
+       "v101"
+      ],
+      "say": "운영하는 단체 이름과 연락처가 적힌 자료가 있으면 그걸로 볼게요."
+     },
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "다트와 간식 뒤에 '환영회 안내용' 신청서를 내밀었다. 번호, 기숙사 여부, 종교 유무를 적게 했다.",
+      "signal": "광장의 다른 부스와 달리 총동아리연합회 등록 팻말이 없다. 봉사 동아리 신청서에 종교 칸이 있다.",
+      "cases": [
+       "w028",
+       "w017",
+       "v105"
+      ],
+      "say": "번호는 안 적을게요. 총동연에 등록된 동아리인지 먼저 확인할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch1_s3",
+      "what": "'오늘 가입한 다른 학교 신입'이 나타나 고향이 바로 옆이라며 금방 친해졌고, 환영회에 같이 가자고 했다.",
+      "signal": "오늘 처음 왔다는 사람이 천막 안 물건 자리를 알고 있다.",
+      "cases": [
+       "c095",
+       "c100",
+       "w014"
+      ],
+      "say": "반가워요. 그런데 여기는 어떻게 알게 됐어요?"
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s5c",
+      "what": "운영 단체를 묻자 '청년 문화 재단에서 지원받는다'고만 하고, 묻지도 않은 '종교와 상관없다'를 먼저 말했다.",
+      "signal": "재단 이름은 끝내 나오지 않는다. 묻지 않은 말을 먼저 부인한다.",
+      "cases": [
+       "w007",
+       "v070",
+       "c085"
+      ],
+      "say": "재단의 정확한 이름을 알려 주시면, 확인하고 갈게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch1_s5",
+      "what": "환영회에서 '가족 같은 봉사단', '좋은 학교 다니는 멀쩡한 사람들'을 강조했다. 신입이라던 사람들이 이미 서로 아는 사이였고, 고민 자기소개를 수첩에 적는 사람이 있었다.",
+      "signal": "처음 온 사람이 나 말고 거의 없다. 내 고민을 누군가 적고 있다.",
+      "cases": [
+       "c091",
+       "c100",
+       "c030",
+       "c049"
+      ],
+      "say": "고민 얘기는 친해지고 나서 할게요."
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch2_s1",
+      "what": "진짜 봉사 활동을 하고 확인서를 나눠 주었지만, 발급처는 동아리 이름이 아닌 처음 보는 재단이었다.",
+      "signal": "확인서 직인이 동아리 이름과 다르고, 학교가 인정하는 기관인지 알 수 없다.",
+      "cases": [
+       "c097",
+       "v160"
+      ],
+      "say": "이 확인서가 학교에서 인정되는지 학과 사무실에 먼저 물어볼게요."
+     },
+     {
+      "code": "소속감",
+      "scene": "ch2_s1",
+      "what": "봉사가 끝나자 '너한테 딱 맞는 선배'를 멘토로 붙여 주겠다고 했다.",
+      "signal": "만난 지 3주 된 단체가 나만을 위한 1:1 멘토를 만들어 준다.",
+      "cases": [
+       "c118",
+       "w038",
+       "c023"
+      ],
+      "say": "멘토는 괜찮아요. 공개된 봉사 활동에만 나갈게요."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s2",
+      "what": "처음 보는 멘토가 수아에게만 한 이야기(새터, 엄마의 미용실)를 이미 알고 있었다. '인성 멘토링' 워크북으로 매주 1:1 만남을 시작했다.",
+      "signal": "한 사람에게만 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v064",
+       "v154",
+       "c050"
+      ],
+      "say": "그 얘기는 수아한테만 했는데요. 어떻게 아세요?"
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch2_s2b",
+      "what": "멘토링을 거절하자 '그냥 인사만', '언니로 밥 한 번'으로 모양을 바꿔 같은 사람을 다시 붙였다.",
+      "signal": "거절한 부탁이 이름만 바뀌어 돌아온다.",
+      "cases": [
+       "w038",
+       "v109"
+      ],
+      "say": "아까 말씀드렸어요. 따로 만나는 건 안 할게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch2_s4",
+      "what": "봉사 확인서 정리를 멘토링 출석과 묶고, 화·목 저녁 고정 일정을 잡으려 했다.",
+      "signal": "봉사의 대가가 다른 일정에 걸린다. 알림 목록이 한 단체로 가득 찬다.",
+      "cases": [
+       "c118",
+       "c069",
+       "v060"
+      ],
+      "say": "확인서는 봉사한 시간대로 주세요. 멘토링은 하지 않을게요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "인성 멘토링이 끝나자 '인문학 말고 고전'을 권했다. 프린트에는 책 이름도, 지은이도 없었다.",
+      "signal": "공부의 이름이 바뀔 때마다 설명이 없고, 무엇을 읽는지 말해 주지 않는다.",
+      "cases": [
+       "c050",
+       "v099",
+       "v100",
+       "v056",
+       "v072"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 알려 주세요. 안 되면 여기까지 할게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s2",
+      "what": "'지난주부터 시작했다'는 수아가 '더 깊게 하고 싶다'며 옆에서 분위기를 만들었다. 장·절처럼 생긴 숫자가 붙은 구절을 짝지어 풀었다.",
+      "signal": "옆자리 친구의 프린트가 '지난주부터'라기엔 너무 낡았다. '고전'이 낯익은 경전의 모양이다.",
+      "cases": [
+       "v117",
+       "v057",
+       "v155",
+       "v121"
+      ],
+      "say": "경전 공부라면 경전 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s3",
+      "what": "1박 2일 '청년 문화 축제 겸 수련회'를 공지하면서 주최와 장소는 알리지 않고 '가 보면 안다'고만 했다.",
+      "signal": "주최·장소·프로그램을 물으면 '설명하면 재미없다', '왜요? 뭐가 걱정돼요?'가 돌아온다.",
+      "cases": [
+       "c045",
+       "v109",
+       "w016"
+      ],
+      "say": "주최와 장소, 프로그램표를 받기 전에는 가지 않을게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s4",
+      "what": "큰 무대와 합창으로 백 명이 함께 환호하게 하고, 꽃밭의 '뜻'은 나중에 알게 된다며 말해 주지 않았다.",
+      "signal": "누구를 노래하는지 나오지 않는다. 모두가 처음 온 나에게만 웃어 준다.",
+      "cases": [
+       "c045",
+       "c046",
+       "v087"
+      ],
+      "say": "뜻을 지금 말해 줄 수 없다면, 저는 여기까지만 볼게요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "새 강사가 배운 것을 밖에서 말하지 말 것, 수강생끼리 번호를 교환하지 말 것, SNS를 줄일 것을 약속하게 했다. '부모님은 이해 못 하신다'고 했다.",
+      "signal": "좋은 공부라면서 숨기라고 한다. 같이 배우는 사람끼리도 연락할 길을 막는다.",
+      "cases": [
+       "v059",
+       "v122",
+       "w039",
+       "w022",
+       "w021"
+      ],
+      "say": "말하면 안 되는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "'봉사 간다고 하면 된다, 거짓말 아니다'라는 둘러댈 말을 주고, 친구 생일날 '꼭 와야 하는 특강'을 잡았다.",
+      "signal": "친구에게 할 말을 남이 정해 주고, 오래된 약속과 새 일정이 같은 시간에 겹친다.",
+      "cases": [
+       "v063",
+       "c009",
+       "w022"
+      ],
+      "say": "친구 생일이 먼저예요. 특강은 다음에 들을게요."
+     },
+     {
+      "code": "정보통제",
+      "scene": "ch4_s3",
+      "what": "가까운 사람의 걱정을 '잘 가고 있다는 뜻', 막는 일을 '시험'이라고 부르고, 상담소에 가자고 하면 따라가지 말고 먼저 알리라고 했다. '지금 흔들리면 이런 기회 다시 안 온다'며 서두르게 했다.",
+      "signal": "걱정해 주는 사람과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "v124",
+       "v123",
+       "v022",
+       "c017"
+      ],
+      "say": "걱정하는 사람 얘기는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch4_s3",
+      "what": "여름방학 5주 넘는 '합숙 봉사' 일정표를 내밀었다. 새벽부터 밤까지 빈칸이 없고, 휴대폰은 보관하게 되어 있었다.",
+      "signal": "방학 일정표에 집에 다녀오는 날이 없다.",
+      "cases": [
+       "c016",
+       "w035"
+      ],
+      "say": "방학엔 집에 갈 거예요. 일정은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "수아에게 한 말을 듣고 바로 연락해, 엄마에게 '학교 봉사 합숙이라 못 간다', '힘들어서 아무도 안 만나고 공부만 한다'고 말하라고 했다.",
+      "signal": "엄마에게 할 말을 남이 써서 보낸다. 친구에게 한 말이 한나절 만에 다른 사람에게 가 있다.",
+      "cases": [
+       "w035",
+       "v150",
+       "c015"
+      ],
+      "say": "엄마한테 할 말은 제가 정할게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s1",
+      "what": "합숙에서 '2학기 새 친구 몇 명' 다짐서에 기한과 서명을 받고, 데려온 사람 수를 막대그래프로 붙였다. 휴대폰은 하루 10분만 돌려주었다.",
+      "signal": "봉사 동아리에서 세는 것이 봉사 시간이 아니라 사람 수다.",
+      "cases": [
+       "c044",
+       "c080",
+       "c016"
+      ],
+      "say": "사람 수를 적는 다짐은 하지 않을게요."
+     },
+     {
+      "code": "금전요구",
+      "scene": "ch5_s2",
+      "what": "다섯 달 무료였던 공부 끝에 단체의 진짜 이름을 밝히면서, 같은 날 교재 세트와 회비를 말했다. '받은 만큼 나누라'고 했다.",
+      "signal": "정체와 돈이 같은 날 나온다. 지금까지의 무료가 빚처럼 돌아온다.",
+      "cases": [
+       "v042",
+       "c088",
+       "v047"
+      ],
+      "say": "처음부터 이름을 말해 줬어야죠. 돈은 내지 않을게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s3",
+      "what": "2학기 개강 날 정문에서 물티슈와 전단을 들고, 3월에 들었던 문장을 거의 그대로 신입생에게 말을 걸게 했다.",
+      "signal": "내가 받았던 미끼를 내가 건네고 있다.",
+      "cases": [
+       "w028",
+       "c029",
+       "v164"
+      ],
+      "say": "(신입생에게) 총동연 등록 동아리인지 꼭 확인해 봐요."
+     },
+     {
+      "code": "죄책감",
+      "scene": "ch5_s4",
+      "what": "합숙이 끝난 뒤, 돈과 정체를 묻는 사람에게는 여러 사람이 번갈아 전화해 '서운하다', '의심이 들 때가 제일 위험하다'고 했다. 그사이 엄마와 친구에게는 '바쁘다'는 답만 남았다.",
+      "signal": "질문한 내가 미안해지게 만든다. 의심 자체를 위험이라고 부른다.",
+      "cases": [
+       "w027",
+       "v124"
+      ],
+      "say": "질문한 건 미안할 일이 아니에요. 대답을 듣고 싶어요."
+     }
+    ],
+    "real_cases": [
+     "입학식 날 정문에서 물티슈와 전단을 나눠 주며 축하 인사를 하고, 다트·간식·쿠폰을 준 부스에서 학과·이름·번호와 종교 관심을 묻는 설문을 받은 경우가 있었다. 친구 없이 다니는 신입생에게는 '진짜 중요한 건 개강총회'라며 따로 카페로 데려갔다. (w028)",
+     "졸업에 봉사 시간이 필요한 대학생, 스펙을 쌓고 싶은 대학생을 노려 봉사단체·축구 동아리·해외 봉사단으로 꾸며 접근한 사례가 여럿 보고되었다. (c097, c038)",
+     "멘토가 실수로 보낸 노래 파일의 가사를 검색하다 정체를 알게 된 사람은, 연락을 끊은 뒤에도 '선물을 주겠다'는 핑계의 연락을 여러 번 받았다. (w041)"
+    ],
+    "help": "혼자 판단하기 어렵다면 먼저 믿을 수 있는 친구·가족 한 사람에게 있는 그대로 이야기하자. 처음 보는 동아리라면 학교 총동아리연합회나 학생지원 부서에 등록 여부를 물어보고, 봉사 시간은 학과 사무실에 인정 기관인지 확인하자. 학교 학생상담센터는 재학생이면 무료로 상담받을 수 있고, 지역 정신건강복지센터와 공공 상담 전화도 이용할 수 있다. 돈을 요구받거나 위협을 느끼거나 가족과 연락이 끊긴 경우에는 경찰(112)에 상담할 수 있다. 받은 메시지·사진·자료는 지우지 말고 보관해 두자."
+   }
+  },
+  {
+   "id": "end_late",
+   "kind": "늦은 탈출",
+   "title": "방학엔 집에 갈게",
+   "scenes": [
+    {
+     "id": "end_late_s1",
+     "bg": "dorm_room",
+     "cases": [
+      "c015",
+      "w035",
+      "v022"
+     ],
+     "beats": [
+      {
+       "n": "그날 밤, 서윤은 하은의 책상 의자를 끌어와 마주 앉는다."
+      },
+      {
+       "if": "flag:covered",
+       "who": "me",
+       "t": "처음부터 말할게. 3월 2일에 정문에서 물티슈 받은 것부터."
+      },
+      {
+       "if": "flag:told_haeun",
+       "who": "me",
+       "t": "전에 말한 거, 빠뜨린 것까지 다시 말할게. 3월 2일 정문부터."
+      },
+      {
+       "n": "대화방을 맨 위로 올린다. '봉사 시간 다 인정되고, 선배들이 다 챙겨 줘요.' 거기서부터 엄지가 한참 내려간다."
+      },
+      {
+       "if": "flag:going_home",
+       "n": "민정에게 '방학엔 집에 갈 거예요'라고 보낸 뒤로 메시지가 서른 통 넘게 와 있다. 서윤은 그것도 보여 준다."
+      },
+      {
+       "if": "flag:photo_handout",
+       "n": "사진첩에서 '고전 읽기 1' 프린트 사진도 꺼낸다. 숫자 두 개가 붙은 구절들."
+      },
+      {
+       "if": "flag:covered",
+       "who": "haeun",
+       "expr": "worried",
+       "t": "너 이걸 혼자 몇 달이나 들고 있었어?"
+      },
+      {
+       "if": "flag:covered",
+       "who": "me",
+       "t": "말하면 다들 오해할 거라고 해서."
+      },
+      {
+       "if": "flag:told_haeun",
+       "who": "haeun",
+       "expr": "worried",
+       "t": "그때 들은 것보다 훨씬 많네. 이것도 혼자 들고 있었어?"
+      },
+      {
+       "if": "flag:kept_secret",
+       "think": "말하지 않겠다고 약속했었다. 막상 말하니 이렇게 짧은 이야기였다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "think": "비밀은 싫다고 해 놓고, 지금까지 아무한테도 말하지 않았다."
+      },
+      {
+       "who": "haeun",
+       "expr": "tired",
+       "t": "상담센터, 내일 오전으로 잡자. 나도 같이 가."
+      },
+      {
+       "if": "flag:booked_center",
+       "who": "haeun",
+       "expr": "tired",
+       "t": "아까 잡은 예약, 내일 10시야. 나 수업 빼 놨어."
+      },
+      {
+       "n": "하은이 포스트잇에 상담센터 전화번호를 적어 서윤의 책상 모니터에 붙인다."
+      }
+     ],
+     "next": "end_late_s2"
+    },
+    {
+     "id": "end_late_call",
+     "bg": "campus_night_path",
+     "cases": [
+      "w018",
+      "v022"
+     ],
+     "beats": [
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "윤아? 이 시간에 웬일이고."
+      },
+      {
+       "who": "me",
+       "t": "엄마. 나… 할 얘기가 있어. 좀 길어."
+      },
+      {
+       "who": "mom",
+       "expr": "neutral",
+       "t": "해라. 엄마 안 잔다."
+      },
+      {
+       "n": "서윤은 벤치에 앉아 3월부터 이야기한다. 엄마는 중간에 한 번도 끊지 않는다."
+      },
+      {
+       "who": "mom",
+       "expr": "worried",
+       "t": "그래서 여름에 못 온다 캤나. …니 잘못 아니다. 엄마가 내일 첫차로 올라가께."
+      },
+      {
+       "think": "화낼 줄 알았다. 엄마는 그냥 '올라간다'고만 한다."
+      },
+      {
+       "n": "통화가 끝나고 하은에게 메시지를 보낸다. '오늘 늦어도 깨워 줘. 할 얘기 있어.'"
+      }
+     ],
+     "next": "end_late_s2"
+    },
+    {
+     "id": "end_late_s2",
+     "bg": "counseling_center",
+     "cases": [
+      "v123",
+      "w018",
+      "v034"
+     ],
+     "beats": [
+      {
+       "n": "학생상담센터 대기실. 정수기가 가끔 웅 하고 운다."
+      },
+      {
+       "if": "flag:called_mom",
+       "n": "첫차로 올라온 엄마가 소파 끝에 앉아 미용실 앞치마 주머니를 만지작거린다."
+      },
+      {
+       "n": "하은이 옆자리에서 서윤의 휴대폰을 대신 들고 있다. 그 사이에도 메시지가 들어온다."
+      },
+      {
+       "phone": {
+        "from": "minjeong",
+        "t": "서윤 씨 요즘 연락이 없어서 걱정돼요. 혹시 누가 이상한 얘기 했어요?"
+       }
+      },
+      {
+       "if": "flag:kept_secret",
+       "phone": {
+        "from": "won",
+        "t": "흔들릴 때 바깥 얘기를 들으면 더 흔들려요. 먼저 우리랑 얘기해요"
+       }
+      },
+      {
+       "if": "flag:refused_secret",
+       "phone": {
+        "from": "won",
+        "t": "흔들릴 때 바깥 얘기를 들으면 더 흔들려요. 먼저 우리랑 얘기해요"
+       }
+      },
+      {
+       "if": "flag:kept_secret",
+       "think": "'상담소에 가자고 하면 먼저 알려 줘요.' 지금 그 상담소 대기실에 앉아 있다."
+      },
+      {
+       "if": "flag:refused_secret",
+       "think": "'상담소에 가자고 하면 먼저 알려 줘요.' 지금 그 상담소 대기실에 앉아 있다."
+      },
+      {
+       "n": "상담 선생님은 한 시간 동안 거의 묻기만 한다. 받은 메시지와 사진, 프린트는 지우지 말고 모아 두라고 한다."
+      },
+      {
+       "n": "그리고 상담실을 나서는 서윤에게, 누구라도 그 순서대로 겪었으면 똑같았을 거라고 말한다."
+      },
+      {
+       "signal": "v034",
+       "hint": "같은 순서를 겪은 사람이 생각보다 많다는 것을, 오늘 처음 들었다."
+      }
+     ],
+     "next": "end_late_s3"
+    },
+    {
+     "id": "end_late_s3",
+     "bg": "hometown_salon",
+     "cases": [
+      "w023",
+      "c108"
+     ],
+     "beats": [
+      {
+       "n": "몇 주 뒤 주말, 남해의 작은 미용실. 선풍기가 돌고, 엄마가 손님 머리를 자르다 거울 너머로 서윤을 본다."
+      },
+      {
+       "phone": {
+        "from": "다온 신입방",
+        "t": "[알림 꺼짐] 새 메시지 41개"
+       }
+      },
+      {
+       "phone": {
+        "from": "haeun",
+        "t": "너 없으니까 방이 너무 넓다 ㅋㅋ 올라오면 치킨 콜"
+       }
+      },
+      {
+       "n": "서윤은 가위 소리를 들으며 학교 봉사 동아리 목록을 넘긴다. 등록 번호가 있는 곳만."
+      },
+      {
+       "who": "mom",
+       "expr": "relieved",
+       "t": "윤아, 손님 가셨다. 밥 먹자."
+      },
+      {
+       "think": "아직 다 말하지 못한 것도 있다. 천천히 하면 된다."
+      },
+      {
+       "n": "엄마가 가위를 내려놓고 앞치마를 푼다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "봉사로 시작한 만남은 1:1 멘토링과 책 이름 없는 '고전 읽기'로 이어졌고, 다온의 일정이 서윤의 저녁과 주말, 사람들을 조금씩 채워 갔다. 서윤은 가까운 사람에게 있는 그대로 이야기했고, 그 사람과 학생상담센터의 도움을 받아 빠져나왔다.",
+    "tactics": [
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s1",
+      "what": "개강 날 정문에서 물티슈와 함께 '연합 봉사 동아리' 전단을 건넸다. 봉사 시간 인정, 해외 봉사, 선배 멘토링을 내세웠다.",
+      "signal": "전단에 주소도 전화번호도 없이 QR 코드와 SNS 아이디뿐이다.",
+      "cases": [
+       "w028",
+       "c024",
+       "c038",
+       "v101"
+      ],
+      "say": "운영하는 단체 이름과 연락처가 적힌 자료가 있으면 그걸로 볼게요."
+     },
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "다트와 간식 뒤에 '환영회 안내용' 신청서를 내밀었다. 번호, 기숙사 여부, 종교 유무를 적게 했다.",
+      "signal": "광장의 다른 부스와 달리 총동아리연합회 등록 팻말이 없다. 봉사 동아리 신청서에 종교 칸이 있다.",
+      "cases": [
+       "w028",
+       "w017",
+       "v105"
+      ],
+      "say": "번호는 안 적을게요. 총동연에 등록된 동아리인지 먼저 확인할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch1_s3",
+      "what": "'오늘 가입한 다른 학교 신입'이 나타나 고향이 바로 옆이라며 금방 친해졌고, 환영회에 같이 가자고 했다.",
+      "signal": "오늘 처음 왔다는 사람이 천막 안 물건 자리를 알고 있다.",
+      "cases": [
+       "c095",
+       "c100",
+       "w014"
+      ],
+      "say": "반가워요. 그런데 여기는 어떻게 알게 됐어요?"
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s5c",
+      "what": "운영 단체를 묻자 '청년 문화 재단에서 지원받는다'고만 하고, 묻지도 않은 '종교와 상관없다'를 먼저 말했다.",
+      "signal": "재단 이름은 끝내 나오지 않는다. 묻지 않은 말을 먼저 부인한다.",
+      "cases": [
+       "w007",
+       "v070",
+       "c085"
+      ],
+      "say": "재단의 정확한 이름을 알려 주시면, 확인하고 갈게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch1_s5",
+      "what": "환영회에서 '가족 같은 봉사단', '좋은 학교 다니는 멀쩡한 사람들'을 강조했다. 신입이라던 사람들이 이미 서로 아는 사이였고, 고민 자기소개를 수첩에 적는 사람이 있었다.",
+      "signal": "처음 온 사람이 나 말고 거의 없다. 내 고민을 누군가 적고 있다.",
+      "cases": [
+       "c091",
+       "c100",
+       "c030",
+       "c049"
+      ],
+      "say": "고민 얘기는 친해지고 나서 할게요."
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch2_s1",
+      "what": "진짜 봉사 활동을 하고 확인서를 나눠 주었지만, 발급처는 동아리 이름이 아닌 처음 보는 재단이었다.",
+      "signal": "확인서 직인이 동아리 이름과 다르고, 학교가 인정하는 기관인지 알 수 없다.",
+      "cases": [
+       "c097",
+       "v160"
+      ],
+      "say": "이 확인서가 학교에서 인정되는지 학과 사무실에 먼저 물어볼게요."
+     },
+     {
+      "code": "소속감",
+      "scene": "ch2_s1",
+      "what": "봉사가 끝나자 '너한테 딱 맞는 선배'를 멘토로 붙여 주겠다고 했다.",
+      "signal": "만난 지 3주 된 단체가 나만을 위한 1:1 멘토를 만들어 준다.",
+      "cases": [
+       "c118",
+       "w038",
+       "c023"
+      ],
+      "say": "멘토는 괜찮아요. 공개된 봉사 활동에만 나갈게요."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s2",
+      "what": "처음 보는 멘토가 수아에게만 한 이야기(새터, 엄마의 미용실)를 이미 알고 있었다. '인성 멘토링' 워크북으로 매주 1:1 만남을 시작했다.",
+      "signal": "한 사람에게만 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v064",
+       "v154",
+       "c050"
+      ],
+      "say": "그 얘기는 수아한테만 했는데요. 어떻게 아세요?"
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch2_s2b",
+      "what": "멘토링을 거절하자 '그냥 인사만', '언니로 밥 한 번'으로 모양을 바꿔 같은 사람을 다시 붙였다.",
+      "signal": "거절한 부탁이 이름만 바뀌어 돌아온다.",
+      "cases": [
+       "w038",
+       "v109"
+      ],
+      "say": "아까 말씀드렸어요. 따로 만나는 건 안 할게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch2_s4",
+      "what": "봉사 확인서 정리를 멘토링 출석과 묶고, 화·목 저녁 고정 일정을 잡으려 했다.",
+      "signal": "봉사의 대가가 다른 일정에 걸린다. 알림 목록이 한 단체로 가득 찬다.",
+      "cases": [
+       "c118",
+       "c069",
+       "v060"
+      ],
+      "say": "확인서는 봉사한 시간대로 주세요. 멘토링은 하지 않을게요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "인성 멘토링이 끝나자 '인문학 말고 고전'을 권했다. 프린트에는 책 이름도, 지은이도 없었다.",
+      "signal": "공부의 이름이 바뀔 때마다 설명이 없고, 무엇을 읽는지 말해 주지 않는다.",
+      "cases": [
+       "c050",
+       "v099",
+       "v100",
+       "v056",
+       "v072"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 알려 주세요. 안 되면 여기까지 할게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s2",
+      "what": "'지난주부터 시작했다'는 수아가 '더 깊게 하고 싶다'며 옆에서 분위기를 만들었다. 장·절처럼 생긴 숫자가 붙은 구절을 짝지어 풀었다.",
+      "signal": "옆자리 친구의 프린트가 '지난주부터'라기엔 너무 낡았다. '고전'이 낯익은 경전의 모양이다.",
+      "cases": [
+       "v117",
+       "v057",
+       "v155",
+       "v121"
+      ],
+      "say": "경전 공부라면 경전 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s3",
+      "what": "1박 2일 '청년 문화 축제 겸 수련회'를 공지하면서 주최와 장소는 알리지 않고 '가 보면 안다'고만 했다.",
+      "signal": "주최·장소·프로그램을 물으면 '설명하면 재미없다', '왜요? 뭐가 걱정돼요?'가 돌아온다.",
+      "cases": [
+       "c045",
+       "v109",
+       "w016"
+      ],
+      "say": "주최와 장소, 프로그램표를 받기 전에는 가지 않을게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s4",
+      "what": "큰 무대와 합창으로 백 명이 함께 환호하게 하고, 꽃밭의 '뜻'은 나중에 알게 된다며 말해 주지 않았다.",
+      "signal": "누구를 노래하는지 나오지 않는다. 모두가 처음 온 나에게만 웃어 준다.",
+      "cases": [
+       "c045",
+       "c046",
+       "v087"
+      ],
+      "say": "뜻을 지금 말해 줄 수 없다면, 저는 여기까지만 볼게요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "새 강사가 배운 것을 밖에서 말하지 말 것, 수강생끼리 번호를 교환하지 말 것, SNS를 줄일 것을 약속하게 했다. '부모님은 이해 못 하신다'고 했다.",
+      "signal": "좋은 공부라면서 숨기라고 한다. 같이 배우는 사람끼리도 연락할 길을 막는다.",
+      "cases": [
+       "v059",
+       "v122",
+       "w039",
+       "w022",
+       "w021"
+      ],
+      "say": "말하면 안 되는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "'봉사 간다고 하면 된다, 거짓말 아니다'라는 둘러댈 말을 주고, 친구 생일날 '꼭 와야 하는 특강'을 잡았다.",
+      "signal": "친구에게 할 말을 남이 정해 주고, 오래된 약속과 새 일정이 같은 시간에 겹친다.",
+      "cases": [
+       "v063",
+       "c009",
+       "w022"
+      ],
+      "say": "친구 생일이 먼저예요. 특강은 다음에 들을게요."
+     },
+     {
+      "code": "정보통제",
+      "scene": "ch4_s3",
+      "what": "가까운 사람의 걱정을 '잘 가고 있다는 뜻', 막는 일을 '시험'이라고 부르고, 상담소에 가자고 하면 따라가지 말고 먼저 알리라고 했다. '지금 흔들리면 이런 기회 다시 안 온다'며 서두르게 했다.",
+      "signal": "걱정해 주는 사람과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "v124",
+       "v123",
+       "v022",
+       "c017"
+      ],
+      "say": "걱정하는 사람 얘기는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch4_s3",
+      "what": "여름방학 5주 넘는 '합숙 봉사' 일정표를 내밀었다. 새벽부터 밤까지 빈칸이 없고, 휴대폰은 보관하게 되어 있었다.",
+      "signal": "방학 일정표에 집에 다녀오는 날이 없다.",
+      "cases": [
+       "c016",
+       "w035"
+      ],
+      "say": "방학엔 집에 갈 거예요. 일정은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "수아에게 한 말을 듣고 바로 연락해, 엄마에게 '학교 봉사 합숙이라 못 간다', '힘들어서 아무도 안 만나고 공부만 한다'고 말하라고 했다.",
+      "signal": "엄마에게 할 말을 남이 써서 보낸다. 친구에게 한 말이 한나절 만에 다른 사람에게 가 있다.",
+      "cases": [
+       "w035",
+       "v150",
+       "c015"
+      ],
+      "say": "엄마한테 할 말은 제가 정할게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s1",
+      "what": "합숙에서 '2학기 새 친구 몇 명' 다짐서에 기한과 서명을 받고, 데려온 사람 수를 막대그래프로 붙였다. 휴대폰은 하루 10분만 돌려주었다.",
+      "signal": "봉사 동아리에서 세는 것이 봉사 시간이 아니라 사람 수다.",
+      "cases": [
+       "c044",
+       "c080",
+       "c016"
+      ],
+      "say": "사람 수를 적는 다짐은 하지 않을게요."
+     },
+     {
+      "code": "금전요구",
+      "scene": "ch5_s2",
+      "what": "다섯 달 무료였던 공부 끝에 단체의 진짜 이름을 밝히면서, 같은 날 교재 세트와 회비를 말했다. '받은 만큼 나누라'고 했다.",
+      "signal": "정체와 돈이 같은 날 나온다. 지금까지의 무료가 빚처럼 돌아온다.",
+      "cases": [
+       "v042",
+       "c088",
+       "v047"
+      ],
+      "say": "처음부터 이름을 말해 줬어야죠. 돈은 내지 않을게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s3",
+      "what": "2학기 개강 날 정문에서 물티슈와 전단을 들고, 3월에 들었던 문장을 거의 그대로 신입생에게 말을 걸게 했다.",
+      "signal": "내가 받았던 미끼를 내가 건네고 있다.",
+      "cases": [
+       "w028",
+       "c029",
+       "v164"
+      ],
+      "say": "(신입생에게) 총동연 등록 동아리인지 꼭 확인해 봐요."
+     },
+     {
+      "code": "죄책감",
+      "scene": "ch5_s4",
+      "what": "합숙이 끝난 뒤, 돈과 정체를 묻는 사람에게는 여러 사람이 번갈아 전화해 '서운하다', '의심이 들 때가 제일 위험하다'고 했다. 그사이 엄마와 친구에게는 '바쁘다'는 답만 남았다.",
+      "signal": "질문한 내가 미안해지게 만든다. 의심 자체를 위험이라고 부른다.",
+      "cases": [
+       "w027",
+       "v124"
+      ],
+      "say": "질문한 건 미안할 일이 아니에요. 대답을 듣고 싶어요."
+     }
+    ],
+    "real_cases": [
+     "강연 참석을 거절하자 '대학 멘토'를 소개해 주겠다며 방법을 바꾸었고, 20대 중후반의 멘토가 1:1로 공부를 시작해 처음에는 '삶이 달라진다'고만 하다가 점차 특정 인물을 높이는 이야기로 옮겨 갔다. (w038)",
+     "강연에서 들은 내용을 친구·회사 사람·가족에게 말하지 말라는 요구를 받은 참가자는, 헬스장에 다닌다는 핑계로 친구들과의 약속을 모두 취소하고 모임 사람들과만 연락하게 되었다. (v059, v063)",
+     "비밀을 지키라는 요구에 의심이 생긴 참가자가 만남을 끊고 직접 검색해 보니, 같은 순서를 겪은 피해 사례가 여럿 나왔다. (v034)"
+    ],
+    "help": "혼자 판단하기 어렵다면 먼저 믿을 수 있는 친구·가족 한 사람에게 있는 그대로 이야기하자. 처음 보는 동아리라면 학교 총동아리연합회나 학생지원 부서에 등록 여부를 물어보고, 봉사 시간은 학과 사무실에 인정 기관인지 확인하자. 학교 학생상담센터는 재학생이면 무료로 상담받을 수 있고, 지역 정신건강복지센터와 공공 상담 전화도 이용할 수 있다. 돈을 요구받거나 위협을 느끼거나 가족과 연락이 끊긴 경우에는 경찰(112)에 상담할 수 있다. 받은 메시지·사진·자료는 지우지 말고 보관해 두자."
+   }
+  },
+  {
+   "id": "end_rescuer",
+   "kind": "구하는 사람",
+   "title": "그 칸은 비워 둬도 돼요",
+   "scenes": [
+    {
+     "id": "end_rescuer_s1",
+     "bg": "counseling_center",
+     "cases": [
+      "v123",
+      "v034",
+      "w041"
+     ],
+     "beats": [
+      {
+       "n": "종강 다음 날 오전 10시, 학생상담센터. 하은이 대기실 소파에서 기다린다."
+      },
+      {
+       "n": "서윤은 상담 선생님 앞에 휴대폰과 클리어 파일을 펼쳐 놓는다. 석 달 치 대화방, 재단 직인이 찍힌 봉사 확인서."
+      },
+      {
+       "if": "flag:refused_secret",
+       "n": "'말하면 안 되는 공부면 안 할래요'라고 말했던 날의 메시지도 그대로 있다."
+      },
+      {
+       "if": "flag:demand_book",
+       "n": "'무슨 책인지 먼저 알려 주세요'라고 물었던 날, 끝내 대답이 없었던 것도."
+      },
+      {
+       "if": "flag:asked_leak",
+       "n": "수아에게만 한 이야기가 민정에게 가 있던 날의 사과 문자도."
+      },
+      {
+       "n": "상담 선생님은 서윤이 중간중간 멈춰서 이상하다고 느꼈던 순간들을 하나씩 짚는다."
+      },
+      {
+       "think": "그때 이상했던 게 맞았구나."
+      },
+      {
+       "phone": {
+        "from": "minjeong",
+        "t": "서윤 씨 요즘 연락이 없어서 걱정돼요. 혹시 누가 이상한 얘기 했어요?"
+       }
+      },
+      {
+       "n": "서윤은 답장 대신 대화방을 내보내기 해서 상담 선생님께 보낸다. 그리고 알림을 끈다."
+      }
+     ],
+     "next": "end_rescuer_s2"
+    },
+    {
+     "id": "end_rescuer_s2",
+     "bg": "club_street",
+     "cases": [
+      "w028",
+      "c095",
+      "c100"
+     ],
+     "beats": [
+      {
+       "n": "9월 1일 수요일 오후, 2학기 동아리 박람회. 광장 끝, 정문 쪽 인도와 맞닿은 자리에 하얀 천막이 또 서 있다."
+      },
+      {
+       "n": "다트판, 풍선, 간식 봉지. 천막 아래 단발머리가 보인다. 수아다."
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "저도 오늘 가입한 1학년이에요! 고향 어디예요?"
+      },
+      {
+       "n": "수아 앞에 가방을 멘 남학생이 클립보드를 들고 서 있다. 번호 칸 위에서 펜이 멈춰 있다."
+      },
+      {
+       "who": "haeun",
+       "expr": "neutral",
+       "t": "야… 저거."
+      },
+      {
+       "think": "3월의 내가 저기 서 있다."
+      },
+      {
+       "signal": "c100",
+       "hint": "수아는 오늘도 '오늘 가입한 신입'이다."
+      }
+     ],
+     "choice": {
+      "prompt": "서윤은…",
+      "options": [
+       {
+        "t": "천막으로 걸어가 남학생 옆에 선다",
+        "fx": {
+         "suspicion": 1
+        },
+        "note": "같은 수법을 겪어 본 사람만 알아볼 수 있는 장면이 있다.",
+        "next": "end_rescuer_s3"
+       }
+      ]
+     }
+    },
+    {
+     "id": "end_rescuer_s3",
+     "bg": "club_street",
+     "cases": [
+      "w028",
+      "v105",
+      "c097"
+     ],
+     "beats": [
+      {
+       "cg": "cg_rescue",
+       "t": "서윤이 남학생과 천막 사이에 선다. 하은이 그 옆에 선다."
+      },
+      {
+       "who": "sua",
+       "expr": "neutral",
+       "t": "어… 서윤아?"
+      },
+      {
+       "who": "jiho",
+       "expr": "nervous",
+       "t": "아, 아는 분이세요?"
+      },
+      {
+       "who": "me",
+       "t": "그 칸은 비워 둬도 돼요. 번호 안 적어도 돼요."
+      },
+      {
+       "who": "me",
+       "t": "학생회관 3층 총동연 사무실에 등록된 동아리인지 먼저 물어봐요. 봉사 시간도 학과 사무실에 물어보고요."
+      },
+      {
+       "who": "jiho",
+       "expr": "nervous",
+       "t": "아… 네. 그런 걸 물어봐도 돼요?"
+      },
+      {
+       "who": "me",
+       "t": "물어봐도 돼요. 물어보면 대답해 주는 데로 가면 돼요."
+      },
+      {
+       "n": "수아의 웃는 얼굴이 그대로 굳는다. 천막 안쪽에서 남색 후드가 이쪽을 본다."
+      },
+      {
+       "who": "jiho",
+       "expr": "relieved",
+       "t": "아… 네. 일단 물어보고 올게요."
+      },
+      {
+       "n": "지호가 클립보드를 테이블에 내려놓는다. 번호 칸은 비어 있다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "봉사 동아리, 멘토링, 이름 없는 '고전 읽기', 주최를 알 수 없는 수련회 초대, 밖에서 말하지 말라는 약속. 서윤은 그 길에서 몇 번이나 멈춰 서서 물었고, 대답 대신 돌아온 말들을 기억했다. 하은과 함께 학생상담센터의 도움을 받아 빠져나온 뒤, 같은 천막 앞에 선 신입생을 알아보고 '그 칸은 비워 둬도 된다'고 말해 줄 수 있었다.",
+    "tactics": [
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s1",
+      "what": "개강 날 정문에서 물티슈와 함께 '연합 봉사 동아리' 전단을 건넸다. 봉사 시간 인정, 해외 봉사, 선배 멘토링을 내세웠다.",
+      "signal": "전단에 주소도 전화번호도 없이 QR 코드와 SNS 아이디뿐이다.",
+      "cases": [
+       "w028",
+       "c024",
+       "c038",
+       "v101"
+      ],
+      "say": "운영하는 단체 이름과 연락처가 적힌 자료가 있으면 그걸로 볼게요."
+     },
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "다트와 간식 뒤에 '환영회 안내용' 신청서를 내밀었다. 번호, 기숙사 여부, 종교 유무를 적게 했다.",
+      "signal": "광장의 다른 부스와 달리 총동아리연합회 등록 팻말이 없다. 봉사 동아리 신청서에 종교 칸이 있다.",
+      "cases": [
+       "w028",
+       "w017",
+       "v105"
+      ],
+      "say": "번호는 안 적을게요. 총동연에 등록된 동아리인지 먼저 확인할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch1_s3",
+      "what": "'오늘 가입한 다른 학교 신입'이 나타나 고향이 바로 옆이라며 금방 친해졌고, 환영회에 같이 가자고 했다.",
+      "signal": "오늘 처음 왔다는 사람이 천막 안 물건 자리를 알고 있다.",
+      "cases": [
+       "c095",
+       "c100",
+       "w014"
+      ],
+      "say": "반가워요. 그런데 여기는 어떻게 알게 됐어요?"
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s5c",
+      "what": "운영 단체를 묻자 '청년 문화 재단에서 지원받는다'고만 하고, 묻지도 않은 '종교와 상관없다'를 먼저 말했다.",
+      "signal": "재단 이름은 끝내 나오지 않는다. 묻지 않은 말을 먼저 부인한다.",
+      "cases": [
+       "w007",
+       "v070",
+       "c085"
+      ],
+      "say": "재단의 정확한 이름을 알려 주시면, 확인하고 갈게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch1_s5",
+      "what": "환영회에서 '가족 같은 봉사단', '좋은 학교 다니는 멀쩡한 사람들'을 강조했다. 신입이라던 사람들이 이미 서로 아는 사이였고, 고민 자기소개를 수첩에 적는 사람이 있었다.",
+      "signal": "처음 온 사람이 나 말고 거의 없다. 내 고민을 누군가 적고 있다.",
+      "cases": [
+       "c091",
+       "c100",
+       "c030",
+       "c049"
+      ],
+      "say": "고민 얘기는 친해지고 나서 할게요."
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch2_s1",
+      "what": "진짜 봉사 활동을 하고 확인서를 나눠 주었지만, 발급처는 동아리 이름이 아닌 처음 보는 재단이었다.",
+      "signal": "확인서 직인이 동아리 이름과 다르고, 학교가 인정하는 기관인지 알 수 없다.",
+      "cases": [
+       "c097",
+       "v160"
+      ],
+      "say": "이 확인서가 학교에서 인정되는지 학과 사무실에 먼저 물어볼게요."
+     },
+     {
+      "code": "소속감",
+      "scene": "ch2_s1",
+      "what": "봉사가 끝나자 '너한테 딱 맞는 선배'를 멘토로 붙여 주겠다고 했다.",
+      "signal": "만난 지 3주 된 단체가 나만을 위한 1:1 멘토를 만들어 준다.",
+      "cases": [
+       "c118",
+       "w038",
+       "c023"
+      ],
+      "say": "멘토는 괜찮아요. 공개된 봉사 활동에만 나갈게요."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s2",
+      "what": "처음 보는 멘토가 수아에게만 한 이야기(새터, 엄마의 미용실)를 이미 알고 있었다. '인성 멘토링' 워크북으로 매주 1:1 만남을 시작했다.",
+      "signal": "한 사람에게만 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v064",
+       "v154",
+       "c050"
+      ],
+      "say": "그 얘기는 수아한테만 했는데요. 어떻게 아세요?"
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch2_s2b",
+      "what": "멘토링을 거절하자 '그냥 인사만', '언니로 밥 한 번'으로 모양을 바꿔 같은 사람을 다시 붙였다.",
+      "signal": "거절한 부탁이 이름만 바뀌어 돌아온다.",
+      "cases": [
+       "w038",
+       "v109"
+      ],
+      "say": "아까 말씀드렸어요. 따로 만나는 건 안 할게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch2_s4",
+      "what": "봉사 확인서 정리를 멘토링 출석과 묶고, 화·목 저녁 고정 일정을 잡으려 했다.",
+      "signal": "봉사의 대가가 다른 일정에 걸린다. 알림 목록이 한 단체로 가득 찬다.",
+      "cases": [
+       "c118",
+       "c069",
+       "v060"
+      ],
+      "say": "확인서는 봉사한 시간대로 주세요. 멘토링은 하지 않을게요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "인성 멘토링이 끝나자 '인문학 말고 고전'을 권했다. 프린트에는 책 이름도, 지은이도 없었다.",
+      "signal": "공부의 이름이 바뀔 때마다 설명이 없고, 무엇을 읽는지 말해 주지 않는다.",
+      "cases": [
+       "c050",
+       "v099",
+       "v100",
+       "v056",
+       "v072"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 알려 주세요. 안 되면 여기까지 할게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s2",
+      "what": "'지난주부터 시작했다'는 수아가 '더 깊게 하고 싶다'며 옆에서 분위기를 만들었다. 장·절처럼 생긴 숫자가 붙은 구절을 짝지어 풀었다.",
+      "signal": "옆자리 친구의 프린트가 '지난주부터'라기엔 너무 낡았다. '고전'이 낯익은 경전의 모양이다.",
+      "cases": [
+       "v117",
+       "v057",
+       "v155",
+       "v121"
+      ],
+      "say": "경전 공부라면 경전 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s3",
+      "what": "1박 2일 '청년 문화 축제 겸 수련회'를 공지하면서 주최와 장소는 알리지 않고 '가 보면 안다'고만 했다.",
+      "signal": "주최·장소·프로그램을 물으면 '설명하면 재미없다', '왜요? 뭐가 걱정돼요?'가 돌아온다.",
+      "cases": [
+       "c045",
+       "v109",
+       "w016"
+      ],
+      "say": "주최와 장소, 프로그램표를 받기 전에는 가지 않을게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s4",
+      "what": "큰 무대와 합창으로 백 명이 함께 환호하게 하고, 꽃밭의 '뜻'은 나중에 알게 된다며 말해 주지 않았다.",
+      "signal": "누구를 노래하는지 나오지 않는다. 모두가 처음 온 나에게만 웃어 준다.",
+      "cases": [
+       "c045",
+       "c046",
+       "v087"
+      ],
+      "say": "뜻을 지금 말해 줄 수 없다면, 저는 여기까지만 볼게요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "새 강사가 배운 것을 밖에서 말하지 말 것, 수강생끼리 번호를 교환하지 말 것, SNS를 줄일 것을 약속하게 했다. '부모님은 이해 못 하신다'고 했다.",
+      "signal": "좋은 공부라면서 숨기라고 한다. 같이 배우는 사람끼리도 연락할 길을 막는다.",
+      "cases": [
+       "v059",
+       "v122",
+       "w039",
+       "w022",
+       "w021"
+      ],
+      "say": "말하면 안 되는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "'봉사 간다고 하면 된다, 거짓말 아니다'라는 둘러댈 말을 주고, 친구 생일날 '꼭 와야 하는 특강'을 잡았다.",
+      "signal": "친구에게 할 말을 남이 정해 주고, 오래된 약속과 새 일정이 같은 시간에 겹친다.",
+      "cases": [
+       "v063",
+       "c009",
+       "w022"
+      ],
+      "say": "친구 생일이 먼저예요. 특강은 다음에 들을게요."
+     },
+     {
+      "code": "정보통제",
+      "scene": "ch4_s3",
+      "what": "가까운 사람의 걱정을 '잘 가고 있다는 뜻', 막는 일을 '시험'이라고 부르고, 상담소에 가자고 하면 따라가지 말고 먼저 알리라고 했다. '지금 흔들리면 이런 기회 다시 안 온다'며 서두르게 했다.",
+      "signal": "걱정해 주는 사람과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "v124",
+       "v123",
+       "v022",
+       "c017"
+      ],
+      "say": "걱정하는 사람 얘기는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch4_s3",
+      "what": "여름방학 5주 넘는 '합숙 봉사' 일정표를 내밀었다. 새벽부터 밤까지 빈칸이 없고, 휴대폰은 보관하게 되어 있었다.",
+      "signal": "방학 일정표에 집에 다녀오는 날이 없다.",
+      "cases": [
+       "c016",
+       "w035"
+      ],
+      "say": "방학엔 집에 갈 거예요. 일정은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "수아에게 한 말을 듣고 바로 연락해, 엄마에게 '학교 봉사 합숙이라 못 간다', '힘들어서 아무도 안 만나고 공부만 한다'고 말하라고 했다.",
+      "signal": "엄마에게 할 말을 남이 써서 보낸다. 친구에게 한 말이 한나절 만에 다른 사람에게 가 있다.",
+      "cases": [
+       "w035",
+       "v150",
+       "c015"
+      ],
+      "say": "엄마한테 할 말은 제가 정할게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s1",
+      "what": "합숙에서 '2학기 새 친구 몇 명' 다짐서에 기한과 서명을 받고, 데려온 사람 수를 막대그래프로 붙였다. 휴대폰은 하루 10분만 돌려주었다.",
+      "signal": "봉사 동아리에서 세는 것이 봉사 시간이 아니라 사람 수다.",
+      "cases": [
+       "c044",
+       "c080",
+       "c016"
+      ],
+      "say": "사람 수를 적는 다짐은 하지 않을게요."
+     },
+     {
+      "code": "금전요구",
+      "scene": "ch5_s2",
+      "what": "다섯 달 무료였던 공부 끝에 단체의 진짜 이름을 밝히면서, 같은 날 교재 세트와 회비를 말했다. '받은 만큼 나누라'고 했다.",
+      "signal": "정체와 돈이 같은 날 나온다. 지금까지의 무료가 빚처럼 돌아온다.",
+      "cases": [
+       "v042",
+       "c088",
+       "v047"
+      ],
+      "say": "처음부터 이름을 말해 줬어야죠. 돈은 내지 않을게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s3",
+      "what": "2학기 개강 날 정문에서 물티슈와 전단을 들고, 3월에 들었던 문장을 거의 그대로 신입생에게 말을 걸게 했다.",
+      "signal": "내가 받았던 미끼를 내가 건네고 있다.",
+      "cases": [
+       "w028",
+       "c029",
+       "v164"
+      ],
+      "say": "(신입생에게) 총동연 등록 동아리인지 꼭 확인해 봐요."
+     },
+     {
+      "code": "죄책감",
+      "scene": "ch5_s4",
+      "what": "합숙이 끝난 뒤, 돈과 정체를 묻는 사람에게는 여러 사람이 번갈아 전화해 '서운하다', '의심이 들 때가 제일 위험하다'고 했다. 그사이 엄마와 친구에게는 '바쁘다'는 답만 남았다.",
+      "signal": "질문한 내가 미안해지게 만든다. 의심 자체를 위험이라고 부른다.",
+      "cases": [
+       "w027",
+       "v124"
+      ],
+      "say": "질문한 건 미안할 일이 아니에요. 대답을 듣고 싶어요."
+     }
+    ],
+    "real_cases": [
+     "포교자들이 청년 문화행사를 열고 서로 모르는 척 참가자로 섞여 분위기를 만들었다. 함께 '처음 온' 사람처럼 보이는 이가 옆에서 정보를 모았다. (c100, v155)",
+     "정상적인 동아리나 단체의 이름·로고를 흉내 낸 모임은 겉모습만으로는 구별이 거의 불가능했고, 문제가 되면 이름을 바꿨다. 등록 여부와 운영 주체를 직접 확인하는 것이 가장 확실한 방법이었다. (v105)",
+     "수능 직후 예비 대학생에게 '대학 동아리 체험' 설문을 받고, 이후 대학 선배라며 접근한 사례가 있었다. (w017)"
+    ],
+    "help": "혼자 판단하기 어렵다면 먼저 믿을 수 있는 친구·가족 한 사람에게 있는 그대로 이야기하자. 처음 보는 동아리라면 학교 총동아리연합회나 학생지원 부서에 등록 여부를 물어보고, 봉사 시간은 학과 사무실에 인정 기관인지 확인하자. 학교 학생상담센터는 재학생이면 무료로 상담받을 수 있고, 지역 정신건강복지센터와 공공 상담 전화도 이용할 수 있다. 돈을 요구받거나 위협을 느끼거나 가족과 연락이 끊긴 경우에는 경찰(112)에 상담할 수 있다. 받은 메시지·사진·자료는 지우지 말고 보관해 두자."
+   }
+  },
+  {
+   "id": "end_deep",
+   "kind": "깊은 곳",
+   "title": "이번 학기 목표는 세 명",
+   "scenes": [
+    {
+     "id": "end_deep_s1",
+     "bg": "club_street",
+     "cases": [
+      "c044",
+      "c080",
+      "c029",
+      "v018"
+     ],
+     "beats": [
+      {
+       "n": "10월 말, 학생회관 앞. 서윤은 하얀 천막 아래에서 다트판을 정리한다."
+      },
+      {
+       "n": "합숙소 코르크 게시판의 막대그래프는 이제 휴대폰 단톡방에 매주 올라온다. 서윤의 막대 끝에는 아직 별이 없다."
+      },
+      {
+       "who": "doyun",
+       "expr": "earnest",
+       "t": "서윤 씨, 이번 달 마감이 다음 주예요. 한 명만 더 하면 돼요."
+      },
+      {
+       "who": "sua",
+       "expr": "smile",
+       "t": "괜찮아, 나도 처음엔 그랬어. 같이 하면 금방이야."
+      },
+      {
+       "think": "봉사 시간은 언제부터 세지 않게 됐더라."
+      },
+      {
+       "n": "다트 하나가 판 가장자리에 꽂힌다. 서윤이 손뼉을 치며 과자 봉지를 건넨다. 그리고 클립보드를 내민다."
+      }
+     ],
+     "next": "end_deep_s2"
+    },
+    {
+     "id": "end_deep_s2",
+     "bg": "dorm_room",
+     "cases": [
+      "w023",
+      "w041",
+      "c108"
+     ],
+     "beats": [
+      {
+       "n": "12월 첫 주 밤, 기숙사. 2학기 내내 서윤이 방에 들어오는 시간은 하은이 잠든 뒤였다."
+      },
+      {
+       "n": "서윤의 책상 모니터에 포스트잇 한 장이 붙어 있다. 하은의 글씨다."
+      },
+      {
+       "n": "'언제든 얘기해. 판단 안 함. 상담센터 번호 ↓' 그 아래 숫자가 꾹꾹 눌러 적혀 있다."
+      },
+      {
+       "phone": {
+        "from": "mom",
+        "t": "윤아 날 춥다 옷 따뜻하게 입고 다녀라 엄마는 언제든 니 편이다"
+       }
+      },
+      {
+       "think": "엄마는 아무것도 모르면서 꼭 이런 말을 한다."
+      },
+      {
+       "n": "서윤은 포스트잇을 떼려다 그만둔다. 모서리만 한 번 눌러 다시 붙인다."
+      },
+      {
+       "n": "휴대폰이 울린다. 내일 새벽 6시 모임 공지다. 그 아래로 엄마의 문자가 아직 읽은 채로 남아 있다."
+      }
+     ]
+    }
+   ],
+   "debrief": {
+    "summary": "봉사 시간을 채우려고 들어간 동아리에서, 서윤은 이름 없는 공부와 밖에 말하지 말라는 요구, 여름 합숙을 거쳐 이제 신입생에게 클립보드를 내미는 쪽이 되었다. 누구라도 같은 순서를 겪으면 그럴 수 있었다. 책상 위 포스트잇과 엄마의 문자는 아직 그 자리에 있다.",
+    "tactics": [
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s1",
+      "what": "개강 날 정문에서 물티슈와 함께 '연합 봉사 동아리' 전단을 건넸다. 봉사 시간 인정, 해외 봉사, 선배 멘토링을 내세웠다.",
+      "signal": "전단에 주소도 전화번호도 없이 QR 코드와 SNS 아이디뿐이다.",
+      "cases": [
+       "w028",
+       "c024",
+       "c038",
+       "v101"
+      ],
+      "say": "운영하는 단체 이름과 연락처가 적힌 자료가 있으면 그걸로 볼게요."
+     },
+     {
+      "code": "설문미끼",
+      "scene": "ch1_s2",
+      "what": "다트와 간식 뒤에 '환영회 안내용' 신청서를 내밀었다. 번호, 기숙사 여부, 종교 유무를 적게 했다.",
+      "signal": "광장의 다른 부스와 달리 총동아리연합회 등록 팻말이 없다. 봉사 동아리 신청서에 종교 칸이 있다.",
+      "cases": [
+       "w028",
+       "w017",
+       "v105"
+      ],
+      "say": "번호는 안 적을게요. 총동연에 등록된 동아리인지 먼저 확인할게요."
+     },
+     {
+      "code": "우연가장",
+      "scene": "ch1_s3",
+      "what": "'오늘 가입한 다른 학교 신입'이 나타나 고향이 바로 옆이라며 금방 친해졌고, 환영회에 같이 가자고 했다.",
+      "signal": "오늘 처음 왔다는 사람이 천막 안 물건 자리를 알고 있다.",
+      "cases": [
+       "c095",
+       "c100",
+       "w014"
+      ],
+      "say": "반가워요. 그런데 여기는 어떻게 알게 됐어요?"
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch1_s5c",
+      "what": "운영 단체를 묻자 '청년 문화 재단에서 지원받는다'고만 하고, 묻지도 않은 '종교와 상관없다'를 먼저 말했다.",
+      "signal": "재단 이름은 끝내 나오지 않는다. 묻지 않은 말을 먼저 부인한다.",
+      "cases": [
+       "w007",
+       "v070",
+       "c085"
+      ],
+      "say": "재단의 정확한 이름을 알려 주시면, 확인하고 갈게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch1_s5",
+      "what": "환영회에서 '가족 같은 봉사단', '좋은 학교 다니는 멀쩡한 사람들'을 강조했다. 신입이라던 사람들이 이미 서로 아는 사이였고, 고민 자기소개를 수첩에 적는 사람이 있었다.",
+      "signal": "처음 온 사람이 나 말고 거의 없다. 내 고민을 누군가 적고 있다.",
+      "cases": [
+       "c091",
+       "c100",
+       "c030",
+       "c049"
+      ],
+      "say": "고민 얘기는 친해지고 나서 할게요."
+     },
+     {
+      "code": "정체숨김",
+      "scene": "ch2_s1",
+      "what": "진짜 봉사 활동을 하고 확인서를 나눠 주었지만, 발급처는 동아리 이름이 아닌 처음 보는 재단이었다.",
+      "signal": "확인서 직인이 동아리 이름과 다르고, 학교가 인정하는 기관인지 알 수 없다.",
+      "cases": [
+       "c097",
+       "v160"
+      ],
+      "say": "이 확인서가 학교에서 인정되는지 학과 사무실에 먼저 물어볼게요."
+     },
+     {
+      "code": "소속감",
+      "scene": "ch2_s1",
+      "what": "봉사가 끝나자 '너한테 딱 맞는 선배'를 멘토로 붙여 주겠다고 했다.",
+      "signal": "만난 지 3주 된 단체가 나만을 위한 1:1 멘토를 만들어 준다.",
+      "cases": [
+       "c118",
+       "w038",
+       "c023"
+      ],
+      "say": "멘토는 괜찮아요. 공개된 봉사 활동에만 나갈게요."
+     },
+     {
+      "code": "고민파고들기",
+      "scene": "ch2_s2",
+      "what": "처음 보는 멘토가 수아에게만 한 이야기(새터, 엄마의 미용실)를 이미 알고 있었다. '인성 멘토링' 워크북으로 매주 1:1 만남을 시작했다.",
+      "signal": "한 사람에게만 한 이야기가 다른 사람에게 넘어가 있다.",
+      "cases": [
+       "v064",
+       "v154",
+       "c050"
+      ],
+      "say": "그 얘기는 수아한테만 했는데요. 어떻게 아세요?"
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch2_s2b",
+      "what": "멘토링을 거절하자 '그냥 인사만', '언니로 밥 한 번'으로 모양을 바꿔 같은 사람을 다시 붙였다.",
+      "signal": "거절한 부탁이 이름만 바뀌어 돌아온다.",
+      "cases": [
+       "w038",
+       "v109"
+      ],
+      "say": "아까 말씀드렸어요. 따로 만나는 건 안 할게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch2_s4",
+      "what": "봉사 확인서 정리를 멘토링 출석과 묶고, 화·목 저녁 고정 일정을 잡으려 했다.",
+      "signal": "봉사의 대가가 다른 일정에 걸린다. 알림 목록이 한 단체로 가득 찬다.",
+      "cases": [
+       "c118",
+       "c069",
+       "v060"
+      ],
+      "say": "확인서는 봉사한 시간대로 주세요. 멘토링은 하지 않을게요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s1",
+      "what": "인성 멘토링이 끝나자 '인문학 말고 고전'을 권했다. 프린트에는 책 이름도, 지은이도 없었다.",
+      "signal": "공부의 이름이 바뀔 때마다 설명이 없고, 무엇을 읽는지 말해 주지 않는다.",
+      "cases": [
+       "c050",
+       "v099",
+       "v100",
+       "v056",
+       "v072"
+      ],
+      "say": "무슨 책을 누가 가르치는지 먼저 알려 주세요. 안 되면 여기까지 할게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s2",
+      "what": "'지난주부터 시작했다'는 수아가 '더 깊게 하고 싶다'며 옆에서 분위기를 만들었다. 장·절처럼 생긴 숫자가 붙은 구절을 짝지어 풀었다.",
+      "signal": "옆자리 친구의 프린트가 '지난주부터'라기엔 너무 낡았다. '고전'이 낯익은 경전의 모양이다.",
+      "cases": [
+       "v117",
+       "v057",
+       "v155",
+       "v121"
+      ],
+      "say": "경전 공부라면 경전 공부라고, 어느 단체인지 먼저 말해 주세요."
+     },
+     {
+      "code": "단계적공개",
+      "scene": "ch3_s3",
+      "what": "1박 2일 '청년 문화 축제 겸 수련회'를 공지하면서 주최와 장소는 알리지 않고 '가 보면 안다'고만 했다.",
+      "signal": "주최·장소·프로그램을 물으면 '설명하면 재미없다', '왜요? 뭐가 걱정돼요?'가 돌아온다.",
+      "cases": [
+       "c045",
+       "v109",
+       "w016"
+      ],
+      "say": "주최와 장소, 프로그램표를 받기 전에는 가지 않을게요."
+     },
+     {
+      "code": "사회적증거",
+      "scene": "ch3_s4",
+      "what": "큰 무대와 합창으로 백 명이 함께 환호하게 하고, 꽃밭의 '뜻'은 나중에 알게 된다며 말해 주지 않았다.",
+      "signal": "누구를 노래하는지 나오지 않는다. 모두가 처음 온 나에게만 웃어 준다.",
+      "cases": [
+       "c045",
+       "c046",
+       "v087"
+      ],
+      "say": "뜻을 지금 말해 줄 수 없다면, 저는 여기까지만 볼게요."
+     },
+     {
+      "code": "비밀유지",
+      "scene": "ch4_s1",
+      "what": "새 강사가 배운 것을 밖에서 말하지 말 것, 수강생끼리 번호를 교환하지 말 것, SNS를 줄일 것을 약속하게 했다. '부모님은 이해 못 하신다'고 했다.",
+      "signal": "좋은 공부라면서 숨기라고 한다. 같이 배우는 사람끼리도 연락할 길을 막는다.",
+      "cases": [
+       "v059",
+       "v122",
+       "w039",
+       "w022",
+       "w021"
+      ],
+      "say": "말하면 안 되는 공부면 하지 않을게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s2",
+      "what": "'봉사 간다고 하면 된다, 거짓말 아니다'라는 둘러댈 말을 주고, 친구 생일날 '꼭 와야 하는 특강'을 잡았다.",
+      "signal": "친구에게 할 말을 남이 정해 주고, 오래된 약속과 새 일정이 같은 시간에 겹친다.",
+      "cases": [
+       "v063",
+       "c009",
+       "w022"
+      ],
+      "say": "친구 생일이 먼저예요. 특강은 다음에 들을게요."
+     },
+     {
+      "code": "정보통제",
+      "scene": "ch4_s3",
+      "what": "가까운 사람의 걱정을 '잘 가고 있다는 뜻', 막는 일을 '시험'이라고 부르고, 상담소에 가자고 하면 따라가지 말고 먼저 알리라고 했다. '지금 흔들리면 이런 기회 다시 안 온다'며 서두르게 했다.",
+      "signal": "걱정해 주는 사람과 바깥 상담을 미리 '나쁜 것'으로 정해 둔다.",
+      "cases": [
+       "v124",
+       "v123",
+       "v022",
+       "c017"
+      ],
+      "say": "걱정하는 사람 얘기는 제가 직접 들어 볼게요."
+     },
+     {
+      "code": "시간독점",
+      "scene": "ch4_s3",
+      "what": "여름방학 5주 넘는 '합숙 봉사' 일정표를 내밀었다. 새벽부터 밤까지 빈칸이 없고, 휴대폰은 보관하게 되어 있었다.",
+      "signal": "방학 일정표에 집에 다녀오는 날이 없다.",
+      "cases": [
+       "c016",
+       "w035"
+      ],
+      "say": "방학엔 집에 갈 거예요. 일정은 제가 정할게요."
+     },
+     {
+      "code": "관계단절",
+      "scene": "ch4_s4",
+      "what": "수아에게 한 말을 듣고 바로 연락해, 엄마에게 '학교 봉사 합숙이라 못 간다', '힘들어서 아무도 안 만나고 공부만 한다'고 말하라고 했다.",
+      "signal": "엄마에게 할 말을 남이 써서 보낸다. 친구에게 한 말이 한나절 만에 다른 사람에게 가 있다.",
+      "cases": [
+       "w035",
+       "v150",
+       "c015"
+      ],
+      "say": "엄마한테 할 말은 제가 정할게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s1",
+      "what": "합숙에서 '2학기 새 친구 몇 명' 다짐서에 기한과 서명을 받고, 데려온 사람 수를 막대그래프로 붙였다. 휴대폰은 하루 10분만 돌려주었다.",
+      "signal": "봉사 동아리에서 세는 것이 봉사 시간이 아니라 사람 수다.",
+      "cases": [
+       "c044",
+       "c080",
+       "c016"
+      ],
+      "say": "사람 수를 적는 다짐은 하지 않을게요."
+     },
+     {
+      "code": "금전요구",
+      "scene": "ch5_s2",
+      "what": "다섯 달 무료였던 공부 끝에 단체의 진짜 이름을 밝히면서, 같은 날 교재 세트와 회비를 말했다. '받은 만큼 나누라'고 했다.",
+      "signal": "정체와 돈이 같은 날 나온다. 지금까지의 무료가 빚처럼 돌아온다.",
+      "cases": [
+       "v042",
+       "c088",
+       "v047"
+      ],
+      "say": "처음부터 이름을 말해 줬어야죠. 돈은 내지 않을게요."
+     },
+     {
+      "code": "노동착취",
+      "scene": "ch5_s3",
+      "what": "2학기 개강 날 정문에서 물티슈와 전단을 들고, 3월에 들었던 문장을 거의 그대로 신입생에게 말을 걸게 했다.",
+      "signal": "내가 받았던 미끼를 내가 건네고 있다.",
+      "cases": [
+       "w028",
+       "c029",
+       "v164"
+      ],
+      "say": "(신입생에게) 총동연 등록 동아리인지 꼭 확인해 봐요."
+     },
+     {
+      "code": "죄책감",
+      "scene": "ch5_s4",
+      "what": "합숙이 끝난 뒤, 돈과 정체를 묻는 사람에게는 여러 사람이 번갈아 전화해 '서운하다', '의심이 들 때가 제일 위험하다'고 했다. 그사이 엄마와 친구에게는 '바쁘다'는 답만 남았다.",
+      "signal": "질문한 내가 미안해지게 만든다. 의심 자체를 위험이라고 부른다.",
+      "cases": [
+       "w027",
+       "v124"
+      ],
+      "say": "질문한 건 미안할 일이 아니에요. 대답을 듣고 싶어요."
+     }
+    ],
+    "real_cases": [
+     "열심인 신도에게 신입을 가르치는 리더 역할을 맡기고, 기한을 정해 새 사람을 데려오겠다는 각서를 쓰게 한 경우가 있었다. 포교 실적을 포인트로 매겨 경쟁을 시키기도 했다. (c029, c044, c080)",
+     "탈퇴한 사람들은 교리보다 관계 때문에 깊이 빠졌다고 돌아보았다. 이상하다고 느낀 뒤에도 선생님과의 관계 때문에 한 달 넘게 계속 나갔다는 증언도 있다. (w023, w033)",
+     "비밀 요구에 의심이 생겨 직접 검색해 본 사람은 같은 순서를 겪은 사례를 여럿 찾아냈고, 멘토가 실수로 보낸 노래 가사 한 줄을 검색하다 정체를 알게 된 사람도 있었다. 돌아올 계기는 대개 이런 작은 확인 한 번이었다. (v034, w041)"
+    ],
+    "help": "혼자 판단하기 어렵다면 먼저 믿을 수 있는 친구·가족 한 사람에게 있는 그대로 이야기하자. 처음 보는 동아리라면 학교 총동아리연합회나 학생지원 부서에 등록 여부를 물어보고, 봉사 시간은 학과 사무실에 인정 기관인지 확인하자. 학교 학생상담센터는 재학생이면 무료로 상담받을 수 있고, 지역 정신건강복지센터와 공공 상담 전화도 이용할 수 있다. 돈을 요구받거나 위협을 느끼거나 가족과 연락이 끊긴 경우에는 경찰(112)에 상담할 수 있다. 받은 메시지·사진·자료는 지우지 말고 보관해 두자."
+   }
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+/* 화면 스타일 시안 3종 (12/14) — #stage[data-theme=...]
+   A messenger : 흰 바탕 · 검은 글자 · 둥근 카드. 휴대폰 메신저 앱 같은 일상의 화면 (참고: iMessage·카카오톡, Emily is Away, Simulacra)
+   B editorial : 미색 종이 · 명조 본문 · 가는 괘선. 오른쪽 세로 단에 대사가 쌓이는 읽는 화면 (참고: Disco Elysium 대화 단, 잡지 지면)
+   C noir      : 검은 화면 · 흰 자막. 영화 자막처럼 가운데 아래 한 줄, 위아래 레터박스 (참고: Her Story·Telling Lies, Paranormasight)
+   공통: 판 배치(위치·크기)는 style.css 그대로, 여기서는 색·글꼴·테두리만 바꾸고 꼭 필요한 배치만 고친다. */
+
+#hist { display: none; }
+
+body[data-theme="messenger"], body[data-theme="noir"] { font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; }
+body[data-theme="editorial"] { font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif; }
+#stage[data-theme="messenger"], #stage[data-theme="editorial"], #stage[data-theme="noir"] { user-select: none; }
+#stage:not([data-theme="classic"]) .opt .num { font-family: "Pretendard Variable", Pretendard, sans-serif; }
+
+/* A 메신저는 messenger.css (12/14 확정, 기본 화면) */
+
+/* ════════════ B 에디토리얼 ════════════ */
+#stage[data-theme="editorial"] {
+  --ink: #141414; --ink2: #2b2b2b; --ink3: #4a4740; --muted: #6a665c; --paper: #141414; --night: #f1eee6; --deep: #e9e6dd;
+  --panel: transparent; --line: #141414; --mint: #141414; --gold: #141414; --rose: #141414; --sky: #4a4740; --focus: #141414;
+  --serif: "Noto Serif KR", "Nanum Myeongjo", serif;
+  background: #e9e6dd; color: #141414;
+
+  .ph { color: #4a4740; }
+  .ph b { color: #141414; font-family: var(--serif); font-weight: 700; }
+  .ph-bg { background: repeating-linear-gradient(0deg, #d6d2c6 0 1px, #dedace 1px 6px); }
+  .ph-cg { background: repeating-linear-gradient(90deg, #cbc6b8 0 1px, #d4cfc2 1px 6px); }
+  .ph-item { background: #f7f5ef; border: 1px solid #141414; color: #141414; }
+  .ph-por { background: #cfcabd; border: 1px solid #141414; border-bottom: 0; border-radius: 0; color: #141414; }
+  .ph-por b { color: #141414; }
+
+  /* 오른쪽 세로 단: 지나간 대사(흐리게) → 이름 괘선 → 지금 대사 */
+  #box { left: auto; right: 0; top: 0; bottom: 0; width: 400px; min-height: 0; background: #f1eee6f7; border: 0;
+    border-left: 1px solid #141414; box-shadow: none; padding: 64px 34px 40px; display: flex; flex-direction: column; justify-content: flex-end; }
+  #hist { display: flex; flex-direction: column; gap: 14px; margin-bottom: 22px; }
+  .hl { font-family: var(--serif); font-size: 14px; line-height: 1.75; color: #8b877c; }
+  .hl b { display: block; font-family: "Pretendard Variable", sans-serif; font-size: 11px; letter-spacing: .18em; color: #a39f93; font-weight: 600; }
+  .hl.narr, .hl.think { font-style: normal; }
+  #name { position: static; background: none; color: #141414; padding: 10px 0 0; border-top: 1px solid #141414; margin-bottom: 10px;
+    font-size: 12px; letter-spacing: .2em; font-weight: 700; }
+  #name.hidden { display: block !important; visibility: hidden; }
+  #text { font-family: var(--serif); color: #141414; font-size: 19px; line-height: 1.85; }
+  #box.narr #text { color: #2f2d29; }
+  #box.think #text { color: #5d594f; }
+  #box.me #name { background: none; }
+  #more { color: #141414; right: 34px; bottom: 16px; }
+
+  #choices { left: auto; width: 400px; background: #f1eee6; border-left: 1px solid #141414; justify-content: flex-end; align-items: stretch;
+    padding: 64px 34px 40px; gap: 0; }
+  #choices .q { font-family: var(--serif); text-align: left; color: #141414; font-size: 17px; margin-bottom: 18px; }
+  #choices .q.small { font-family: inherit; font-size: 12px; color: #6a665c; margin-bottom: 12px; }
+  .opt { width: 100%; background: transparent; color: #141414; border: 0; border-top: 1px solid #141414; border-radius: 0;
+    padding: 14px 4px; font-family: var(--serif); font-size: 16px; }
+  .opt:last-child { border-bottom: 1px solid #141414; }
+  .opt:hover, .opt:focus-visible { background: #141414; color: #f1eee6; border-color: #141414; }
+  .opt .num { background: transparent; color: inherit; border: 1px solid currentColor; font-size: 11px; }
+  #choices.input textarea, #choices .row, .chatlog { width: 100%; }
+  #choices.input textarea { background: #f7f5ef; color: #141414; border: 1px solid #141414; font-family: var(--serif); }
+  .bub { background: transparent; border: 0; border-left: 1px solid #141414; font-family: var(--serif); }
+  .bub.me { background: transparent; border-left: 0; border-right: 1px solid #141414; text-align: right; }
+
+  #menu button, .ep-btns button, .md button, .title-btns button, .db button {
+    background: transparent; color: #141414; border: 1px solid #141414; border-radius: 0; font-size: 12px; letter-spacing: .08em; }
+  #menu button { border: 0; background: #f1eee6cc; }
+  #menu button:hover, .ep-btns button:hover, .md button:hover, .title-btns button:hover, .db button:hover, #menu button.on { background: #141414; color: #f1eee6; }
+  button.primary { background: #141414 !important; color: #f1eee6 !important; }
+  button.primary:hover { background: #333 !important; }
+
+  #card { background: #e9e6dd; gap: 10px; }
+  .c-no { font-size: 0; }
+  .c-no::before { content: attr(data-no); font-family: var(--serif); font-size: 110px; line-height: 1; color: #141414; font-weight: 400; }
+  .c-title { font-family: var(--serif); color: #141414; font-size: 30px; padding: 14px 40px 0; border-top: 1px solid #141414; }
+  .c-date { color: #4a4740; font-size: 13px; letter-spacing: .2em; }
+  .c-hint { color: #6a665c; }
+
+  #phone { background: #f7f5ef; border: 7px solid #141414; border-radius: 26px; }
+  .ph-top { color: #141414; }
+  .ph-msg { background: #e4e0d5; border-radius: 4px; }
+  .ph-from { color: #6a665c; }
+  .ph-t { color: #141414; }
+  #sig { color: #141414; text-shadow: none; font-family: var(--serif); font-size: 36px; right: 440px; }
+
+  #screen { background: #e9e6dd; }
+  #screen.title h1 { font-family: var(--serif); color: #141414; text-shadow: none; font-weight: 700; letter-spacing: .04em; font-size: 50px; }
+  .sub { font-family: var(--serif); color: #4a4740; }
+  .keys, .foot { color: #6a665c; }
+  .eps { gap: 22px; }
+  .ep { background: transparent; border: 0; border-top: 2px solid #141414; padding: 12px 0 0; }
+  .ep-label { color: #6a665c; letter-spacing: .16em; font-size: 11px; }
+  .ep-title { font-family: var(--serif); color: #141414; font-weight: 700; }
+  .ep-tag { font-family: var(--serif); color: #4a4740; }
+  .ep-end { color: #6a665c; }
+
+  .db { width: 720px; }
+  .db h2 { font-family: var(--serif); color: #141414; font-size: 34px; }
+  .db h3 { color: #141414; border-bottom: 0; border-top: 1px solid #141414; padding: 10px 0 0; font-size: 12px; letter-spacing: .2em; }
+  .db-kind { color: #6a665c; letter-spacing: .16em; }
+  .db-sum, .help { font-family: var(--serif); color: #2b2b2b; }
+  .help.small { font-family: inherit; color: #4a4740; }
+  .sc { border: 1px solid #141414; border-radius: 0; color: #141414; font-family: var(--serif); }
+  .sc.got { background: #141414; color: #f1eee6; border-color: #141414; }
+  .sc.miss { color: #141414; border-color: #141414; }
+  .tac { background: transparent; border-left: 0; border-bottom: 1px solid #c9c4b6; padding: 12px 0; }
+  .tac.got, .tac.miss { border-color: #c9c4b6; }
+  .tac-what { font-family: var(--serif); }
+  .code { background: transparent; border: 1px solid #141414; color: #141414; }
+  .mark.got { background: #141414; color: #f1eee6; padding: 1px 6px; }
+  .mark.miss { border: 1px solid #141414; color: #141414; padding: 0 6px; }
+  .tac-sig { color: #141414; }
+  .say li { color: #141414; font-family: var(--serif); }
+  .mylog, .real { font-family: var(--serif); }
+  .lp { color: #6a665c; }
+  .ln { color: #4a4740; }
+  .offpath { background: transparent; border: 1px solid #c9c4b6; color: #4a4740; }
+  .offpath summary { color: #141414; }
+  .helpbox { background: transparent; border: 1px solid #141414; }
+  #modal { background: #14141466; }
+  .md { background: #f1eee6; border: 1px solid #141414; border-radius: 0; }
+  .md h2 { font-family: var(--serif); color: #141414; }
+  .opts { border: 1px solid #c9c4b6; }
+  .opts legend { color: #4a4740; }
+  .opts label { border: 1px solid #141414; }
+  .opts label:has(input:checked) { background: #141414; color: #f1eee6; }
+  .opts input { accent-color: #141414; }
+  .sample { font-family: var(--serif); color: #2b2b2b; }
+}
+/* 가로 판: 인물·사물·휴대폰을 왼쪽 그림 칸 안으로 */
+#stage[data-theme="editorial"]:not(.portrait) #por { right: 440px; }
+#stage[data-theme="editorial"]:not(.portrait) #item { left: calc(50% - 200px); }
+/* 세로 판(휴대폰): 대사 단은 아래 종이 판, 선택지는 아래에서 올라오는 판 */
+#stage.portrait[data-theme="editorial"] #box { left: 0; right: 0; top: auto; bottom: 0; width: auto; min-height: 300px; border-left: 0;
+  border-top: 1px solid #141414; padding: 30px 30px 40px; }
+#stage.portrait[data-theme="editorial"] #hist .hl:not(:last-child) { display: none; }
+#stage.portrait[data-theme="editorial"] .hl { font-size: 17px; }
+#stage.portrait[data-theme="editorial"] #name { font-size: 15px; }
+#stage.portrait[data-theme="editorial"] #choices { left: 0; width: auto; top: auto; max-height: 75%; border-left: 0; border-top: 1px solid #141414; padding: 30px 26px 40px; }
+#stage.portrait[data-theme="editorial"] #por { bottom: 300px; }
+#stage.portrait[data-theme="editorial"] #sig { right: 40px; }
+#stage.portrait[data-theme="editorial"] .db { width: 100%; }
+
+/* ════════════ C 누아르 ════════════ */
+#stage[data-theme="noir"] {
+  --ink: #f5f5f5; --ink2: #d4d4d4; --ink3: #a3a3a3; --muted: #8a8a8a; --paper: #f5f5f5; --night: #000; --deep: #000;
+  --panel: transparent; --line: #3a3a3a; --mint: #f5f5f5; --gold: #f5f5f5; --rose: #8a8a8a; --sky: #bdbdbd; --focus: #fff;
+  background: #000; color: #f5f5f5;
+
+  /* 레터박스 + 아래쪽 어둡게 (자막이 그림 위에서도 읽히게) */
+  #bg, #cg { top: 44px; bottom: 44px; }
+  #bg::after, #cg::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(transparent 50%, #000000d9 100%); }
+  .ph { color: #777; }
+  .ph b { color: #cfcfcf; font-weight: 500; letter-spacing: .1em; }
+  .ph-bg { background: repeating-linear-gradient(0deg, #151515 0 2px, #111 2px 4px); }
+  .ph-cg { background: repeating-linear-gradient(0deg, #1d1d1d 0 2px, #181818 2px 4px); }
+  .ph-item { background: #e6e6e6; border: 0; color: #111; }
+  .ph-item b { color: #111; }
+  .ph-por { background: linear-gradient(#2c2c2c, #0e0e0e); border: 1px solid #444; border-bottom: 0; border-radius: 0; color: #bbb; }
+  .ph-por b { color: #eee; }
+  #por { z-index: 1; }
+
+  #box { left: 110px; right: 110px; bottom: 54px; min-height: 0; background: none; border: 0; box-shadow: none; padding: 0; text-align: center; z-index: 7; }
+  #name { position: static; display: block; background: none; color: #9a9a9a; padding: 0; margin-bottom: 8px; font-size: 13px; letter-spacing: .3em; }
+  #text { color: #fff; font-size: 21px; font-weight: 500; line-height: 1.65; text-shadow: 0 2px 10px #000, 0 0 3px #000; }
+  #box.narr #text { color: #d2d2d2; font-weight: 400; }
+  #box.think #text { color: #a9a9a9; font-weight: 300; }
+  #box.me #name { background: none; color: #f5f5f5; }
+  #more { position: static; display: block; margin-top: 6px; color: #777; font-size: 10px; }
+
+  #choices { background: #000000cc; gap: 4px; }
+  #choices .q { color: #fff; font-weight: 400; letter-spacing: .02em; margin-bottom: 18px; }
+  #choices .q.small { color: #8a8a8a; }
+  .opt { width: 600px; background: transparent; color: #d9d9d9; border: 0; border-bottom: 1px solid #2c2c2c; border-radius: 0; padding: 14px 16px; }
+  .opt:hover, .opt:focus-visible { background: #fff; color: #000; border-color: #fff; }
+  .opt .num { background: transparent; color: inherit; border: 1px solid currentColor; opacity: .7; }
+  .opt.ghost { border-bottom-style: dashed; color: #9a9a9a; }
+  #choices.input textarea { background: #0d0d0d; color: #fff; border: 1px solid #444; }
+  .bub { background: #111; border: 1px solid #333; }
+  .bub.me { background: #fff; color: #000; border-color: #fff; }
+  .bub.me .bub-who { color: #555; }
+
+  #menu { top: 8px; }
+  #menu button { background: transparent; color: #8a8a8a; border: 0; letter-spacing: .12em; font-size: 12px; }
+  #menu button:hover, #menu button.on { background: transparent; color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+  .ep-btns button, .md button, .title-btns button, .db button { background: transparent; color: #f5f5f5; border: 1px solid #f5f5f5; border-radius: 0; }
+  .ep-btns button:hover, .md button:hover, .title-btns button:hover, .db button:hover { background: #fff; color: #000; }
+  button.primary { background: #fff !important; color: #000 !important; }
+  button.primary:hover { background: #d9d9d9 !important; }
+
+  #card { background: #000; gap: 16px; }
+  .c-no { color: #777; font-size: 12px; letter-spacing: .6em; }
+  .c-title { color: #fff; font-size: 34px; font-weight: 300; letter-spacing: .12em; }
+  .c-title::after { content: ""; display: block; width: 36px; height: 1px; background: #666; margin: 18px auto 0; }
+  .c-date { color: #8a8a8a; font-size: 13px; letter-spacing: .25em; }
+  .c-hint { color: #555; }
+
+  #phone { background: #050505; border: 1px solid #3a3a3a; border-radius: 28px; box-shadow: 0 0 0 6px #121212; }
+  .ph-top { color: #8a8a8a; }
+  .ph-msg { background: #1a1a1a; border-radius: 14px; }
+  .ph-from { color: #8a8a8a; }
+  .ph-t { color: #f0f0f0; }
+  #sig { color: #fff; text-shadow: 0 0 12px #000; font-weight: 200; font-size: 34px; }
+
+  #screen { background: #000; }
+  #screen.title h1 { color: #fff; text-shadow: none; font-weight: 200; letter-spacing: .35em; font-size: 42px; }
+  .sub { color: #9a9a9a; font-weight: 300; }
+  .keys, .foot { color: #6f6f6f; }
+  .ep { background: transparent; border: 1px solid #262626; }
+  .ep:not(.off):hover { border-color: #888; }
+  .ep-label { color: #8a8a8a; letter-spacing: .15em; }
+  .ep-title { color: #fff; font-weight: 400; }
+  .ep-tag { color: #9a9a9a; }
+  .ep-end { color: #6f6f6f; }
+
+  .db h2 { color: #fff; font-weight: 300; letter-spacing: .06em; }
+  .db h3 { color: #9a9a9a; border-bottom: 1px solid #222; font-weight: 400; font-size: 12px; letter-spacing: .25em; }
+  .db-kind { color: #8a8a8a; letter-spacing: .2em; }
+  .db-sum, .help { color: #d4d4d4; font-weight: 300; }
+  .help.small { color: #8a8a8a; }
+  .sc { border: 1px solid #555; color: #aaa; }
+  .sc.got { background: #fff; color: #000; border-color: #fff; }
+  .sc.miss { color: #aaa; border-color: #555; }
+  .tac { background: #0b0b0b; border-left: 2px solid #333; }
+  .tac.got { border-color: #fff; }
+  .tac.miss { border-color: #555; }
+  .code { background: #1c1c1c; color: #ddd; }
+  .mark.got { color: #fff; }
+  .mark.miss { color: #8a8a8a; }
+  .tac-sig { color: #fff; }
+  .say li { color: #e5e5e5; }
+  .lp { color: #777; }
+  .ln { color: #aaa; }
+  .offpath { background: #0b0b0b; color: #9a9a9a; }
+  .offpath summary { color: #cfcfcf; }
+  .helpbox { background: #0b0b0b; border: 1px solid #333; }
+  #modal { background: #000000cc; }
+  .md { background: #0b0b0b; border: 1px solid #333; }
+  .md h2 { color: #fff; font-weight: 300; letter-spacing: .1em; }
+  .opts { border: 1px solid #262626; }
+  .opts legend { color: #9a9a9a; }
+  .opts label { border: 1px solid #333; }
+  .opts label:has(input:checked) { border-color: #fff; background: #1a1a1a; }
+  .opts input { accent-color: #fff; }
+  .sample { color: #d4d4d4; }
+}
+#stage.portrait[data-theme="noir"] #bg, #stage.portrait[data-theme="noir"] #cg { top: 70px; bottom: 70px; }
+#stage.portrait[data-theme="noir"] #box { left: 30px; right: 30px; bottom: 110px; padding: 0; }
+#stage.portrait[data-theme="noir"] #text { font-size: 25px; }
+#stage.portrait[data-theme="noir"] #name { font-size: 16px; }
+#stage.portrait[data-theme="noir"] #por { bottom: 330px; }
+#stage.portrait[data-theme="noir"] .opt { width: 100%; }
+#stage[data-theme="editorial"]:not(.portrait) .ph-bg, #stage[data-theme="editorial"]:not(.portrait) .ph-cg { padding-right: 420px; }
+#stage[data-theme="editorial"] .hl { color: #7a766b; }
+/* 누아르: 인물도 레터박스 안쪽에서 */
+#stage[data-theme="noir"]:not(.portrait) #por { bottom: 44px; height: 452px; }
+#stage.portrait[data-theme="noir"] #por { bottom: 70px; height: 620px; }
+
+/* 세로 판 글자 크기 (시안 규칙이 style.css의 세로 판 크기를 덮지 않게 다시 지정) */
+#stage.portrait[data-theme="editorial"] #text { font-size: 23px; }
+#stage.portrait[data-theme="editorial"] .opt { font-size: 20px; }
+#stage.portrait[data-theme="editorial"] #choices .q { font-size: 21px; }
+#stage.portrait[data-theme="editorial"] #choices .q.small { font-size: 15px; }
+#stage.portrait[data-theme="editorial"] #menu button, #stage.portrait[data-theme="noir"] #menu button { font-size: 16px; }
+#stage.portrait.big[data-theme="editorial"] #text { font-size: 26px; }

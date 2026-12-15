@@ -1,0 +1,200 @@
+{
+ "note": "설문 상담자 편 그림 덧붙임 (prevention/art/STYLE.md v1). 대본(story/*.json)은 콘텐츠 세션 몫이라 고치지 않고 여기서 덧씌운다.",
+ "protagonist_look": "the student Jiwoo: Korean person around 24, gender-ambiguous look, short slightly overgrown black hair, oversized heather gray hoodie, black backpack, tired but kind eyes",
+ "protagonist_ids": [
+  "cg_booth",
+  "cg_cake",
+  "cg_counselor_talk",
+  "cg_exit",
+  "cg_group_dinner",
+  "cg_hug_kitchen",
+  "cg_lecture",
+  "cg_mom_call",
+  "cg_newbie_meet",
+  "cg_phone_hide",
+  "cg_refuse",
+  "cg_riverside_walk",
+  "cg_survey",
+  "cg_tears"
+ ],
+ "light": {
+  "cafe_night": "warm amber pendant light inside, cold blue rain outside, one cold cyan glow from a phone screen on the counter",
+  "shared_flat": "dim warm ceiling light, cool blue night from the small window, lived-in and safe",
+  "campus_booth": "bright neutral afternoon daylight, the white canopy a little too clean and too cheerful",
+  "bus_stop_night": "cold blue night rain, orange traffic light reflections, the LED board the only steady light",
+  "haram_study_room": "soft warm lamp light, blinds half closed so the outside time of day cannot be told, cozy but a little too arranged, symmetrical chairs",
+  "riverside_park": "golden dusk light, warm steam from the cart, long cool shadows",
+  "center_classroom": "flat greenish white fluorescent light, blinds fully down, no sense of time outside, one tube slightly dimmer than the others",
+  "alley_night": "orange sodium streetlights, warm convenience store glow at the far end, cold wet blue shadows",
+  "counseling_center": "clean neutral morning daylight, balanced natural colors, calm and safe",
+  "hometown_kitchen": "warm natural evening kitchen light, steam, balanced homely colors, safe",
+  "station_cafe": "gray overcast afternoon light, muted neutral colors, ordinary"
+ },
+ "prompt": {
+  "item_survey": "Close-up of a tablet in a gray felt case lying on a cafe table, the screen shows a long survey form made of rows of small round answer bubbles and blank grey bars instead of words, the last part of the form has five empty input boxes, one box outlined in red, a paper coffee cup at the edge",
+  "item_card": "Close-up of a minimalist white business card on a dark wooden table, only thin gray bars where text would be, a small plain round emblem made of two concentric circles in one corner, slightly glossy cheap paper, no readable text",
+  "item_result": "Close-up of a printed personality result sheet on a table, a large nine-point circle diagram with lines between the points, one line stretched unusually long, an empty box below with a single gray bar, a small red pen circle drawn in the corner, no readable text",
+  "item_tests": "Close-up of a cafe table seen from above, an A4 sheet with a simple pencil drawing of a house, a tree and a person, the house drawn without a door, three small blank value cards picked out from a spread deck, colored pencils, no readable text",
+  "item_handout": "Close-up of a stack of numbered photocopied handouts on a folding desk, short paired lines shown as gray bars joined by hand-drawn arrows, no title, no emblem, no readable text, a hand reaching in from the edge to collect them back",
+  "item_lie_plan": "Close-up of a torn notebook page on a desk with a neat hand-drawn weekly table of seven columns, the cells filled with short scribbled pencil lines that cannot be read, one line at the bottom underlined twice, a tiny smiley face doodle in the corner, no readable text",
+  "item_postit": "Close-up of a single yellow sticky note on a plain white fridge door, a few short scribbled black ballpoint lines that cannot be read, pressed hard into the paper, a small fridge magnet beside it, no readable text"
+ },
+ "extra": {
+  "card": {
+   "card_ch1": "still life seen through a rain streaked cafe window at night, a lone tablet glowing cold blue on the counter, warm blurred lights behind, no people",
+   "card_ch2": "still life on a small cafe table, two paper cups side by side, a spread of colored pencils and a blank sheet of paper, gray afternoon light, no people",
+   "card_ch3": "still life of closed window blinds with flat fluorescent light leaking between the slats, a row of empty folding chairs in front, no people",
+   "card_ch4": "still life of a smartphone lying face down on a low table at night, a cold glow leaking from under it, a wall calendar with blank squares behind, no people",
+   "card_ch5": "a white canopy booth seen from far away across a bright street, tiny balloons, empty sidewalk, too bright and too clean, no people",
+   "card_ending": "still life of an open notebook and a pen on a desk by a window in the early morning, soft clean daylight, a cup of tea, calm, no people"
+  },
+  "explain": {
+   "explain_bg": "calm empty study desk by a large window in soft early morning daylight, a few sticky notes and a notebook, a plant, neutral balanced colors, quiet and safe, no people, wide empty space on the right half for text"
+  },
+  "title": {
+   "title_key": "a lone 24-hour cafe glowing warmly on a rainy night street in a Korean university district, seen from across the road, one small figure in a gray hoodie at the window seat, a gentle figure in a beige cardigan approaching the table with a tablet, warm inside and cold outside, wide empty dark sky area at the top"
+  },
+  "bg": {
+   "cafe_night_late": "the same second floor 24-hour cafe in a Korean university district at 3 am, almost empty, chairs stacked in a corner, one laptop left open glowing, rain on the big window, lighting: tired dim amber light, the cold cyan screen glow now larger",
+   "cafe_day": "second floor of a franchise cafe in a Korean university district on a bright weekday morning, window counter seats, students with iced coffee, lighting: clean neutral daylight, safe and ordinary",
+   "shared_flat_day": "small two-room rental apartment living room near a Korean university on a weekend morning, folding low table, clothes drying rack, sunlight on the floor, sneakers at the door, lighting: soft warm morning sun, safe",
+   "shared_flat_cold": "the same small two-room rental apartment living room late at night, a closed roommate's door with light under it, an unwashed cup on the folding table, a phone charging on the floor, lighting: cold blue night, only a small cold lamp on, lonely",
+   "haram_study_room_night": "the same small rented counseling room with two armchairs and a folding chair at night, blinds fully closed, a warm desk lamp, two mugs of tea, lighting: very warm lamp light but blinds shut, too cozy, time cannot be told",
+   "center_classroom_empty": "the same small classroom above a fried chicken shop after a session, folding desks pushed back, whiteboard wiped with faint traces, a stack of folding chairs, lighting: one flickering greenish fluorescent tube, empty and hollow",
+   "center_hallway": "narrow stairwell hallway of an older commercial building, the 4th floor landing, a plain glass door with a blank paper sign, a shoe rack with many pairs of sneakers, lighting: flat greenish fluorescent, slightly too quiet",
+   "campus_gate_day": "the main gate area of a modern Korean university on a weekday afternoon, wide plaza, students walking, a bus stop, generic modern buildings, no signage text, lighting: bright neutral daylight",
+   "lecture_corridor": "long corridor of a university lecture building between classes, lockers, a vending machine, big windows, a bulletin board with blank papers, lighting: gray afternoon daylight, ordinary",
+   "library_reading_room": "university library reading room at night, rows of partitioned desks with small lamps, a few empty seats with bags, big dark windows, lighting: warm desk lamps, quiet and safe",
+   "convenience_store_night": "inside a small Korean convenience store at night, the counter area with a cash register and a hot snack warmer, shelves of instant noodles, glass door to the dark street, lighting: bright white store light, warm and familiar",
+   "subway_car_night": "inside a mostly empty Seoul subway car late at night, long side seats, hanging handles, dark windows reflecting the lights, lighting: flat white subway light, tired",
+   "phone_bedroom_dark": "a small dark bedroom at night seen from the bed, a desk with a closed laptop, curtains closed, a phone screen lighting the ceiling a little, lighting: very dark blue room, one cold glow",
+   "hometown_living_room": "family apartment living room in a Korean provincial city in the evening, an old sofa, family photos as blank frames on the wall, a TV cabinet, folded laundry, lighting: warm natural lamp light, safe and homely",
+   "riverside_night": "riverside park in a big Korean city at night in winter, an empty bench, lit bike path, bridge lights reflected on dark water, lighting: cold blue night with warm bridge lights, open air, calm",
+   "station_exit_rain": "a subway station exit in a Korean city on a rainy evening, people with umbrellas, wet stairs, a street food stall with steam, lighting: wet orange streetlights and cold blue rain"
+  },
+  "cg": {
+   "cg_riverside_walk": "dusk at a riverside park, a gentle woman in a beige cardigan and round glasses walking beside the student, both holding warm fish-shaped pastries in paper bags, she is laughing kindly, dry reeds, long bridge lights",
+   "cg_phone_hide": "night in a small rental apartment, the student sitting on the floor turning the phone face down as a roommate in a black long padded jacket opens the door, a slightly guilty look, cold blue light",
+   "cg_mom_call": "the student standing at a bus stop at night in the rain, talking on the phone with a forced small smile, eyes looking down, a transparent umbrella, cold blue light with orange reflections",
+   "cg_refuse": "a quiet late night cafe, the student politely pushing a tablet back across the table to a gentle woman in a beige cardigan, a calm firm face, rain on the window, warm lamp light",
+   "cg_hug_kitchen": "a warm family apartment kitchen in the evening, a woman in her early 50s in a burgundy cardigan hugging the student tightly, stew steaming on the stove, soft homely light",
+   "cg_counselor_talk": "a university counseling center room in the morning, a calm middle-aged counselor listening across a small table, the student talking with hands around a paper cup, soft neutral daylight, safe",
+   "cg_newbie_meet": "bright spring campus, the student in a hoodie gently stopping a nervous freshman in an oversized beige padded coat away from a white canopy booth in the distance, a protective gesture, clean daylight",
+   "cg_group_dinner": "a small group of six friendly young people eating together at a cheap Korean restaurant table, the student in the middle laughing, a gentle woman in a beige cardigan pouring water for everyone, warm but slightly too perfect light"
+  },
+  "item_extra": {
+   "item_flyer": "Close-up of a simple pastel flyer for a free personality test on a cafe table, only blank gray bars where text would be, a cute simple illustration of a smiling cloud, a tear-off coupon edge, no readable text",
+   "item_coupon": "Close-up of a small paper coffee coupon and a paper cup sleeve on a table, only gray bars instead of text, a small stamp mark, no readable text",
+   "item_calendar": "Close-up of a desk wall calendar page with blank squares, three evenings each week circled in red pen, more and more circles toward the end of the month, no readable numbers",
+   "item_gift_box": "Close-up of a small handmade gift box of cookies tied with a ribbon on a low table, a blank folded card tucked under the ribbon, warm light, no readable text",
+   "item_certificate": "Close-up of a blank completion certificate in a cheap gold-edged paper frame on a folding desk, ornamental border, gray bars instead of text, no emblem, no readable text",
+   "item_notebook_verses": "Close-up of an open spiral notebook with neat pencil notes as scribbled lines, little arrows connecting short lines, a few lines highlighted in yellow, no readable text",
+   "item_umbrella": "Close-up of a transparent plastic umbrella leaning on a door frame, rain drops on it, a small hand-tied ribbon on the handle, cold night light",
+   "item_phone_down": "Close-up of a smartphone lying face down on a wooden floor at night, a thin cold glow from the edges, a tangled charging cable"
+  }
+ },
+ "extra_expressions": {
+  "haram": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "whisper",
+   "pleading",
+   "proud"
+  ],
+  "hansol": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "angry",
+   "firm"
+  ],
+  "mom": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "teary",
+   "angry"
+  ],
+  "seo": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "cold",
+   "proud",
+   "firm"
+  ],
+  "dohyun": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "cold",
+   "laugh"
+  ],
+  "newbie": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "teary",
+   "happy"
+  ]
+ },
+ "seeds_base": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  97
+ ],
+ "seeds_expr": [
+  11,
+  23,
+  37,
+  41
+ ]
+}

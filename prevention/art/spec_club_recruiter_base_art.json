@@ -1,0 +1,419 @@
+{
+ "version": 2,
+ "note": "다정한 덫 club_recruiter base pixel (prevention/art/STYLE.md v1)",
+ "out_dir": "prevention_club_recruiter",
+ "style": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, bottom quarter kept simple and calm for a dialogue box",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, large calm empty area in the center for a title, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  97
+ ],
+ "candidates": [
+  {
+   "id": "gate_morning",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Main gate of a modern Korean university on a weekday morning, wide stone gate pillars, a crosswalk with white stripes in front, a bus stop and shops across the road, clear morning light, season-neutral framing with street trees mostly out of frame, no blossoms, no snow, no autumn leaves"
+  },
+  {
+   "id": "club_street",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Wide plaza in front of a university student union building in the afternoon, two long rows of white canopy club booths with folding tables and blank standing signs, speakers on stands, one separate white tent at the far end where the plaza meets the sidewalk toward the gate, season-neutral framing, no blossoms, no snow"
+  },
+  {
+   "id": "campus_cafe",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small independent cafe across the street from a Korean university, wooden two-person tables, a corner seat by the window, menu board with blurred lines, paper cups, warm early evening light"
+  },
+  {
+   "id": "union_office",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Cramped student club union office on the third floor of a university student union building, shelves of binders with blank spines, a bulletin board covered in pinned papers, a laptop on a cluttered desk, fluorescent light, afternoon"
+  },
+  {
+   "id": "party_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Rented party room on the second floor above shops near a university gate, long tables pushed together with paper plates and snack trays, a switched-off karaoke screen, warm string lights on the wall, evening"
+  },
+  {
+   "id": "dorm_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Two-person university dormitory room at night, two single beds and two desks facing the walls, one desk piled with tutoring workbooks and sticky notes, a small shared fridge, a window with blinds half down, warm desk lamps"
+  },
+  {
+   "id": "stream_path",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Paved walking path along a city stream on an early spring Saturday morning, concrete embankment, low bare shrubs, apartment towers in the distance, a few volunteer trash bags and tongs gathered near a bench, pale cool light"
+  },
+  {
+   "id": "daon_space",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Unmarked rented room on the third floor of an older commercial building, one long table with folding chairs, a whiteboard with faint marker traces, a water dispenser, a shoe rack by a glass door with a blank paper sign taped on it, blinds pulled down, fluorescent light"
+  },
+  {
+   "id": "campus_night_path",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Uphill road on a Korean university campus at night between the library and the dormitory, warm streetlamps, a bench under a lamp, dark building silhouettes with a few lit windows, trees only as dark shapes, season-neutral"
+  },
+  {
+   "id": "retreat_garden",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Garden of a mountain retreat center at night, lit flowerbeds in neat geometric patterns, a small round pond with a fountain, stone paths, a large assembly hall glowing behind the trees, dark mountain ridge"
+  },
+  {
+   "id": "counseling_center",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "University student counseling center waiting room on a weekday morning, worn fabric sofa, water purifier, a poster about confidential counseling with blurred lines, soft daylight through frosted glass, calm and ordinary"
+  },
+  {
+   "id": "hometown_salon",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small neighborhood hair salon in a quiet southern Korean coastal town on a warm afternoon, season-neutral, two old salon chairs, a big mirror, a standing fan, rolled towels on a shelf, a glimpse of a harbor street through the glass door"
+  },
+  {
+   "id": "training_house",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Living room of a rented two-story house on the outskirts of a Korean city, low folding tables lined up on the floor, floor cushions, a whiteboard on a stand, a cork board with blank paper charts, a plastic basket by the entrance, fluorescent light"
+  },
+  {
+   "id": "cg_gate",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Morning at a Korean university main gate, a tall young man in a navy hoodie bending slightly to hand a small pack of wet wipes and a folded flyer to a lone first-year student with a backpack, other freshmen crossing the crosswalk behind, bright friendly mood, the student Seoyun: Korean first-year university student around 19, long straight black hair tied in a low ponytail (not a bob), plain light blue windbreaker over a white t-shirt, beige canvas tote bag, shy kind eyes"
+  },
+  {
+   "id": "cg_welcome",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Welcome party in a rented party room, about twenty young people clapping around long tables with gimbap and tteokbokki, a balloon arch at the back, a quiet first-year student at the edge of the table smiling stiffly, the student Seoyun: Korean first-year university student around 19, long straight black hair tied in a low ponytail (not a bob), plain light blue windbreaker over a white t-shirt, beige canvas tote bag, shy kind eyes"
+  },
+  {
+   "id": "cg_cleanup",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Group photo of about fifteen young volunteers in matching plain vests on a stream-side walking path, trash bags and tongs at their feet, a tall young man holding a phone up high to take the picture, cheerful early spring morning, the student Seoyun: Korean first-year university student around 19, long straight black hair tied in a low ponytail (not a bob), plain light blue windbreaker over a white t-shirt, beige canvas tote bag, shy kind eyes"
+  },
+  {
+   "id": "cg_stage",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Large assembly hall at night, a bright stage with dozens of performers singing and dancing in matching outfits, the whole audience standing and clapping with joy, one student in the middle of the crowd standing still and looking around, no religious symbols, the student Seoyun: Korean first-year university student around 19, long straight black hair tied in a low ponytail (not a bob), plain light blue windbreaker over a white t-shirt, beige canvas tote bag, shy kind eyes"
+  },
+  {
+   "id": "cg_booth",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Late-summer morning on the first day of the fall semester in early September at a Korean university gate, students in short sleeves, the former first-year student now wearing a fluorescent volunteer vest over a short-sleeve shirt and holding a box of wet wipes, handing a flyer to a shy freshman with a backpack, the tall young man in a navy hoodie watching from behind and nodding, the student Seoyun: Korean university student around 19, long straight black hair tied in a low ponytail (not a bob), plain white short-sleeve t-shirt under a fluorescent yellow-green volunteer vest, beige canvas tote bag, shy kind eyes, late summer morning"
+  },
+  {
+   "id": "cg_rescue",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Afternoon club fair plaza, a student stepping between a white tent booth and a nervous freshman holding a clipboard, speaking quietly to the freshman, a friend in a gray hoodie standing beside her, the booth staff looking over with a frozen smile, the student Seoyun: Korean university student around 19, long straight black hair tied in a low ponytail (not a bob), plain white short-sleeve t-shirt, beige canvas tote bag, shy kind eyes, late summer"
+  },
+  {
+   "id": "item_flyer",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a folded A5 recruitment flyer for a youth volunteer club, cheerful photos of volunteers, three short bullet lines, one large QR code at the bottom, no address, no phone number, any writing shown only as blurred lines"
+  },
+  {
+   "id": "item_signup",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a clipboard with a printed new member sign-up sheet, blank fields for department, name, phone number, housing (dormitory / own room / commute) and religion (yes / no), a ballpoint pen clipped on top, a small snack bag beside it"
+  },
+  {
+   "id": "item_cert",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed volunteer activity certificate in a clear file folder, a table of date and hours, a round red official seal at the bottom with an unfamiliar foundation name shown only as blurred lines"
+  },
+  {
+   "id": "item_schedule",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed summer schedule sheet for a residential volunteer camp, a dense hour-by-hour grid from early morning to late night with no empty cells, a small box at the bottom labeled phone storage, any writing shown only as blurred lines"
+  },
+  {
+   "id": "item_goal_sheet",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a printed pledge sheet on a low table, a name line, a blank number in parentheses, a deadline line, a signature line, a pen lying across it"
+  },
+  {
+   "id": "card_ch1",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a small pack of wet wipes and a folded blank flyer on a sunny bench by a university gate, bright March morning, no people"
+  },
+  {
+   "id": "card_ch2",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a party room table after a welcome party, paper cups, half-eaten gimbap, a deflating balloon, warm light, no people"
+  },
+  {
+   "id": "card_ch3",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a row of matching plain volunteer vests hanging on hooks, a box of trash tongs below, flat evening light, no people"
+  },
+  {
+   "id": "card_ch4",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a dormitory desk at night, a phone face down, a packed overnight bag on the chair, cold blue light, no people"
+  },
+  {
+   "id": "card_ch5",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a white tent booth on an empty university plaza at dawn, a stack of blank flyers weighed down by a stone, too clean, no people"
+  },
+  {
+   "id": "card_ending",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of an open notebook and a pen on a desk by a window in the early morning, soft clean daylight, a cup of tea, calm, no people"
+  },
+  {
+   "id": "explain_bg",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "calm empty study desk by a large window in soft early morning daylight, a few sticky notes and a notebook, a plant, neutral balanced colors, quiet and safe, no people, wide empty space on the right half for text"
+  },
+  {
+   "id": "title_key",
+   "role": "cutscene",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a bright university main gate on the first day of spring semester seen from across the road, small figures of students, one small figure with a tote bag hesitating, a friendly tall figure in a navy hoodie handing something out, wide empty sky area at the top"
+  },
+  {
+   "id": "doyun_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, white sneakers, easy wide grin, open friendly posture, warm gentle smile"
+  },
+  {
+   "id": "sua_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman around 20, chin-length black bob with a small hair clip, light denim shirt over a white t-shirt, a canvas tote bag on her shoulder, round cheerful face, bright eyes, warm gentle smile"
+  },
+  {
+   "id": "minjeong_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her late 20s, long straight dark hair half tied up, soft gray cardigan over a white blouse, small pearl stud earrings, holding a slim planner, calm attentive eyes, gentle composed posture, warm gentle smile"
+  },
+  {
+   "id": "won_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her mid 50s, short neatly permed dark hair, charcoal gray suit jacket over a plain blouse, reading glasses on a thin chain, upright posture, polite reserved face, calm neutral expression"
+  },
+  {
+   "id": "haeun_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman around 20, dark hair in a messy bun, black round glasses, oversized gray hoodie, a pen behind one ear, slightly tired eyes, casual dormitory look, calm neutral expression"
+  },
+  {
+   "id": "mom_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her early 50s, short practical permed hair, black hair-salon apron with a pocket of combs over a floral blouse, warm weathered face, calm neutral expression"
+  },
+  {
+   "id": "yuri_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her early 20s, low ponytail, plain dark green club-union staff hoodie with no text, a lanyard, laptop under her arm, practical straightforward face, calm neutral expression"
+  },
+  {
+   "id": "jiho_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean young man around 19, short black hair, plain white t-shirt and backpack straps over both shoulders, a folded paper sticking out of the backpack front pocket, shy uncertain face, calm neutral expression"
+  }
+ ]
+}

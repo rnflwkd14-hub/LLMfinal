@@ -1,0 +1,89 @@
+{
+ "version": 2,
+ "note": "다정한 덫 survey_counselor 화풍 시안 cel",
+ "out_dir": "prevention_survey_counselor_draft_cel",
+ "style": "clean modern visual novel illustration, thin clean dark lineart, soft two-tone cel shading, muted warm palette with cool blue-gray shadows, simple readable shapes, gentle slice-of-life mood, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, bottom quarter kept simple and calm for a dialogue box",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, large calm empty area in the center for a title, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23
+ ],
+ "candidates": [
+  {
+   "id": "cafe_night",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Second floor of a 24-hour franchise cafe in a modern Korean university district at 11:40 pm, window counter seats with power outlets, autumn rain streaking the big glass window, warm pendant lights, laptops and open textbooks, blurred neon shop signs outside, lighting: warm amber pendant light inside, cold blue rain outside, one cold cyan glow from a phone screen on the counter"
+  },
+  {
+   "id": "center_classroom",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small classroom on the 4th floor above a fried chicken shop, blinds always pulled down over the windows, rows of folding desks, a whiteboard with faint marker traces, water dispenser and humidifier, one slightly flickering fluorescent tube, plain glass door with a paper sign, lighting: flat greenish white fluorescent light, blinds fully down, no sense of time outside, one tube slightly dimmer than the others"
+  },
+  {
+   "id": "item_survey",
+   "role": "item",
+   "size": [
+    768,
+    528
+   ],
+   "prompt": "Close-up of a tablet in a gray felt case lying on a cafe table, the screen shows a long survey form made of rows of small round answer bubbles and blank grey bars instead of words, the last part of the form has five empty input boxes, one box outlined in red, a paper coffee cup at the edge"
+  },
+  {
+   "id": "haram_neutral",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean woman in her late 20s, shoulder-length dark brown hair loosely tied at the nape, round thin-frame glasses, beige knit cardigan over a white turtleneck, a pen tucked behind one ear, carries a tablet in a gray felt case, calm attentive posture, soft low-key warmth, calm neutral expression"
+  }
+ ]
+}

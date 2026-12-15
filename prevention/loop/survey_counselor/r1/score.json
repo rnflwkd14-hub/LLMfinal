@@ -1,0 +1,12 @@
+{
+ "round": 1,
+ "beats": 393,
+ "scenes": 38,
+ "grounded_yes_pct": 55.3,
+ "realism_avg": 3.82,
+ "awkward_count": 43,
+ "awkward_per_100_beats": 10.94,
+ "coverage_pct": 93.8,
+ "unfair_signals": 3,
+ "choice_mismatch": 17
+}

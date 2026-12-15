@@ -1,0 +1,79 @@
+{
+ "voice_avg": 4.0,
+ "voice_min_char": {
+  "char": "yerin",
+  "score": 3,
+  "note": "두 줄뿐이라 표본이 작다. 대사 많은 인물 중에서는 하람·서 교수·한솔·엄마·지우가 4"
+ },
+ "pov_breaks": 2,
+ "pre_judging": 5,
+ "analytic_hints": 5,
+ "hints_total": 85,
+ "sensory_hint_pct": 94.1,
+ "awkward_count": 12,
+ "beats": 721,
+ "awkward_per_100_beats": 1.66,
+ "realism_avg": 3.96,
+ "realism_scenes": 54,
+ "haram_hh_lines": 3,
+ "haram_reflect_habit_count": 0,
+ "before_after": {
+  "base": "1ad1338 (어투 고치기 전)",
+  "sample_scenes": [
+   "ch1_s1",
+   "ch1_s7",
+   "ch2_s1",
+   "ch2_s4",
+   "ch2_s6",
+   "ch3_s1",
+   "ch3_s3",
+   "ch4_s1",
+   "ch5_s3",
+   "end_early_s1"
+  ],
+  "analytic_hints": {
+   "before": "20/20",
+   "after": "2/20"
+  },
+  "pre_judging_or_summary_thoughts": {
+   "before": 5,
+   "after": 0,
+   "examples_before": [
+    "어느 대학, 어느 병원인지는 말하지 않는다.(서술형 속마음)",
+    "그럴듯한데, '어디서'에 대한 대답은 아직 못 들었다.",
+    "물을 때마다 이름은 늘어나는데 확인되는 건 없다."
+   ]
+  },
+  "haram_off_lines": {
+   "before": 5,
+   "after": 1,
+   "note": "이전 판은 '잘 참여해 줘야 해요', '말 안 하면 좋겠어요', '봐요/했잖아요'처럼 반말 쪽으로 미끄러지는 끝맺음이 있었다. 지금 판에는 ch1_s7 ㅎㅎ만 남았다(두 판 모두 있음)"
+  },
+  "awkward": {
+   "before": 3,
+   "after": 2,
+   "note": "이전: ch3_s3 속마음 해설, ch1_s7 '1이 사라진다'(문자 길과 모순), 공지문. 이후: 공지문, ch4_s1 '2인석'(새로 생김)"
+  },
+  "voice_avg_sample": {
+   "before": 3.3,
+   "after": 4.1
+  },
+  "realism_avg_sample": {
+   "before": 3.9,
+   "after": 4.2
+  },
+  "verdict": "hint가 분석문에서 감각형으로 바뀐 게 가장 큰 개선이다(분석문 20개 중 2개만 남음). 하람의 존댓말과 엄마 문자의 결도 분명해졌다. 그 대신 새 장치('X가 떠오른다', '인용구+몸 반응')가 너무 자주 쓰이고, 사실 오류 하나(2인석)가 새로 생겼다"
+ },
+ "top_issues": [
+  "하람 문자의 ㅎㅎ·느낌표(ㅎㅎ 3줄, 느낌표 6줄)가 도현의 결로 번짐. 되받기 버릇은 0회",
+  "빠른 탈출 네 갈래의 학회 로고·커뮤니티 검색이 글자까지 같은 틀(회원 목록 문장 4회, 스크롤바 hint 3회, 글이 세 건 4회)",
+  "rested 길 ch3_s1 '세 번째 월요일·늘 바래다줬다'가 실제로 다닌 1회와 어긋남"
+ ],
+ "pass_hint": {
+  "voice_avg>=4": true,
+  "pov_breaks<=2": true,
+  "analytic_hints<=5": true,
+  "awkward_per_100_beats<=2": true,
+  "realism_avg>=4.3": false
+ }
+}

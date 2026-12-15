@@ -1,0 +1,248 @@
+{
+ "version": 2,
+ "note": "다정한 덫 club_recruiter bgfix pixel (prevention/art/STYLE.md v1)",
+ "out_dir": "prevention_club_recruiter_bgfix",
+ "style": "16-bit pixel art game asset, chunky clean pixel clusters, limited muted palette, hue-shifted shading with warm highlights and cool blue-violet shadows, flat cel shading with three or four tones per material, no gradients, no blur, no dithering noise, no anti-aliasing, strong readable silhouettes, contemporary South Korea, no text, no letters, no words, no logos, no religious symbols, no watermark, no frame",
+ "role_style": {
+  "background": "full-bleed visual novel background, eye-level view, the place fills the entire image edge to edge, no people, empty scene, believable everyday details, the key details and focal point in the central vertical third, the floor or ground continues naturally across the lower part of the frame, no overlays, no user interface, no panels, no blank boards, no empty signs",
+  "cutscene": "full-bleed visual novel event illustration, cinematic composition, figures at readable size, single clear focal moment placed in the central vertical third and upper three quarters, ordinary unglamorous people, bottom quarter kept simple, no text",
+  "card": "full-bleed quiet symbolic still life for a chapter title card, simple composition with one focal object, generous plain negative space of wall, sky or table surface around the object, no panels, no blank boards, no frames, no people, no text",
+  "item": "close-up of a single object on a plain dark table surface, top-down view, centered, the object fills most of the frame, any writing shown only as blurred unreadable gray lines",
+  "portrait": "visual novel character portrait, waist-up, facing slightly left, plain ordinary likable face (not idealized), clear simple facial features readable at low resolution, thin dark outline around the whole figure, flat plain single-color background"
+ },
+ "pixel": {
+  "palette_colors": 64,
+  "background": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "cutscene": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "card": {
+   "native": [
+    480,
+    270
+   ]
+  },
+  "item": {
+   "native": [
+    240,
+    165
+   ],
+   "cutout": false
+  },
+  "portrait": {
+   "native": [
+    180,
+    240
+   ]
+  }
+ },
+ "seeds": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  97
+ ],
+ "candidates": [
+  {
+   "id": "gate_morning",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Main gate of a modern Korean university on a weekday morning, wide stone gate pillars, a crosswalk with white stripes in front, a bus stop and shops across the road, clear morning light, season-neutral framing with street trees mostly out of frame, no blossoms, no snow, no autumn leaves"
+  },
+  {
+   "id": "club_street",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Wide plaza in front of a university student union building in the afternoon, two long rows of white canopy club booths with folding tables and blank standing signs, speakers on stands, one separate white tent at the far end where the plaza meets the sidewalk toward the gate, season-neutral framing, no blossoms, no snow"
+  },
+  {
+   "id": "campus_cafe",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small independent cafe across the street from a Korean university, wooden two-person tables, a corner seat by the window, menu board with blurred lines, paper cups, warm early evening light"
+  },
+  {
+   "id": "union_office",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Cramped student club union office on the third floor of a university student union building, shelves of binders with blank spines, a bulletin board covered in pinned papers, a laptop on a cluttered desk, fluorescent light, afternoon"
+  },
+  {
+   "id": "party_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Rented party room on the second floor above shops near a university gate, long tables pushed together with paper plates and snack trays, a switched-off karaoke screen, warm string lights on the wall, evening"
+  },
+  {
+   "id": "dorm_room",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Two-person university dormitory room at night, two single beds and two desks facing the walls, one desk piled with tutoring workbooks and sticky notes, a small shared fridge, a window with blinds half down, warm desk lamps"
+  },
+  {
+   "id": "stream_path",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Paved walking path along a city stream on an early spring Saturday morning, concrete embankment, low bare shrubs, apartment towers in the distance, a few volunteer trash bags and tongs gathered near a bench, pale cool light"
+  },
+  {
+   "id": "daon_space",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Unmarked rented room on the third floor of an older commercial building, one long table with folding chairs, a whiteboard with faint marker traces, a water dispenser, a shoe rack by a glass door with a blank paper sign taped on it, blinds pulled down, fluorescent light"
+  },
+  {
+   "id": "campus_night_path",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Uphill road on a Korean university campus at night between the library and the dormitory, warm streetlamps, a bench under a lamp, dark building silhouettes with a few lit windows, trees only as dark shapes, season-neutral"
+  },
+  {
+   "id": "retreat_garden",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Garden of a mountain retreat center at night, lit flowerbeds in neat geometric patterns, a small round pond with a fountain, stone paths, a large assembly hall glowing behind the trees, dark mountain ridge"
+  },
+  {
+   "id": "counseling_center",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "University student counseling center waiting room on a weekday morning, worn fabric sofa, water purifier, a poster about confidential counseling with blurred lines, soft daylight through frosted glass, calm and ordinary"
+  },
+  {
+   "id": "hometown_salon",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Small neighborhood hair salon in a quiet southern Korean coastal town on a warm afternoon, season-neutral, two old salon chairs, a big mirror, a standing fan, rolled towels on a shelf, a glimpse of a harbor street through the glass door"
+  },
+  {
+   "id": "training_house",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "Living room of a rented two-story house on the outskirts of a Korean city, low folding tables lined up on the floor, floor cushions, a whiteboard on a stand, a cork board with blank paper charts, a plastic basket by the entrance, fluorescent light"
+  },
+  {
+   "id": "card_ch1",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a small pack of wet wipes and a folded blank flyer on a sunny bench by a university gate, bright March morning, no people"
+  },
+  {
+   "id": "card_ch2",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a party room table after a welcome party, paper cups, half-eaten gimbap, a deflating balloon, warm light, no people"
+  },
+  {
+   "id": "card_ch3",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a row of matching plain volunteer vests hanging on hooks, a box of trash tongs below, flat evening light, no people"
+  },
+  {
+   "id": "card_ch4",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of a dormitory desk at night, a phone face down, a packed overnight bag on the chair, cold blue light, no people"
+  },
+  {
+   "id": "card_ch5",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "a white tent booth on an empty university plaza at dawn, a stack of blank flyers weighed down by a stone, too clean, no people"
+  },
+  {
+   "id": "card_ending",
+   "role": "card",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "still life of an open notebook and a pen on a desk by a window in the early morning, soft clean daylight, a cup of tea, calm, no people"
+  },
+  {
+   "id": "explain_bg",
+   "role": "background",
+   "size": [
+    1024,
+    576
+   ],
+   "prompt": "calm empty study desk by a large window in soft early morning daylight, a few sticky notes and a notebook, a plant, neutral balanced colors, quiet and safe, no people, wide empty space on the right half for text"
+  },
+  {
+   "id": "doyun_smile",
+   "role": "portrait",
+   "size": [
+    576,
+    768
+   ],
+   "prompt": "Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing, warm gentle smile"
+  }
+ ]
+}

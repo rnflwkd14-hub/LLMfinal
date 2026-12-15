@@ -1,0 +1,169 @@
+{
+ "note": "동아리 섭외자 편 그림 덧붙임 (STYLE.md v1). 대본은 콘텐츠 세션 브랜치 claude/prev-content-d08691 74aa279의 story/club_recruiter.json · 그림 계절은 장 날짜가 아니라 장면 첫 서술로 정한다(CONTENT_PLAN 11절) / 12/15: doyun 외형에서 'white sneakers' 제거(전신으로 그려짐), bgfix 단계에서 기준 초상 다시",
+ "protagonist_look": "the student Seoyun: Korean first-year university student around 19, long straight black hair tied in a low ponytail (not a bob), plain light blue windbreaker over a white t-shirt, beige canvas tote bag, shy kind eyes",
+ "protagonist_ids": [
+  "cg_gate",
+  "cg_welcome",
+  "cg_cleanup",
+  "cg_stage",
+  "cg_booth",
+  "cg_rescue"
+ ],
+ "light": {},
+ "prompt": {
+  "item_flyer": "Close-up of a folded A5 recruitment flyer lying on a dark table, a cheerful group photo block of young volunteers at the top, three short gray bars below, one plain square pattern block at the bottom, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters",
+  "item_signup": "Close-up of a clipboard with a printed form sheet on a dark table, a column of empty rectangular fields with small gray label bars, two small tick boxes near the bottom, a ballpoint pen clipped on top, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters",
+  "item_cert": "Close-up of a printed certificate in a clear plastic file folder on a dark table, a simple table grid with gray bars, one round red seal stamp at the bottom right, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters",
+  "item_schedule": "Close-up of a printed timetable sheet on a dark table, a dense grid of small colored blocks from top to bottom with no empty cells, one small outlined box at the bottom, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters",
+  "item_goal_sheet": "Close-up of a printed pledge sheet on a low table, a few long blank lines, one empty pair of parentheses, a signature line, a pen lying across it, every printed line drawn only as soft gray bars, absolutely no letters, no numbers, no readable characters"
+ },
+ "extra": {
+  "card": {
+   "card_ch1": "still life of a small pack of wet wipes and a folded blank flyer on a sunny bench by a university gate, bright March morning, no people",
+   "card_ch2": "still life of a party room table after a welcome party, paper cups, half-eaten gimbap, a deflating balloon, warm light, no people",
+   "card_ch3": "still life of a row of matching plain volunteer vests hanging on hooks, a box of trash tongs below, flat evening light, no people",
+   "card_ch4": "still life of a dormitory desk at night, a phone face down, a packed overnight bag on the chair, cold blue light, no people",
+   "card_ch5": "a white tent booth on an empty university plaza at dawn, a stack of blank flyers weighed down by a stone, too clean, no people",
+   "card_ending": "still life of an open notebook and a pen on a desk by a window in the early morning, soft clean daylight, a cup of tea, calm, no people"
+  },
+  "explain": {
+   "explain_bg": "calm empty study desk by a large window in soft early morning daylight, a few sticky notes and a notebook, a plant, neutral balanced colors, quiet and safe, no people, wide empty space on the right half for text"
+  },
+  "title": {
+   "title_key": "a bright university main gate on the first day of spring semester seen from across the road, small figures of students, one small figure with a tote bag hesitating, a friendly tall figure in a navy hoodie handing something out, wide empty sky area at the top"
+  }
+ },
+ "extra_expressions": {
+  "doyun": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt"
+  ],
+  "sua": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt"
+  ],
+  "minjeong": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt"
+  ],
+  "won": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "cold"
+  ],
+  "haeun": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt"
+  ],
+  "mom": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt"
+  ],
+  "yuri": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt"
+  ],
+  "jiho": [
+   "smile",
+   "concern",
+   "flustered",
+   "surprised",
+   "sad",
+   "tired",
+   "thinking",
+   "awkward",
+   "happy",
+   "hurt",
+   "teary"
+  ]
+ },
+ "seeds_base": [
+  11,
+  23,
+  37,
+  41,
+  53,
+  67,
+  79,
+  97
+ ],
+ "seeds_expr": [
+  11,
+  23,
+  37,
+  41
+ ],
+ "protagonist_look_by_id": {
+  "cg_booth": "the student Seoyun: Korean university student around 19, long straight black hair tied in a low ponytail (not a bob), plain white short-sleeve t-shirt under a fluorescent yellow-green volunteer vest, beige canvas tote bag, shy kind eyes, late summer morning",
+  "cg_rescue": "the student Seoyun: Korean university student around 19, long straight black hair tied in a low ponytail (not a bob), plain white short-sleeve t-shirt, beige canvas tote bag, shy kind eyes, late summer"
+ },
+ "look": {
+  "doyun": "Korean man in his early 20s presenting as a third-year college student, tall, neat short black hair with a side part, navy zip-up hoodie over a gray t-shirt, a lanyard with a blank card around his neck, easy wide grin, open friendly posture, waist-up framing"
+ },
+ "redo_ids": [
+  "doyun_smile"
+ ],
+ "redo_ids2": [
+  "item_flyer",
+  "item_signup",
+  "item_cert",
+  "item_schedule",
+  "item_goal_sheet"
+ ]
+}
