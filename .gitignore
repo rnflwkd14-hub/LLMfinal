@@ -40,3 +40,6 @@ prevention/loop/*/paths*/
 
 # 포교 방지 게임 그림 참조 원본 (git 제외, prevention/art/STYLE.md 6절)
 prevention/art/ref/
+
+# 실행 스크립트 기록
+.run/
