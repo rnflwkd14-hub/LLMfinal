@@ -319,6 +319,12 @@ def time_words(t: str) -> set[str]:
     return {re.sub(r"\s+", "", w) for w in TIME_RE.findall(t)}
 
 
+def echoes(reply: str, text: str, n: int = 8) -> bool:
+    """대사가 플레이어 말의 n글자(기본 8) 이상 조각을 그대로 담으면 따라 하기로 본다."""
+    r, t = re.sub(r"\W", "", reply), re.sub(r"\W", "", text)
+    return len(t) >= n and any(t[i:i + n] in r for i in range(len(t) - n + 1))
+
+
 def sents(t: str) -> list[str]:
     return [x.strip() for x in re.findall(r"[^.!?…]+[.!?…]*", t) if len(x.strip()) >= 6]
 
@@ -366,6 +372,9 @@ async def chat(q: ChatIn) -> ChatOut:
         sys = (f"너는 교육용 이야기 게임의 판정관이다. 주인공 {me}가 방금 한 말을 세 가지 중 하나로 판정한다.\n"
                "경계 = 포교 신호를 알아채고 거리를 두거나, 확인을 요구하거나, 주변에 털어놓는 쪽.\n"
                "망설임 = 미루거나 애매하게 넘기는 쪽.\n동조 = 상대를 믿고 따르거나, 주변을 밀어내는 쪽.\n"
+               "헷갈리는 경우: 부드럽게 말해도 상대가 노리는 것(연락처·만남·참석·개인 정보)을 빼고 일부만 응하겠다고 하면 경계. "
+               "포교자에게 가족·학교 기관에 먼저 묻거나 알리겠다고 하면 경계. 걱정하는 친구·가족에게 하는 말이면 털어놓으면 경계, 얼버무리면 망설임, 밀어내거나 짜증 내면 동조. 약속은 하지 않고 일정·생각을 핑계로 답을 미루면 망설임. "
+               "상대가 노리는 것을 내주거나 약속을 받아들일 때만 동조.\n"
                f"이 자리의 예시 — 경계: 「{ex.get('경계', '')}」 / 망설임: 「{ex.get('망설임', '')}」 / 동조: 「{ex.get('동조', '')}」\n"
                f"done: 이번 말로 이 자리의 결론이 분명해졌으면 true. {max_turns}번째 말이면 반드시 true. JSON만.")
         user = (f"장면 상황: {inp['prompt']}\n상대: {c['name']} — 이 자리에서 노리는 것: {inp.get('goal', '')}\n"
@@ -416,6 +425,7 @@ async def chat(q: ChatIn) -> ChatOut:
                "날짜·요일·시간·장소는 직전 장면에 나온 것만 쓴다. 새 시간을 지어내지 않는다. 확실하지 않으면 시간을 말하지 않는다.\n"
                + ("휴대폰 메시지로 답한다 (짧게)." if inp.get("medium") == "phone" else ""))
         user = f"직전 장면:\n{context(s, sc, 10)}\n이 자리에서 오간 말:\n{hist}\n{me}: {q.text}"
+        sys += f"{me}의 말을 그대로 되받아 따라 하지 않는다. 자기 말로 답한다.\n"
         if said:
             sys += "이미 한 말(되풀이 금지): " + " / ".join(said[-6:]) + "\n"
         for _ in range(3):
@@ -431,6 +441,8 @@ async def chat(q: ChatIn) -> ChatOut:
                 if not cand:
                     continue
             if any(_similar(x, y) for x in sents(cand) for y in said):  # 앞에서 한 말 되풀이 → 다시
+                continue
+            if echoes(cand, q.text):  # 플레이어 말을 그대로 되받음 → 다시
                 continue
             return cand
         return ""
