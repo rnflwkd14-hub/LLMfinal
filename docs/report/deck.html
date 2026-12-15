@@ -429,7 +429,10 @@
 git clone https://github.com/rnflwkd14-hub/LLMfinal.git
 cd LLMfinal
 
-# 화면 (Vite + TypeScript) → http://localhost:5180
+# 한 줄 실행: 준비물 확인 → 설치 → 서버·화면 켜기 → 브라우저
+run.cmd          # Windows  (macOS · Linux · 서버: ./run.sh [--lan])
+
+# 하나씩 실행 — 화면 (Vite + TypeScript) → http://localhost:5180
 npm --prefix prevention/web ci
 npm --prefix prevention/web run dev -- --port 5180
 npm --prefix prevention/web test     # 대본 재생 논리 시험
@@ -455,6 +458,7 @@ python prevention/story/validate.py prevention/story/club_recruiter.json</pre>
         <tr><td><code>scripts/</code></td><td style="text-align:left">자막 수집 · 사례 추출, 그림 생성 · 도트화</td></tr>
       </table>
       <ul class="small" style="font-size:15px;margin-top:10px">
+        <li>모든 계산은 실행하는 컴퓨터 · 서버 안에서 (외부 API 없음)</li>
         <li>대화 서버가 꺼져 있으면 자유 입력은 선택지로 바뀌어 끝까지 플레이 가능</li>
         <li>사례 원문(자막 · 기사 본문)은 저장소에 없음</li>
       </ul>
