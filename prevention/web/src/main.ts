@@ -26,6 +26,42 @@ const loadStory = async (id: string) => {
 };
 
 const ART = new Set(artList);
+// 그림 미리 받기: 그림은 장면마다 서버에서 받아 오므로, 실행 창을 닫아 서버가 꺼지면 이미 연 화면에서
+// 아직 안 받은 그림(특히 인물)이 빈 판으로 바뀐다. 제목 화면이 뜨면 모든 그림을 메모리(blob)로 받아 둔다.
+// (두 편 합쳐 약 7MB · 로컬이라 1~2초) 받기 전이면 평소처럼 파일 주소를 쓴다.
+const BLOB = new Map<string, string>();
+let preloading: Promise<void> | null = null;
+const preloadArt = () =>
+  (preloading ??= (async () => {
+    const q = [...ART];
+    let i = 0;
+    const worker = async () => {
+      while (i < q.length) {
+        const k = q[i++];
+        try {
+          const r = await fetch(`art/${k}.png`);
+          if (r.ok) BLOB.set(k, URL.createObjectURL(await r.blob()));
+        } catch {
+          checkServer();
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, worker));
+  })());
+const artSrc = (story: string, id: string) => BLOB.get(`${story}/${id}`) ?? `art/${story}/${id}.png`;
+
+// 게임 서버(화면을 보내 주는 run.cmd·run.sh 창)가 꺼졌으면 화면 위에 알린다
+let downShown = false;
+function checkServer() {
+  if (downShown) return;
+  fetch(`./?alive=${Date.now()}`, { method: "HEAD", cache: "no-store" }).catch(() => {
+    if (downShown) return;
+    downShown = true;
+    const n = h("div", "server-down", "게임 서버가 꺼졌습니다. 실행 창(run.cmd · run.sh)을 다시 켠 뒤 이 페이지를 새로 고치세요.");
+    n.setAttribute("role", "alert");
+    document.body.append(n);
+  });
+}
 let settings = loadSettings();
 
 const $ = <T extends HTMLElement = HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector(sel) as T;
@@ -80,6 +116,7 @@ document.querySelector("#app")!.innerHTML = `
 const stage = $("#stage");
 // 도트 그림은 판 밖의 고정 층에 정수 배율로 (pix.ts)
 const pix = new PixLayer($("#pix"));
+pix.onError = checkServer;
 pix.anchors = { por: $("#por"), item: $("#item") };
 function fit() {
   // 휴대폰은 내용이 넘치면 innerWidth가 커질 수 있어 고정 틀(#app)의 실제 크기로 잰다
@@ -127,7 +164,7 @@ function art(kind: Kind, story: string, id: string | undefined, label = "", key 
     if (DEV) ph.append(h("span", "ph-id", `${KIND[kind]} 그림 자리 · ${id}`));
     return ph;
   };
-  pix.set(kind, id, id && ART.has(`${story}/${id}`) ? `art/${story}/${id}.png` : undefined, placeholder);
+  pix.set(kind, id, id && ART.has(`${story}/${id}`) ? artSrc(story, id) : undefined, placeholder);
 }
 
 // 말하는 사람마다 글자색 (흰 바탕 대비 4.5:1 이상인 짙은 색)
@@ -158,6 +195,7 @@ async function title() {
   closeModal();
   hideAll("#box", "#choices", "#menu", "#card", "#phone", "#item", "#cg", "#sig");
   pix.clear();
+  void preloadArt();
   art("bg", EPISODES[0].id, "title_key"); // 제목 그림 (STYLE.md: 위쪽 하늘을 제목 자리로 비움)
   const scr = $("#screen");
   scr.className = "title";

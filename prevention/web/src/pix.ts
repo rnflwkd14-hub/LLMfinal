@@ -33,6 +33,8 @@ export class PixLayer {
   slots = new Map<Kind, Slot>();
   anchors: Partial<Record<Kind, HTMLElement>> = {};
   scale = { bg: 1, fg: 1 };
+  /** 그림을 못 받았을 때 (서버가 꺼졌는지 확인하는 데 씀) */
+  onError?: () => void;
 
   constructor(root: HTMLElement) {
     this.root = root;
@@ -56,6 +58,7 @@ export class PixLayer {
         this.layout();
       };
       img.onerror = () => {
+        this.onError?.();
         const ph = make();
         ph.className += ` px px-${kind} on`;
         img.replaceWith(ph);

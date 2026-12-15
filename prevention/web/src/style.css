@@ -262,3 +262,7 @@ button.ghost { border-style: dashed !important; }
 .px.ph { inset: auto; }
 #item { box-shadow: none; animation: none; pointer-events: none; }
 #por { pointer-events: none; }
+
+/* 게임 서버가 꺼졌을 때 위쪽 알림 */
+.server-down { position: fixed; z-index: 50; left: 0; right: 0; top: 0; padding: 10px 16px; text-align: center;
+  background: #2a1218; color: #ffd9de; border-bottom: 2px solid #c0263f; font-size: 15px; line-height: 1.5; }
