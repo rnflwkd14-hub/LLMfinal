@@ -198,7 +198,7 @@ export async function chat(r: Run, text: string, history: ChatTurn[]): Promise<C
         story: r.story.id, scene: r.scene.id, text, history, vars: r.vars, flags: [...r.flags],
         memory: r.memory, events: r.events, said: r.said[r.scene.input?.npc ?? ""] ?? [],
       }),
-      signal: AbortSignal.timeout(90000),
+      signal: AbortSignal.timeout(300000), // 서버가 모델을 처음 적재하는 중이면 오래 걸릴 수 있음
     });
     if (!res.ok) return null;
     const j = (await res.json()) as ChatReply;

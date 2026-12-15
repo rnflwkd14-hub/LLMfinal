@@ -9,6 +9,7 @@ LLM이 없거나 실패하면 낱말 규칙 + 인물별 기본 대사로 대신�
 
     cd prevention/server && uv run uvicorn app:app --port 8010
     환경 변수: PREV_LLM_URL (기본 http://localhost:11434) · PREV_LLM_MODEL (qwen3.5:4b) · PREV_MOCK=1 (LLM 끄기)
+    예열: 서버가 켜지면 모델을 한 번 불러 둔다(첫 적재 수십 초). 예열이 끝나기 전 호출은 PREV_LLM_WARM_TIMEOUT(기본 240초)까지 기다린다.
 """
 from __future__ import annotations
 
@@ -16,6 +17,7 @@ import asyncio
 import json
 import os
 import re
+from contextlib import asynccontextmanager
 from functools import lru_cache
 from pathlib import Path
 from typing import Literal
@@ -30,11 +32,39 @@ LLM_URL = os.environ.get("PREV_LLM_URL", "http://localhost:11434").rstrip("/")
 LLM_MODEL = os.environ.get("PREV_LLM_MODEL", "qwen3.5:4b")
 MOCK = os.environ.get("PREV_MOCK", "") == "1"
 TIMEOUT = float(os.environ.get("PREV_LLM_TIMEOUT", "60"))
+WARM_TIMEOUT = float(os.environ.get("PREV_LLM_WARM_TIMEOUT", "240"))  # 모델이 아직 GPU에 없을 때(첫 적재)
+KEEP_ALIVE = os.environ.get("PREV_LLM_KEEP_ALIVE", "30m")  # 플레이 중 모델이 내려가지 않게
 LABELS = ("경계", "망설임", "동조")
 BANNED = ["신천지", "이만희", "정명석", "JMS", "하나님의교회", "안상홍", "통일교", "대순", "증산도", "구원파", "만민", "섭리"]
 MAX_ITEMS, KEEP_FIRST, ITEM_CHARS = 8, 2, 40
 
-app = FastAPI(title="다정한 덫 대화 서버")
+_warm = False  # 모델이 한 번이라도 답했으면 True → 이후 호출은 TIMEOUT
+
+
+async def warm_up() -> None:
+    """모델을 미리 GPU에 올려 둔다. Ollama가 없으면 조용히 넘어간다(게임은 낱말 규칙으로 동작)."""
+    global _warm
+    if MOCK or _warm:
+        return
+    payload = {"model": LLM_MODEL, "messages": [{"role": "user", "content": "."}], "stream": False, "think": False,
+               "keep_alive": KEEP_ALIVE, "options": {"num_predict": 1}}
+    try:
+        async with httpx.AsyncClient(timeout=WARM_TIMEOUT) as c:
+            (await c.post(f"{LLM_URL}/api/chat", json=payload)).raise_for_status()
+        _warm = True
+        print(f"[예열] {LLM_MODEL} 준비 완료", flush=True)
+    except httpx.HTTPError as e:
+        print(f"[예열] 건너뜀 ({type(e).__name__}) — LLM 없이 낱말 규칙으로 동작", flush=True)
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    task = asyncio.create_task(warm_up())  # 기다리지 않음: 서버는 바로 응답 가능
+    yield
+    task.cancel()
+
+
+app = FastAPI(title="다정한 덫 대화 서버", lifespan=lifespan)
 
 
 # ── 자료 ──────────────────────────────────────────────────────────────────────
@@ -174,12 +204,15 @@ class LLMError(RuntimeError):
 
 
 async def chat_json(messages: list[dict], schema: type[BaseModel], temperature: float = 0.2) -> BaseModel:
+    global _warm
     payload = {"model": LLM_MODEL, "messages": messages, "format": schema.model_json_schema(), "stream": False,
-               "think": False, "options": {"temperature": temperature}}
+               "think": False, "keep_alive": KEEP_ALIVE, "options": {"temperature": temperature}}
     try:
-        async with httpx.AsyncClient(timeout=TIMEOUT) as c:
+        # 예열 전(모델 적재 중)이면 적재 시간까지 기다린다 — 첫 입력이 낱말 규칙으로 넘어가지 않게
+        async with httpx.AsyncClient(timeout=TIMEOUT if _warm else WARM_TIMEOUT) as c:
             r = await c.post(f"{LLM_URL}/api/chat", json=payload)
             r.raise_for_status()
+        _warm = True
         return schema.model_validate(json.loads(r.json().get("message", {}).get("content", "")))
     except (httpx.HTTPError, ValueError, json.JSONDecodeError) as e:
         raise LLMError(str(e)) from e
@@ -295,7 +328,7 @@ async def health() -> dict:
                 ok = (await c.get(f"{LLM_URL}/api/tags")).status_code == 200
         except httpx.HTTPError:
             ok = False
-    return {"llm": ok, "model": LLM_MODEL if ok else None, "mock": MOCK or not ok}
+    return {"llm": ok, "model": LLM_MODEL if ok else None, "mock": MOCK or not ok, "warm": _warm}
 
 
 @app.post("/api/chat", response_model=ChatOut)

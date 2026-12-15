@@ -57,6 +57,7 @@ uv run --directory prevention/server uvicorn app:app --port 8010
 ```
 
 - 대화 서버가 꺼져 있으면 자유 입력 자리는 같은 자리의 선택지로 바뀌어, 게임은 끝까지 진행됩니다.
+- 대화 서버는 켜지자마자 모델을 GPU에 미리 올립니다(예열, 처음 한 번 수십 초). 예열이 끝나기 전에 입력해도 최대 240초까지 기다려 LLM 대답을 받습니다. `/api/health`의 `warm`이 `true`면 준비된 것입니다.
 - LLM 없이 서버만 시험하려면 `PREV_MOCK=1`을 켭니다.
 - 다른 Ollama를 쓰려면 `PREV_LLM_URL`, `PREV_LLM_MODEL`을 지정합니다.
 - 조작과 화면 설명은 [prevention/web/README.md](prevention/web/README.md)에 있습니다.
